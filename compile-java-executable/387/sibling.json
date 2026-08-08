@@ -1,0 +1,4453 @@
+{
+    "elements": [
+        {
+            "testcase_element": "ele_FirstName44212927468313",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "col-md-4 col-sm-6"
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "required": "",
+                        "autocomplete": "off",
+                        "placeholder": "First Name",
+                        "id": "firstName",
+                        "class": " mr-sm-2 form-control",
+                        "type": "text"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='firstName']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614,
+                    "d_y": 255,
+                    "suggest_name": "firstname060"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='userName-wrapper']/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614.4375,
+                    "d_y": 255,
+                    "suggest_name": "firstname060"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "firstNameTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614.4375,
+                    "d_y": 255,
+                    "suggest_name": "firstname060"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#firstName",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614.4375,
+                    "d_y": 255,
+                    "suggest_name": "firstname060"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#firstNameTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614.4375,
+                    "d_y": 255,
+                    "suggest_name": "firstname060"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614.4375,
+                    "d_y": 255,
+                    "suggest_name": "firstname060"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": " mr-sm-2 form-controlTGWEBCOMMA1",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614.4375,
+                    "d_y": 255,
+                    "suggest_name": "firstname060"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22355.png"
+        },
+        {
+            "testcase_element": "ele_LastName45212927468313",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "col-md-4 col-sm-6"
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "required": "",
+                        "autocomplete": "off",
+                        "placeholder": "Last Name",
+                        "id": "lastName",
+                        "class": " mr-sm-2 form-control",
+                        "type": "text"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='lastName']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068,
+                    "d_y": 255,
+                    "suggest_name": "lastname348"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='userName-wrapper']/div[4]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068.1875,
+                    "d_y": 255,
+                    "suggest_name": "lastname348"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "lastNameTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068.1875,
+                    "d_y": 255,
+                    "suggest_name": "lastname348"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#lastName",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068.1875,
+                    "d_y": 255,
+                    "suggest_name": "lastname348"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#lastNameTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068.1875,
+                    "d_y": 255,
+                    "suggest_name": "lastname348"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[4]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068.1875,
+                    "d_y": 255,
+                    "suggest_name": "lastname348"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": " mr-sm-2 form-controlTGWEBCOMMA2",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068.1875,
+                    "d_y": 255,
+                    "suggest_name": "lastname348"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22356.png"
+        },
+        {
+            "testcase_element": "ele_Email47212927468313",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "col-md-9 col-sm-12"
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "autocomplete": "off",
+                        "pattern": "^([a-zA-Z0-9_\\-\\.]+)@([a-zA-Z0-9_\\-\\.]+)\\.([a-zA-Z]{2,5})$",
+                        "placeholder": "name@example.com",
+                        "id": "userEmail",
+                        "class": "mr-sm-2 form-control",
+                        "type": "text"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='userEmail']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl827"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='userEmail-wrapper']/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl827"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "userEmailTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl827"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#userEmail",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl827"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#userEmailTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl827"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[2]/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl827"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "mr-sm-2 form-controlTGWEBCOMMA3",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl827"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22357.png"
+        },
+        {
+            "testcase_element": "ele_Male49212927468313",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "form-check form-check-inline"
+                    },
+                    "tg_text": "Male"
+                },
+                "next_sibling": {
+                    "tag": "label",
+                    "tg_attributes": {
+                        "title": "",
+                        "for": "gender-radio-1",
+                        "class": "form-check-label"
+                    },
+                    "tg_text": "Male"
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "required": "",
+                        "id": "gender-radio-1",
+                        "class": "form-check-input",
+                        "type": "radio",
+                        "value": "Male",
+                        "name": "gender"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='gender-radio-1']",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614,
+                    "d_y": 351,
+                    "suggest_name": "genderradi221"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='genterWrapper']/div[2]/div/input",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 351,
+                    "suggest_name": "genderradi221"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "gender-radio-1TGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 351,
+                    "suggest_name": "genderradi221"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#gender-radio-1",
+                    "locator_id": "9",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 351,
+                    "suggest_name": "genderradi221"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#gender-radio-1TGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 351,
+                    "suggest_name": "genderradi221"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[3]/div[2]/div/input",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 351,
+                    "suggest_name": "genderradi221"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "form-check-inputTGWEBCOMMA1",
+                    "locator_id": "6",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 351,
+                    "suggest_name": "genderradi221"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22358.png"
+        },
+        {
+            "testcase_element": "ele_MobileNumber57212927468313",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "col-md-9 col-sm-12"
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "required": "",
+                        "autocomplete": "off",
+                        "pattern": "\\d*",
+                        "minlength": "10",
+                        "maxlength": "10",
+                        "placeholder": "Mobile Number",
+                        "id": "userNumber",
+                        "class": " mr-sm-2 form-control",
+                        "type": "text"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='userNumber']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb572"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='userNumber-wrapper']/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb572"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "userNumberTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb572"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#userNumber",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb572"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#userNumberTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb572"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[4]/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb572"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": " mr-sm-2 form-controlTGWEBCOMMA4",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb572"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22359.png"
+        },
+        {
+            "testcase_element": "ele_DateofBirth59212927468313",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "react-datepicker__input-container"
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "id": "dateOfBirthInput",
+                        "class": "form-control",
+                        "type": "text",
+                        "value": "08 Jul 2026"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='dateOfBirthInput']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 257,
+                    "d_x": 614,
+                    "d_y": 427,
+                    "suggest_name": "dateofbirt533"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='dateOfBirth']/div/div/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 257,
+                    "d_x": 614.4375,
+                    "d_y": 427,
+                    "suggest_name": "dateofbirt533"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "dateOfBirthInputTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 257,
+                    "d_x": 614.4375,
+                    "d_y": 427,
+                    "suggest_name": "dateofbirt533"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#dateOfBirthInput",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 257,
+                    "d_x": 614.4375,
+                    "d_y": 427,
+                    "suggest_name": "dateofbirt533"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#dateOfBirthInputTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 257,
+                    "d_x": 614.4375,
+                    "d_y": 427,
+                    "suggest_name": "dateofbirt533"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[2]/div/div/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 257,
+                    "d_x": 614.4375,
+                    "d_y": 427,
+                    "suggest_name": "dateofbirt533"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "form-controlTGWEBCOMMA5",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 257,
+                    "d_x": 614.4375,
+                    "d_y": 427,
+                    "suggest_name": "dateofbirt533"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22360.png"
+        },
+        {
+            "testcase_element": "ele_Subjects62212927468313",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "subjects-auto-complete__input-container css-19bb58m",
+                        "data-value": ""
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "class": "subjects-auto-complete__input",
+                        "autocapitalize": "none",
+                        "autocomplete": "off",
+                        "autocorrect": "off",
+                        "id": "subjectsInput",
+                        "spellcheck": "false",
+                        "tabindex": "0",
+                        "aria-autocomplete": "list",
+                        "aria-expanded": "false",
+                        "aria-haspopup": "true",
+                        "role": "combobox",
+                        "aria-activedescendant": "",
+                        "aria-describedby": "react-select-2-placeholder",
+                        "type": "text",
+                        "value": "",
+                        "style": "color: inherit; background: 0px center; opacity: 1; width: 100%; grid-area: 1 / 2; font: inherit; min-width: 2px; border: 0px; margin: 0px; outline: 0px; padding: 0px;"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='subjectsInput']",
+                    "locator_id": "3",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 625,
+                    "d_y": 480,
+                    "suggest_name": "subjectsin462"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='subjectsContainer']/div/div/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 625.4375,
+                    "d_y": 480,
+                    "suggest_name": "subjectsin462"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "subjectsInputTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 625.4375,
+                    "d_y": 480,
+                    "suggest_name": "subjectsin462"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#subjectsInput",
+                    "locator_id": "9",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 625.4375,
+                    "d_y": 480,
+                    "suggest_name": "subjectsin462"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#subjectsInputTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 625.4375,
+                    "d_y": 480,
+                    "suggest_name": "subjectsin462"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div/div/div/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 625.4375,
+                    "d_y": 480,
+                    "suggest_name": "subjectsin462"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "subjects-auto-complete__inputTGWEBCOMMA1",
+                    "locator_id": "6",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 625.4375,
+                    "d_y": 480,
+                    "suggest_name": "subjectsin462"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22361.png"
+        },
+        {
+            "testcase_element": "ele_Sports64212927468313",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "form-check form-check-inline"
+                    },
+                    "tg_text": "Sports"
+                },
+                "next_sibling": {
+                    "tag": "label",
+                    "tg_attributes": {
+                        "title": "",
+                        "for": "hobbies-checkbox-1",
+                        "class": "form-check-label"
+                    },
+                    "tg_text": "Sports"
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "id": "hobbies-checkbox-1",
+                        "class": "form-check-input",
+                        "type": "checkbox",
+                        "value": "1"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='hobbies-checkbox-1']",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614,
+                    "d_y": 525,
+                    "suggest_name": "hobbiesche645"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='hobbiesWrapper']/div[2]/div/input",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche645"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "hobbies-checkbox-1TGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche645"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#hobbies-checkbox-1",
+                    "locator_id": "9",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche645"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#hobbies-checkbox-1TGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche645"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[7]/div[2]/div/input",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche645"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "form-check-inputTGWEBCOMMA4",
+                    "locator_id": "6",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche645"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22362.png"
+        },
+        {
+            "testcase_element": "ele_Reading66212927468313",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "form-check form-check-inline"
+                    },
+                    "tg_text": "Reading"
+                },
+                "next_sibling": {
+                    "tag": "label",
+                    "tg_attributes": {
+                        "title": "",
+                        "for": "hobbies-checkbox-2",
+                        "class": "form-check-label"
+                    },
+                    "tg_text": "Reading"
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "id": "hobbies-checkbox-2",
+                        "class": "form-check-input",
+                        "type": "checkbox",
+                        "value": "2"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='hobbies-checkbox-2']",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 702,
+                    "d_y": 525,
+                    "suggest_name": "hobbiesche880"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='hobbiesWrapper']/div[2]/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 702.796875,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche880"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "hobbies-checkbox-2TGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 702.796875,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche880"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#hobbies-checkbox-2",
+                    "locator_id": "9",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 702.796875,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche880"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#hobbies-checkbox-2TGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 702.796875,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche880"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[7]/div[2]/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 702.796875,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche880"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "form-check-inputTGWEBCOMMA5",
+                    "locator_id": "6",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 702.796875,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche880"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22363.png"
+        },
+        {
+            "testcase_element": "ele_Music68212927468313",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "form-check form-check-inline"
+                    },
+                    "tg_text": "Music"
+                },
+                "next_sibling": {
+                    "tag": "label",
+                    "tg_attributes": {
+                        "title": "",
+                        "for": "hobbies-checkbox-3",
+                        "class": "form-check-label"
+                    },
+                    "tg_text": "Music"
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "id": "hobbies-checkbox-3",
+                        "class": "form-check-input",
+                        "type": "checkbox",
+                        "value": "3"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='hobbies-checkbox-3']",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 804,
+                    "d_y": 525,
+                    "suggest_name": "hobbiesche906"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='hobbiesWrapper']/div[2]/div[3]/input",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 804.453125,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche906"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "hobbies-checkbox-3TGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 804.453125,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche906"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#hobbies-checkbox-3",
+                    "locator_id": "9",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 804.453125,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche906"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#hobbies-checkbox-3TGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 804.453125,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche906"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[7]/div[2]/div[3]/input",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 804.453125,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche906"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "form-check-inputTGWEBCOMMA6",
+                    "locator_id": "6",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 804.453125,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche906"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22364.png"
+        },
+        {
+            "testcase_element": "ele_CurrentAddress73212927468313",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "col-md-9 col-sm-12"
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "textarea",
+                    "tg_attributes": {
+                        "placeholder": "Current Address",
+                        "rows": "5",
+                        "cols": "20",
+                        "id": "currentAddress",
+                        "class": "form-control"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//textarea[@id='currentAddress']",
+                    "locator_id": "3",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614,
+                    "d_y": 604,
+                    "suggest_name": "currentadd129"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='currentAddress-wrapper']/div[2]/textarea",
+                    "locator_id": "3",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 604,
+                    "suggest_name": "currentadd129"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "currentAddressTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 604,
+                    "suggest_name": "currentadd129"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#currentAddress",
+                    "locator_id": "9",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 604,
+                    "suggest_name": "currentadd129"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "textarea#currentAddressTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 604,
+                    "suggest_name": "currentadd129"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//textarea",
+                    "locator_id": "3",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 604,
+                    "suggest_name": "currentadd129"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "form-controlTGWEBCOMMA7",
+                    "locator_id": "6",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 604,
+                    "suggest_name": "currentadd129"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22365.png"
+        },
+        {
+            "testcase_element": "ele_State77212927468313",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "css-19bb58m",
+                        "data-value": ""
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "class": "",
+                        "autocapitalize": "none",
+                        "autocomplete": "off",
+                        "autocorrect": "off",
+                        "id": "react-select-3-input",
+                        "spellcheck": "false",
+                        "tabindex": "0",
+                        "aria-autocomplete": "list",
+                        "aria-expanded": "false",
+                        "aria-haspopup": "true",
+                        "role": "combobox",
+                        "aria-activedescendant": "",
+                        "aria-describedby": "react-select-3-placeholder",
+                        "type": "text",
+                        "value": "",
+                        "style": "color: inherit; background: 0px center; opacity: 1; width: 100%; grid-area: 1 / 2; font: inherit; min-width: 2px; border: 0px; margin: 0px; outline: 0px; padding: 0px;"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='react-select-3-input']",
+                    "locator_id": "3",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 625,
+                    "d_y": 753,
+                    "suggest_name": "reactselec348"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='state']/div/div/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 625.4375,
+                    "d_y": 753,
+                    "suggest_name": "reactselec348"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "react-select-3-inputTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 625.4375,
+                    "d_y": 753,
+                    "suggest_name": "reactselec348"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#react-select-3-input",
+                    "locator_id": "9",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 625.4375,
+                    "d_y": 753,
+                    "suggest_name": "reactselec348"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#react-select-3-inputTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 625.4375,
+                    "d_y": 753,
+                    "suggest_name": "reactselec348"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[10]/div[2]/div/div/div/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 625.4375,
+                    "d_y": 753,
+                    "suggest_name": "reactselec348"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22366.png"
+        },
+        {
+            "testcase_element": "ele_City80212927468313",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "css-1mkvw8y",
+                        "data-value": ""
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "class": "",
+                        "disabled": "",
+                        "autocapitalize": "none",
+                        "autocomplete": "off",
+                        "autocorrect": "off",
+                        "id": "react-select-4-input",
+                        "spellcheck": "false",
+                        "tabindex": "0",
+                        "aria-autocomplete": "list",
+                        "aria-expanded": "false",
+                        "aria-haspopup": "true",
+                        "role": "combobox",
+                        "aria-activedescendant": "",
+                        "aria-describedby": "react-select-4-placeholder",
+                        "type": "text",
+                        "value": "",
+                        "style": "color: inherit; background: 0px center; opacity: 1; width: 100%; grid-area: 1 / 2; font: inherit; min-width: 2px; border: 0px; margin: 0px; outline: 0px; padding: 0px;"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='react-select-4-input']",
+                    "locator_id": "3",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 988,
+                    "d_y": 753,
+                    "suggest_name": "reactselec063"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='city']/div/div/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 988.4375,
+                    "d_y": 753,
+                    "suggest_name": "reactselec063"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "react-select-4-inputTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 988.4375,
+                    "d_y": 753,
+                    "suggest_name": "reactselec063"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#react-select-4-input",
+                    "locator_id": "9",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 988.4375,
+                    "d_y": 753,
+                    "suggest_name": "reactselec063"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#react-select-4-inputTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 988.4375,
+                    "d_y": 753,
+                    "suggest_name": "reactselec063"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[3]/div/div/div/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 24,
+                    "d_w": 4,
+                    "d_x": 988.4375,
+                    "d_y": 753,
+                    "suggest_name": "reactselec063"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22367.png"
+        },
+        {
+            "testcase_element": "ele_Submit81212927468313",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "text-right col-md-2 col-sm-12"
+                    },
+                    "tg_text": "Submit"
+                },
+                "current_element_attrs": {
+                    "tag": "button",
+                    "tg_attributes": {
+                        "type": "submit",
+                        "id": "submit",
+                        "class": "btn btn-primary"
+                    },
+                    "tg_text": "Submit"
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//button[@id='submit']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249,
+                    "d_y": 808,
+                    "suggest_name": "submit332"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//form[@id='userForm']/div[11]/div/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit332"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "submitTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit332"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#submit",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit332"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "button#submitTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit332"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit332"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "btn btn-primaryTGWEBCOMMA34",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit332"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22368.png"
+        },
+        {
+            "testcase_element": "ele_Thanksforsubmittingthediv84213039795959",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "modal-header"
+                    },
+                    "tg_text": "Thanks for submitting the form"
+                },
+                "current_element_attrs": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "modal-title h4",
+                        "id": "example-modal-sizes-title-lg"
+                    },
+                    "tg_text": "Thanks for submitting the form"
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//div[@id='example-modal-sizes-title-lg']",
+                    "locator_id": "3",
+                    "d_h": 36,
+                    "d_w": 353,
+                    "d_x": 577,
+                    "d_y": 45,
+                    "suggest_name": "thanksfors817"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "example-modal-sizes-title-lgTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 36,
+                    "d_w": 353,
+                    "d_x": 577,
+                    "d_y": 45,
+                    "suggest_name": "thanksfors817"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#example-modal-sizes-title-lg",
+                    "locator_id": "9",
+                    "d_h": 36,
+                    "d_w": 353,
+                    "d_x": 577,
+                    "d_y": 45,
+                    "suggest_name": "thanksfors817"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "div#example-modal-sizes-title-lgTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 36,
+                    "d_w": 353,
+                    "d_x": 577,
+                    "d_y": 45,
+                    "suggest_name": "thanksfors817"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[3]/div/div/div/div",
+                    "locator_id": "3",
+                    "d_h": 36,
+                    "d_w": 353,
+                    "d_x": 577,
+                    "d_y": 45,
+                    "suggest_name": "thanksfors817"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "modal-title h4TGWEBCOMMA1",
+                    "locator_id": "6",
+                    "d_h": 36,
+                    "d_w": 353,
+                    "d_x": 577,
+                    "d_y": 45,
+                    "suggest_name": "thanksfors817"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22369.png"
+        },
+        {
+            "testcase_element": "ele_StudentNametd88213039795959",
+            "tg_text": "",
+            "sibling_selector": "",
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//td[contains(text(),'John Doe')]",
+                    "locator_id": "3",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873,
+                    "d_y": 155,
+                    "suggest_name": "johndoe910"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "td:nth-of-type(2)",
+                    "locator_id": "9",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873.453125,
+                    "d_y": 155.5,
+                    "suggest_name": "johndoe910"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "html > body > div:nth-of-type(3) > div > div > div:nth-of-type(2) > div > table > tbody > tr > td:nth-of-type(2)TGWEBCOMMA9",
+                    "locator_id": "9",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873.453125,
+                    "d_y": 155.5,
+                    "suggest_name": "johndoe910"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//td[2]",
+                    "locator_id": "3",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873.453125,
+                    "d_y": 155.5,
+                    "suggest_name": "johndoe910"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22370.png"
+        },
+        {
+            "testcase_element": "ele_StudentEmailtd90213039795959",
+            "tg_text": "",
+            "sibling_selector": "",
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//td[contains(text(),'john.doe@example.com')]",
+                    "locator_id": "3",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873,
+                    "d_y": 196,
+                    "suggest_name": "johndoeexa538"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "tr:nth-of-type(2) > td:nth-of-type(2)",
+                    "locator_id": "9",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873.453125,
+                    "d_y": 196.5,
+                    "suggest_name": "johndoeexa538"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "html > body > div:nth-of-type(3) > div > div > div:nth-of-type(2) > div > table > tbody > tr:nth-of-type(2) > td:nth-of-type(2)TGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873.453125,
+                    "d_y": 196.5,
+                    "suggest_name": "johndoeexa538"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//tr[2]/td[2]",
+                    "locator_id": "3",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873.453125,
+                    "d_y": 196.5,
+                    "suggest_name": "johndoeexa538"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22371.png"
+        },
+        {
+            "testcase_element": "ele_Gendertd92213039795959",
+            "tg_text": "",
+            "sibling_selector": "",
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//td[contains(text(),'Male')]",
+                    "locator_id": "3",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873,
+                    "d_y": 237,
+                    "suggest_name": "male673"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "tr:nth-of-type(3) > td:nth-of-type(2)",
+                    "locator_id": "9",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873.453125,
+                    "d_y": 237.5,
+                    "suggest_name": "male673"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "html > body > div:nth-of-type(3) > div > div > div:nth-of-type(2) > div > table > tbody > tr:nth-of-type(3) > td:nth-of-type(2)TGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873.453125,
+                    "d_y": 237.5,
+                    "suggest_name": "male673"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//tr[3]/td[2]",
+                    "locator_id": "3",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873.453125,
+                    "d_y": 237.5,
+                    "suggest_name": "male673"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22372.png"
+        },
+        {
+            "testcase_element": "ele_Mobiletd94213039795959",
+            "tg_text": "",
+            "sibling_selector": "",
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//td[contains(text(),'9876543210')]",
+                    "locator_id": "3",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873,
+                    "d_y": 278,
+                    "suggest_name": "tdtgwebcom653"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "tr:nth-of-type(4) > td:nth-of-type(2)",
+                    "locator_id": "9",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873.453125,
+                    "d_y": 278.5,
+                    "suggest_name": "tdtgwebcom653"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "html > body > div:nth-of-type(3) > div > div > div:nth-of-type(2) > div > table > tbody > tr:nth-of-type(4) > td:nth-of-type(2)TGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873.453125,
+                    "d_y": 278.5,
+                    "suggest_name": "tdtgwebcom653"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//tr[4]/td[2]",
+                    "locator_id": "3",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873.453125,
+                    "d_y": 278.5,
+                    "suggest_name": "tdtgwebcom653"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22373.png"
+        },
+        {
+            "testcase_element": "ele_DateofBirthtd96213039795959",
+            "tg_text": "",
+            "sibling_selector": "",
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//td[contains(text(),'08 July,2026')]",
+                    "locator_id": "3",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873,
+                    "d_y": 319,
+                    "suggest_name": "tdtgwebcom759"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "tr:nth-of-type(5) > td:nth-of-type(2)",
+                    "locator_id": "9",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873.453125,
+                    "d_y": 319.5,
+                    "suggest_name": "tdtgwebcom759"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "html > body > div:nth-of-type(3) > div > div > div:nth-of-type(2) > div > table > tbody > tr:nth-of-type(5) > td:nth-of-type(2)TGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873.453125,
+                    "d_y": 319.5,
+                    "suggest_name": "tdtgwebcom759"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//tr[5]/td[2]",
+                    "locator_id": "3",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873.453125,
+                    "d_y": 319.5,
+                    "suggest_name": "tdtgwebcom759"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22374.png"
+        },
+        {
+            "testcase_element": "ele_Hobbiestd99213039795959",
+            "tg_text": "",
+            "sibling_selector": "",
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//td[contains(text(),'Sports, Reading, Music')]",
+                    "locator_id": "3",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873,
+                    "d_y": 401,
+                    "suggest_name": "sportsread344"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "tr:nth-of-type(7) > td:nth-of-type(2)",
+                    "locator_id": "9",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873.453125,
+                    "d_y": 401.5,
+                    "suggest_name": "sportsread344"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "html > body > div:nth-of-type(3) > div > div > div:nth-of-type(2) > div > table > tbody > tr:nth-of-type(7) > td:nth-of-type(2)TGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873.453125,
+                    "d_y": 401.5,
+                    "suggest_name": "sportsread344"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//tr[7]/td[2]",
+                    "locator_id": "3",
+                    "d_h": 41,
+                    "d_w": 469,
+                    "d_x": 873.453125,
+                    "d_y": 401.5,
+                    "suggest_name": "sportsread344"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22375.png"
+        },
+        {
+            "testcase_element": "ele_Addresstd101213039795959",
+            "tg_text": "",
+            "sibling_selector": "",
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//td[contains(text(),'Address')]",
+                    "locator_id": "3",
+                    "d_h": 41,
+                    "d_w": 296,
+                    "d_x": 577,
+                    "d_y": 483,
+                    "suggest_name": "address834"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "tr:nth-of-type(9) > td",
+                    "locator_id": "9",
+                    "d_h": 41,
+                    "d_w": 296,
+                    "d_x": 577.5,
+                    "d_y": 483.5,
+                    "suggest_name": "address834"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "html > body > div:nth-of-type(3) > div > div > div:nth-of-type(2) > div > table > tbody > tr:nth-of-type(9) > tdTGWEBCOMMA1",
+                    "locator_id": "9",
+                    "d_h": 41,
+                    "d_w": 296,
+                    "d_x": 577.5,
+                    "d_y": 483.5,
+                    "suggest_name": "address834"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//tr[9]/td",
+                    "locator_id": "3",
+                    "d_h": 41,
+                    "d_w": 296,
+                    "d_x": 577.5,
+                    "d_y": 483.5,
+                    "suggest_name": "address834"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22376.png"
+        },
+        {
+            "testcase_element": "ele_StateandCitytd102213039795959",
+            "tg_text": "",
+            "sibling_selector": "",
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//td[contains(text(),'State and City')]",
+                    "locator_id": "3",
+                    "d_h": 41,
+                    "d_w": 296,
+                    "d_x": 577,
+                    "d_y": 524,
+                    "suggest_name": "stateandci085"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "tr:nth-of-type(10) > td",
+                    "locator_id": "9",
+                    "d_h": 41,
+                    "d_w": 296,
+                    "d_x": 577.5,
+                    "d_y": 524.5,
+                    "suggest_name": "stateandci085"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "html > body > div:nth-of-type(3) > div > div > div:nth-of-type(2) > div > table > tbody > tr:nth-of-type(10) > tdTGWEBCOMMA1",
+                    "locator_id": "9",
+                    "d_h": 41,
+                    "d_w": 296,
+                    "d_x": 577.5,
+                    "d_y": 524.5,
+                    "suggest_name": "stateandci085"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//tr[10]/td",
+                    "locator_id": "3",
+                    "d_h": 41,
+                    "d_w": 296,
+                    "d_x": 577.5,
+                    "d_y": 524.5,
+                    "suggest_name": "stateandci085"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22377.png"
+        },
+        {
+            "testcase_element": "ele_Close103213039795959",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "modal-footer"
+                    },
+                    "tg_text": "Close"
+                },
+                "current_element_attrs": {
+                    "tag": "button",
+                    "tg_attributes": {
+                        "type": "button",
+                        "id": "closeLargeModal",
+                        "class": "btn btn-primary"
+                    },
+                    "tg_text": "Close"
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//button[@id='closeLargeModal']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 67,
+                    "d_x": 1276,
+                    "d_y": 615,
+                    "suggest_name": "close891"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "closeLargeModalTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 67,
+                    "d_x": 1276.390625,
+                    "d_y": 615,
+                    "suggest_name": "close891"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#closeLargeModal",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 67,
+                    "d_x": 1276.390625,
+                    "d_y": 615,
+                    "suggest_name": "close891"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "button#closeLargeModalTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 67,
+                    "d_x": 1276.390625,
+                    "d_y": 615,
+                    "suggest_name": "close891"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[3]/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 67,
+                    "d_x": 1276.390625,
+                    "d_y": 615,
+                    "suggest_name": "close891"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "btn btn-primaryTGWEBCOMMA35",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 67,
+                    "d_x": 1276.390625,
+                    "d_y": 615,
+                    "suggest_name": "close891"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22378.png"
+        },
+        {
+            "testcase_element": "ele_Submit81175208716539",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "text-right col-md-2 col-sm-12"
+                    },
+                    "tg_text": "Submit"
+                },
+                "current_element_attrs": {
+                    "tag": "button",
+                    "tg_attributes": {
+                        "type": "submit",
+                        "id": "submit",
+                        "class": "btn btn-primary"
+                    },
+                    "tg_text": "Submit"
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//button[@id='submit']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249,
+                    "d_y": 808,
+                    "suggest_name": "submit364"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//form[@id='userForm']/div[11]/div/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit364"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "submitTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit364"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#submit",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit364"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "button#submitTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit364"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit364"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "btn btn-primaryTGWEBCOMMA34",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit364"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22379.png"
+        },
+        {
+            "testcase_element": "ele_Submit81175218582079",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "text-right col-md-2 col-sm-12"
+                    },
+                    "tg_text": "Submit"
+                },
+                "current_element_attrs": {
+                    "tag": "button",
+                    "tg_attributes": {
+                        "type": "submit",
+                        "id": "submit",
+                        "class": "btn btn-primary"
+                    },
+                    "tg_text": "Submit"
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//button[@id='submit']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249,
+                    "d_y": 808,
+                    "suggest_name": "submit407"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//form[@id='userForm']/div[11]/div/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit407"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "submitTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit407"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#submit",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit407"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "button#submitTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit407"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit407"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "btn btn-primaryTGWEBCOMMA34",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit407"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22380.png"
+        },
+        {
+            "testcase_element": "ele_Submit81175301829707",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "text-right col-md-2 col-sm-12"
+                    },
+                    "tg_text": "Submit"
+                },
+                "current_element_attrs": {
+                    "tag": "button",
+                    "tg_attributes": {
+                        "type": "submit",
+                        "id": "submit",
+                        "class": "btn btn-primary"
+                    },
+                    "tg_text": "Submit"
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//button[@id='submit']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249,
+                    "d_y": 808,
+                    "suggest_name": "submit993"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//form[@id='userForm']/div[11]/div/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit993"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "submitTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit993"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#submit",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit993"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "button#submitTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit993"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit993"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "btn btn-primaryTGWEBCOMMA34",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit993"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22381.png"
+        },
+        {
+            "testcase_element": "ele_Submit81180332226125",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "text-right col-md-2 col-sm-12"
+                    },
+                    "tg_text": "Submit"
+                },
+                "current_element_attrs": {
+                    "tag": "button",
+                    "tg_attributes": {
+                        "type": "submit",
+                        "id": "submit",
+                        "class": "btn btn-primary"
+                    },
+                    "tg_text": "Submit"
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//button[@id='submit']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249,
+                    "d_y": 808,
+                    "suggest_name": "submit610"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//form[@id='userForm']/div[11]/div/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit610"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "submitTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit610"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#submit",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit610"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "button#submitTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit610"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit610"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "btn btn-primaryTGWEBCOMMA34",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit610"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22382.png"
+        },
+        {
+            "testcase_element": "ele_Practiceheading41181009394430",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "practice-form-wrapper"
+                    },
+                    "tg_text": "Practice FormStudent Registration FormNameEmailGen..."
+                },
+                "current_element_attrs": {
+                    "tag": "h1",
+                    "tg_attributes": {
+                        "class": "text-center"
+                    },
+                    "tg_text": "Practice Form"
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//h1[contains(text(),'Practice Form')]",
+                    "locator_id": "3",
+                    "d_h": 74,
+                    "d_w": 1065,
+                    "d_x": 342,
+                    "d_y": 124,
+                    "suggest_name": "practicefo157"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='root']/div/div/div/div[2]/div/h1",
+                    "locator_id": "3",
+                    "d_h": 74,
+                    "d_w": 1065,
+                    "d_x": 342.1875,
+                    "d_y": 124,
+                    "suggest_name": "practicefo157"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "h1.text-center",
+                    "locator_id": "9",
+                    "d_h": 74,
+                    "d_w": 1065,
+                    "d_x": 342.1875,
+                    "d_y": 124,
+                    "suggest_name": "practicefo157"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "div#root > div > div > div > div:nth-of-type(2) > div > h1TGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 74,
+                    "d_w": 1065,
+                    "d_x": 342.1875,
+                    "d_y": 124,
+                    "suggest_name": "practicefo157"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//h1",
+                    "locator_id": "3",
+                    "d_h": 74,
+                    "d_w": 1065,
+                    "d_x": 342.1875,
+                    "d_y": 124,
+                    "suggest_name": "practicefo157"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "text-centerTGWEBCOMMA1",
+                    "locator_id": "6",
+                    "d_h": 74,
+                    "d_w": 1065,
+                    "d_x": 342.1875,
+                    "d_y": 124,
+                    "suggest_name": "practicefo157"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22383.png"
+        },
+        {
+            "testcase_element": "ele_FirstName44181009394430",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "col-md-4 col-sm-6"
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "required": "",
+                        "autocomplete": "off",
+                        "placeholder": "First Name",
+                        "id": "firstName",
+                        "class": " mr-sm-2 form-control",
+                        "type": "text"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='firstName']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614,
+                    "d_y": 255,
+                    "suggest_name": "firstname578"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='userName-wrapper']/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614.4375,
+                    "d_y": 255,
+                    "suggest_name": "firstname578"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "firstNameTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614.4375,
+                    "d_y": 255,
+                    "suggest_name": "firstname578"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#firstName",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614.4375,
+                    "d_y": 255,
+                    "suggest_name": "firstname578"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#firstNameTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614.4375,
+                    "d_y": 255,
+                    "suggest_name": "firstname578"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614.4375,
+                    "d_y": 255,
+                    "suggest_name": "firstname578"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": " mr-sm-2 form-controlTGWEBCOMMA1",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614.4375,
+                    "d_y": 255,
+                    "suggest_name": "firstname578"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22384.png"
+        },
+        {
+            "testcase_element": "ele_LastName45181009394430",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "col-md-4 col-sm-6"
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "required": "",
+                        "autocomplete": "off",
+                        "placeholder": "Last Name",
+                        "id": "lastName",
+                        "class": " mr-sm-2 form-control",
+                        "type": "text"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='lastName']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068,
+                    "d_y": 255,
+                    "suggest_name": "lastname837"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='userName-wrapper']/div[4]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068.1875,
+                    "d_y": 255,
+                    "suggest_name": "lastname837"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "lastNameTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068.1875,
+                    "d_y": 255,
+                    "suggest_name": "lastname837"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#lastName",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068.1875,
+                    "d_y": 255,
+                    "suggest_name": "lastname837"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#lastNameTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068.1875,
+                    "d_y": 255,
+                    "suggest_name": "lastname837"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[4]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068.1875,
+                    "d_y": 255,
+                    "suggest_name": "lastname837"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": " mr-sm-2 form-controlTGWEBCOMMA2",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068.1875,
+                    "d_y": 255,
+                    "suggest_name": "lastname837"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22385.png"
+        },
+        {
+            "testcase_element": "ele_Email47181009394430",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "col-md-9 col-sm-12"
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "autocomplete": "off",
+                        "pattern": "^([a-zA-Z0-9_\\-\\.]+)@([a-zA-Z0-9_\\-\\.]+)\\.([a-zA-Z]{2,5})$",
+                        "placeholder": "name@example.com",
+                        "id": "userEmail",
+                        "class": "mr-sm-2 form-control",
+                        "type": "text"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='userEmail']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl304"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='userEmail-wrapper']/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl304"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "userEmailTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl304"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#userEmail",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl304"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#userEmailTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl304"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[2]/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl304"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "mr-sm-2 form-controlTGWEBCOMMA3",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl304"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22386.png"
+        },
+        {
+            "testcase_element": "ele_Male49181009394430",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "form-check form-check-inline"
+                    },
+                    "tg_text": "Male"
+                },
+                "next_sibling": {
+                    "tag": "label",
+                    "tg_attributes": {
+                        "title": "",
+                        "for": "gender-radio-1",
+                        "class": "form-check-label"
+                    },
+                    "tg_text": "Male"
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "required": "",
+                        "id": "gender-radio-1",
+                        "class": "form-check-input",
+                        "type": "radio",
+                        "value": "Male",
+                        "name": "gender"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='gender-radio-1']",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614,
+                    "d_y": 351,
+                    "suggest_name": "genderradi002"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='genterWrapper']/div[2]/div/input",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 351,
+                    "suggest_name": "genderradi002"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "gender-radio-1TGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 351,
+                    "suggest_name": "genderradi002"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#gender-radio-1",
+                    "locator_id": "9",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 351,
+                    "suggest_name": "genderradi002"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#gender-radio-1TGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 351,
+                    "suggest_name": "genderradi002"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[3]/div[2]/div/input",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 351,
+                    "suggest_name": "genderradi002"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "form-check-inputTGWEBCOMMA1",
+                    "locator_id": "6",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 351,
+                    "suggest_name": "genderradi002"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22387.png"
+        },
+        {
+            "testcase_element": "ele_MobileNumber57181009394430",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "col-md-9 col-sm-12"
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "required": "",
+                        "autocomplete": "off",
+                        "pattern": "\\d*",
+                        "minlength": "10",
+                        "maxlength": "10",
+                        "placeholder": "Mobile Number",
+                        "id": "userNumber",
+                        "class": " mr-sm-2 form-control",
+                        "type": "text"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='userNumber']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb529"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='userNumber-wrapper']/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb529"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "userNumberTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb529"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#userNumber",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb529"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#userNumberTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb529"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[4]/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb529"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": " mr-sm-2 form-controlTGWEBCOMMA4",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb529"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22388.png"
+        },
+        {
+            "testcase_element": "ele_Sports64181009394430",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "form-check form-check-inline"
+                    },
+                    "tg_text": "Sports"
+                },
+                "next_sibling": {
+                    "tag": "label",
+                    "tg_attributes": {
+                        "title": "",
+                        "for": "hobbies-checkbox-1",
+                        "class": "form-check-label"
+                    },
+                    "tg_text": "Sports"
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "id": "hobbies-checkbox-1",
+                        "class": "form-check-input",
+                        "type": "checkbox",
+                        "value": "1"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='hobbies-checkbox-1']",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614,
+                    "d_y": 525,
+                    "suggest_name": "hobbiesche680"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='hobbiesWrapper']/div[2]/div/input",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche680"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "hobbies-checkbox-1TGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche680"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#hobbies-checkbox-1",
+                    "locator_id": "9",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche680"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#hobbies-checkbox-1TGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche680"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[7]/div[2]/div/input",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche680"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "form-check-inputTGWEBCOMMA4",
+                    "locator_id": "6",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche680"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22389.png"
+        },
+        {
+            "testcase_element": "ele_CurrentAddress73181009394430",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "col-md-9 col-sm-12"
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "textarea",
+                    "tg_attributes": {
+                        "placeholder": "Current Address",
+                        "rows": "5",
+                        "cols": "20",
+                        "id": "currentAddress",
+                        "class": "form-control"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//textarea[@id='currentAddress']",
+                    "locator_id": "3",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614,
+                    "d_y": 604,
+                    "suggest_name": "currentadd175"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='currentAddress-wrapper']/div[2]/textarea",
+                    "locator_id": "3",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 604,
+                    "suggest_name": "currentadd175"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "currentAddressTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 604,
+                    "suggest_name": "currentadd175"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#currentAddress",
+                    "locator_id": "9",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 604,
+                    "suggest_name": "currentadd175"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "textarea#currentAddressTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 604,
+                    "suggest_name": "currentadd175"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//textarea",
+                    "locator_id": "3",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 604,
+                    "suggest_name": "currentadd175"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "form-controlTGWEBCOMMA7",
+                    "locator_id": "6",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 604,
+                    "suggest_name": "currentadd175"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22390.png"
+        },
+        {
+            "testcase_element": "ele_Submit81181009394430",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "text-right col-md-2 col-sm-12"
+                    },
+                    "tg_text": "Submit"
+                },
+                "current_element_attrs": {
+                    "tag": "button",
+                    "tg_attributes": {
+                        "type": "submit",
+                        "id": "submit",
+                        "class": "btn btn-primary"
+                    },
+                    "tg_text": "Submit"
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//button[@id='submit']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249,
+                    "d_y": 808,
+                    "suggest_name": "submit947"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//form[@id='userForm']/div[11]/div/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit947"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "submitTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit947"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#submit",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit947"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "button#submitTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit947"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit947"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "btn btn-primaryTGWEBCOMMA34",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit947"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22391.png"
+        },
+        {
+            "testcase_element": "ele_Practiceele41181020103853",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "practice-form-wrapper"
+                    },
+                    "tg_text": "Practice FormStudent Registration FormNameEmailGen..."
+                },
+                "current_element_attrs": {
+                    "tag": "h1",
+                    "tg_attributes": {
+                        "class": "text-center"
+                    },
+                    "tg_text": "Practice Form"
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//h1[contains(text(),'Practice Form')]",
+                    "locator_id": "3",
+                    "d_h": 74,
+                    "d_w": 1065,
+                    "d_x": 342,
+                    "d_y": 124,
+                    "suggest_name": "practicefo033"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='root']/div/div/div/div[2]/div/h1",
+                    "locator_id": "3",
+                    "d_h": 74,
+                    "d_w": 1065,
+                    "d_x": 342.1875,
+                    "d_y": 124,
+                    "suggest_name": "practicefo033"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "h1.text-center",
+                    "locator_id": "9",
+                    "d_h": 74,
+                    "d_w": 1065,
+                    "d_x": 342.1875,
+                    "d_y": 124,
+                    "suggest_name": "practicefo033"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "div#root > div > div > div > div:nth-of-type(2) > div > h1TGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 74,
+                    "d_w": 1065,
+                    "d_x": 342.1875,
+                    "d_y": 124,
+                    "suggest_name": "practicefo033"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//h1",
+                    "locator_id": "3",
+                    "d_h": 74,
+                    "d_w": 1065,
+                    "d_x": 342.1875,
+                    "d_y": 124,
+                    "suggest_name": "practicefo033"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "text-centerTGWEBCOMMA1",
+                    "locator_id": "6",
+                    "d_h": 74,
+                    "d_w": 1065,
+                    "d_x": 342.1875,
+                    "d_y": 124,
+                    "suggest_name": "practicefo033"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22392.png"
+        },
+        {
+            "testcase_element": "ele_FirstNameele44181020103853",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "col-md-4 col-sm-6"
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "required": "",
+                        "autocomplete": "off",
+                        "placeholder": "First Name",
+                        "id": "firstName",
+                        "class": " mr-sm-2 form-control",
+                        "type": "text"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='firstName']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614,
+                    "d_y": 255,
+                    "suggest_name": "firstname690"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='userName-wrapper']/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614.4375,
+                    "d_y": 255,
+                    "suggest_name": "firstname690"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "firstNameTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614.4375,
+                    "d_y": 255,
+                    "suggest_name": "firstname690"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#firstName",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614.4375,
+                    "d_y": 255,
+                    "suggest_name": "firstname690"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#firstNameTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614.4375,
+                    "d_y": 255,
+                    "suggest_name": "firstname690"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614.4375,
+                    "d_y": 255,
+                    "suggest_name": "firstname690"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": " mr-sm-2 form-controlTGWEBCOMMA1",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 614.4375,
+                    "d_y": 255,
+                    "suggest_name": "firstname690"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22393.png"
+        },
+        {
+            "testcase_element": "ele_LastNameele45181020103853",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "col-md-4 col-sm-6"
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "required": "",
+                        "autocomplete": "off",
+                        "placeholder": "Last Name",
+                        "id": "lastName",
+                        "class": " mr-sm-2 form-control",
+                        "type": "text"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='lastName']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068,
+                    "d_y": 255,
+                    "suggest_name": "lastname120"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='userName-wrapper']/div[4]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068.1875,
+                    "d_y": 255,
+                    "suggest_name": "lastname120"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "lastNameTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068.1875,
+                    "d_y": 255,
+                    "suggest_name": "lastname120"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#lastName",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068.1875,
+                    "d_y": 255,
+                    "suggest_name": "lastname120"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#lastNameTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068.1875,
+                    "d_y": 255,
+                    "suggest_name": "lastname120"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[4]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068.1875,
+                    "d_y": 255,
+                    "suggest_name": "lastname120"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": " mr-sm-2 form-controlTGWEBCOMMA2",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 339,
+                    "d_x": 1068.1875,
+                    "d_y": 255,
+                    "suggest_name": "lastname120"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22394.png"
+        },
+        {
+            "testcase_element": "ele_Emailele47181020103853",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "col-md-9 col-sm-12"
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "autocomplete": "off",
+                        "pattern": "^([a-zA-Z0-9_\\-\\.]+)@([a-zA-Z0-9_\\-\\.]+)\\.([a-zA-Z]{2,5})$",
+                        "placeholder": "name@example.com",
+                        "id": "userEmail",
+                        "class": "mr-sm-2 form-control",
+                        "type": "text"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='userEmail']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl050"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='userEmail-wrapper']/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl050"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "userEmailTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl050"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#userEmail",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl050"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#userEmailTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl050"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[2]/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl050"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "mr-sm-2 form-controlTGWEBCOMMA3",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 301,
+                    "suggest_name": "nameexampl050"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22395.png"
+        },
+        {
+            "testcase_element": "ele_Maleele49181020103853",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "form-check form-check-inline"
+                    },
+                    "tg_text": "Male"
+                },
+                "next_sibling": {
+                    "tag": "label",
+                    "tg_attributes": {
+                        "title": "",
+                        "for": "gender-radio-1",
+                        "class": "form-check-label"
+                    },
+                    "tg_text": "Male"
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "required": "",
+                        "id": "gender-radio-1",
+                        "class": "form-check-input",
+                        "type": "radio",
+                        "value": "Male",
+                        "name": "gender"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='gender-radio-1']",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614,
+                    "d_y": 351,
+                    "suggest_name": "genderradi832"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='genterWrapper']/div[2]/div/input",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 351,
+                    "suggest_name": "genderradi832"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "gender-radio-1TGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 351,
+                    "suggest_name": "genderradi832"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#gender-radio-1",
+                    "locator_id": "9",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 351,
+                    "suggest_name": "genderradi832"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#gender-radio-1TGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 351,
+                    "suggest_name": "genderradi832"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[3]/div[2]/div/input",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 351,
+                    "suggest_name": "genderradi832"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "form-check-inputTGWEBCOMMA1",
+                    "locator_id": "6",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 351,
+                    "suggest_name": "genderradi832"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22396.png"
+        },
+        {
+            "testcase_element": "ele_MobileNumberele57181020103853",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "col-md-9 col-sm-12"
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "required": "",
+                        "autocomplete": "off",
+                        "pattern": "\\d*",
+                        "minlength": "10",
+                        "maxlength": "10",
+                        "placeholder": "Mobile Number",
+                        "id": "userNumber",
+                        "class": " mr-sm-2 form-control",
+                        "type": "text"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='userNumber']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb969"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='userNumber-wrapper']/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb969"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "userNumberTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb969"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#userNumber",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb969"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#userNumberTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb969"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[4]/div[2]/input",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb969"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": " mr-sm-2 form-controlTGWEBCOMMA4",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 381,
+                    "suggest_name": "mobilenumb969"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22397.png"
+        },
+        {
+            "testcase_element": "ele_Sportsele64181020103853",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "form-check form-check-inline"
+                    },
+                    "tg_text": "Sports"
+                },
+                "next_sibling": {
+                    "tag": "label",
+                    "tg_attributes": {
+                        "title": "",
+                        "for": "hobbies-checkbox-1",
+                        "class": "form-check-label"
+                    },
+                    "tg_text": "Sports"
+                },
+                "current_element_attrs": {
+                    "tag": "input",
+                    "tg_attributes": {
+                        "id": "hobbies-checkbox-1",
+                        "class": "form-check-input",
+                        "type": "checkbox",
+                        "value": "1"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='hobbies-checkbox-1']",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614,
+                    "d_y": 525,
+                    "suggest_name": "hobbiesche702"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='hobbiesWrapper']/div[2]/div/input",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche702"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "hobbies-checkbox-1TGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche702"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#hobbies-checkbox-1",
+                    "locator_id": "9",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche702"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "input#hobbies-checkbox-1TGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche702"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[7]/div[2]/div/input",
+                    "locator_id": "3",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche702"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "form-check-inputTGWEBCOMMA4",
+                    "locator_id": "6",
+                    "d_h": 16,
+                    "d_w": 16,
+                    "d_x": 614.4375,
+                    "d_y": 525.5,
+                    "suggest_name": "hobbiesche702"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22398.png"
+        },
+        {
+            "testcase_element": "ele_CurrentAddressele73181020103853",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "col-md-9 col-sm-12"
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "textarea",
+                    "tg_attributes": {
+                        "placeholder": "Current Address",
+                        "rows": "5",
+                        "cols": "20",
+                        "id": "currentAddress",
+                        "class": "form-control"
+                    }
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//textarea[@id='currentAddress']",
+                    "locator_id": "3",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614,
+                    "d_y": 604,
+                    "suggest_name": "currentadd220"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='currentAddress-wrapper']/div[2]/textarea",
+                    "locator_id": "3",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 604,
+                    "suggest_name": "currentadd220"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "currentAddressTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 604,
+                    "suggest_name": "currentadd220"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#currentAddress",
+                    "locator_id": "9",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 604,
+                    "suggest_name": "currentadd220"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "textarea#currentAddressTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 604,
+                    "suggest_name": "currentadd220"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//textarea",
+                    "locator_id": "3",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 604,
+                    "suggest_name": "currentadd220"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "form-controlTGWEBCOMMA7",
+                    "locator_id": "6",
+                    "d_h": 134,
+                    "d_w": 793,
+                    "d_x": 614.4375,
+                    "d_y": 604,
+                    "suggest_name": "currentadd220"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22399.png"
+        },
+        {
+            "testcase_element": "ele_Submitele81181020103853",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "text-right col-md-2 col-sm-12"
+                    },
+                    "tg_text": "Submit"
+                },
+                "current_element_attrs": {
+                    "tag": "button",
+                    "tg_attributes": {
+                        "type": "submit",
+                        "id": "submit",
+                        "class": "btn btn-primary"
+                    },
+                    "tg_text": "Submit"
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//button[@id='submit']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249,
+                    "d_y": 808,
+                    "suggest_name": "submit839"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//form[@id='userForm']/div[11]/div/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit839"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "submitTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit839"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#submit",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit839"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "button#submitTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit839"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit839"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "btn btn-primaryTGWEBCOMMA34",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit839"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22400.png"
+        },
+        {
+            "testcase_element": "ele_Practicespan13183449145551",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "a",
+                    "tg_attributes": {
+                        "class": "router-link",
+                        "href": "/automation-practice-form",
+                        "data-discover": "true"
+                    },
+                    "tg_text": "Practice Form"
+                },
+                "previous_sibling": {
+                    "tag": "svg",
+                    "tg_attributes": {
+                        "stroke": "currentColor",
+                        "fill": "currentColor",
+                        "stroke-width": "0",
+                        "viewBox": "0 0 1024 1024",
+                        "height": "1em",
+                        "width": "1em",
+                        "xmlns": "http://www.w3.org/2000/svg"
+                    }
+                },
+                "current_element_attrs": {
+                    "tag": "span",
+                    "tg_attributes": {
+                        "class": "text"
+                    },
+                    "tg_text": "Practice Form"
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//span[contains(text(),'Practice Form')]",
+                    "locator_id": "3",
+                    "d_h": 22,
+                    "d_w": 115,
+                    "d_x": 81,
+                    "d_y": 338,
+                    "suggest_name": "practicefo928"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "xpath=(//li[@id='item-0']/a/span)[2]",
+                    "locator_id": "3",
+                    "d_h": 22,
+                    "d_w": 115,
+                    "d_x": 81.84375,
+                    "d_y": 338.8125,
+                    "suggest_name": "practicefo928"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "div.element-list.accordion-collapse.collapse.show > ul.menu-list > #item-0 > a.router-link > span.text",
+                    "locator_id": "9",
+                    "d_h": 22,
+                    "d_w": 115,
+                    "d_x": 81.84375,
+                    "d_y": 338.8125,
+                    "suggest_name": "practicefo928"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "li#item-0 > a > spanTGWEBCOMMA5",
+                    "locator_id": "9",
+                    "d_h": 22,
+                    "d_w": 115,
+                    "d_x": 81.84375,
+                    "d_y": 338.8125,
+                    "suggest_name": "practicefo928"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[2]/div/ul/li/a/span",
+                    "locator_id": "3",
+                    "d_h": 22,
+                    "d_w": 115,
+                    "d_x": 81.84375,
+                    "d_y": 338.8125,
+                    "suggest_name": "practicefo928"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "textTGWEBCOMMA10",
+                    "locator_id": "6",
+                    "d_h": 22,
+                    "d_w": 115,
+                    "d_x": 81.84375,
+                    "d_y": 338.8125,
+                    "suggest_name": "practicefo928"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22433.png"
+        },
+        {
+            "testcase_element": "ele_Submit81183547680869",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "text-right col-md-2 col-sm-12"
+                    },
+                    "tg_text": "Submit"
+                },
+                "current_element_attrs": {
+                    "tag": "button",
+                    "tg_attributes": {
+                        "type": "submit",
+                        "id": "submit",
+                        "class": "btn btn-primary"
+                    },
+                    "tg_text": "Submit"
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//button[@id='submit']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249,
+                    "d_y": 808,
+                    "suggest_name": "submit925"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//form[@id='userForm']/div[11]/div/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit925"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "submitTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit925"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#submit",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit925"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "button#submitTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit925"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit925"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "btn btn-primaryTGWEBCOMMA34",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit925"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22434.png"
+        },
+        {
+            "testcase_element": "ele_Submit81183607722213",
+            "tg_text": "",
+            "sibling_selector": {
+                "parent": {
+                    "tag": "div",
+                    "tg_attributes": {
+                        "class": "text-right col-md-2 col-sm-12"
+                    },
+                    "tg_text": "Submit"
+                },
+                "current_element_attrs": {
+                    "tag": "button",
+                    "tg_attributes": {
+                        "type": "submit",
+                        "id": "submit",
+                        "class": "btn btn-primary"
+                    },
+                    "tg_text": "Submit"
+                }
+            },
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//button[@id='submit']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249,
+                    "d_y": 808,
+                    "suggest_name": "submit569"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//form[@id='userForm']/div[11]/div/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit569"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "submitTGWEBCOMMA1",
+                    "locator_id": "7",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit569"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#submit",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit569"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "button#submitTGWEBCOMMA0",
+                    "locator_id": "9",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit569"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div/button",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit569"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "btn btn-primaryTGWEBCOMMA34",
+                    "locator_id": "6",
+                    "d_h": 38,
+                    "d_w": 79,
+                    "d_x": 1249.703125,
+                    "d_y": 808,
+                    "suggest_name": "submit569"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.5.24/s/ele-imgs/387/22435.png"
+        }
+    ]
+}

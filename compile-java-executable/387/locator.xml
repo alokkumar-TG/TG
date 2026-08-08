@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<locators>
+  <locator name="ele_FirstName44212927468313">
+    <element type="xpath">//input[@id='firstName']</element>
+    <element type="xpath">//div[@id='userName-wrapper']/div[2]/input</element>
+    <element type="id">firstNameTGWEBCOMMA1</element>
+    <element type="css">#firstName</element>
+    <element type="css">input#firstNameTGWEBCOMMA0</element>
+    <element type="xpath">//input</element>
+    <element type="class"> mr-sm-2 form-controlTGWEBCOMMA1</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22355.png</element>
+  </locator>
+  <locator name="ele_LastName45212927468313">
+    <element type="xpath">//input[@id='lastName']</element>
+    <element type="xpath">//div[@id='userName-wrapper']/div[4]/input</element>
+    <element type="id">lastNameTGWEBCOMMA1</element>
+    <element type="css">#lastName</element>
+    <element type="css">input#lastNameTGWEBCOMMA0</element>
+    <element type="xpath">//div[4]/input</element>
+    <element type="class"> mr-sm-2 form-controlTGWEBCOMMA2</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22356.png</element>
+  </locator>
+  <locator name="ele_Email47212927468313">
+    <element type="xpath">//input[@id='userEmail']</element>
+    <element type="xpath">//div[@id='userEmail-wrapper']/div[2]/input</element>
+    <element type="id">userEmailTGWEBCOMMA1</element>
+    <element type="css">#userEmail</element>
+    <element type="css">input#userEmailTGWEBCOMMA0</element>
+    <element type="xpath">//div[2]/div[2]/input</element>
+    <element type="class">mr-sm-2 form-controlTGWEBCOMMA3</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22357.png</element>
+  </locator>
+  <locator name="ele_Male49212927468313">
+    <element type="xpath">//input[@id='gender-radio-1']</element>
+    <element type="xpath">//div[@id='genterWrapper']/div[2]/div/input</element>
+    <element type="id">gender-radio-1TGWEBCOMMA1</element>
+    <element type="css">#gender-radio-1</element>
+    <element type="css">input#gender-radio-1TGWEBCOMMA0</element>
+    <element type="xpath">//div[3]/div[2]/div/input</element>
+    <element type="class">form-check-inputTGWEBCOMMA1</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22358.png</element>
+  </locator>
+  <locator name="ele_MobileNumber57212927468313">
+    <element type="xpath">//input[@id='userNumber']</element>
+    <element type="xpath">//div[@id='userNumber-wrapper']/div[2]/input</element>
+    <element type="id">userNumberTGWEBCOMMA1</element>
+    <element type="css">#userNumber</element>
+    <element type="css">input#userNumberTGWEBCOMMA0</element>
+    <element type="xpath">//div[4]/div[2]/input</element>
+    <element type="class"> mr-sm-2 form-controlTGWEBCOMMA4</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22359.png</element>
+  </locator>
+  <locator name="ele_DateofBirth59212927468313">
+    <element type="xpath">//input[@id='dateOfBirthInput']</element>
+    <element type="xpath">//div[@id='dateOfBirth']/div/div/input</element>
+    <element type="id">dateOfBirthInputTGWEBCOMMA1</element>
+    <element type="css">#dateOfBirthInput</element>
+    <element type="css">input#dateOfBirthInputTGWEBCOMMA0</element>
+    <element type="xpath">//div[2]/div/div/input</element>
+    <element type="class">form-controlTGWEBCOMMA5</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22360.png</element>
+  </locator>
+  <locator name="ele_Subjects62212927468313">
+    <element type="xpath">//input[@id='subjectsInput']</element>
+    <element type="xpath">//div[@id='subjectsContainer']/div/div/div[2]/input</element>
+    <element type="id">subjectsInputTGWEBCOMMA1</element>
+    <element type="css">#subjectsInput</element>
+    <element type="css">input#subjectsInputTGWEBCOMMA0</element>
+    <element type="xpath">//div/div/div/div[2]/input</element>
+    <element type="class">subjects-auto-complete__inputTGWEBCOMMA1</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22361.png</element>
+  </locator>
+  <locator name="ele_Sports64212927468313">
+    <element type="xpath">//input[@id='hobbies-checkbox-1']</element>
+    <element type="xpath">//div[@id='hobbiesWrapper']/div[2]/div/input</element>
+    <element type="id">hobbies-checkbox-1TGWEBCOMMA1</element>
+    <element type="css">#hobbies-checkbox-1</element>
+    <element type="css">input#hobbies-checkbox-1TGWEBCOMMA0</element>
+    <element type="xpath">//div[7]/div[2]/div/input</element>
+    <element type="class">form-check-inputTGWEBCOMMA4</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22362.png</element>
+  </locator>
+  <locator name="ele_Reading66212927468313">
+    <element type="xpath">//input[@id='hobbies-checkbox-2']</element>
+    <element type="xpath">//div[@id='hobbiesWrapper']/div[2]/div[2]/input</element>
+    <element type="id">hobbies-checkbox-2TGWEBCOMMA1</element>
+    <element type="css">#hobbies-checkbox-2</element>
+    <element type="css">input#hobbies-checkbox-2TGWEBCOMMA0</element>
+    <element type="xpath">//div[7]/div[2]/div[2]/input</element>
+    <element type="class">form-check-inputTGWEBCOMMA5</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22363.png</element>
+  </locator>
+  <locator name="ele_Music68212927468313">
+    <element type="xpath">//input[@id='hobbies-checkbox-3']</element>
+    <element type="xpath">//div[@id='hobbiesWrapper']/div[2]/div[3]/input</element>
+    <element type="id">hobbies-checkbox-3TGWEBCOMMA1</element>
+    <element type="css">#hobbies-checkbox-3</element>
+    <element type="css">input#hobbies-checkbox-3TGWEBCOMMA0</element>
+    <element type="xpath">//div[7]/div[2]/div[3]/input</element>
+    <element type="class">form-check-inputTGWEBCOMMA6</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22364.png</element>
+  </locator>
+  <locator name="ele_CurrentAddress73212927468313">
+    <element type="xpath">//textarea[@id='currentAddress']</element>
+    <element type="xpath">//div[@id='currentAddress-wrapper']/div[2]/textarea</element>
+    <element type="id">currentAddressTGWEBCOMMA1</element>
+    <element type="css">#currentAddress</element>
+    <element type="css">textarea#currentAddressTGWEBCOMMA0</element>
+    <element type="xpath">//textarea</element>
+    <element type="class">form-controlTGWEBCOMMA7</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22365.png</element>
+  </locator>
+  <locator name="ele_State77212927468313">
+    <element type="xpath">//input[@id='react-select-3-input']</element>
+    <element type="xpath">//div[@id='state']/div/div/div[2]/input</element>
+    <element type="id">react-select-3-inputTGWEBCOMMA1</element>
+    <element type="css">#react-select-3-input</element>
+    <element type="css">input#react-select-3-inputTGWEBCOMMA0</element>
+    <element type="xpath">//div[10]/div[2]/div/div/div/div[2]/input</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22366.png</element>
+  </locator>
+  <locator name="ele_City80212927468313">
+    <element type="xpath">//input[@id='react-select-4-input']</element>
+    <element type="xpath">//div[@id='city']/div/div/div[2]/input</element>
+    <element type="id">react-select-4-inputTGWEBCOMMA1</element>
+    <element type="css">#react-select-4-input</element>
+    <element type="css">input#react-select-4-inputTGWEBCOMMA0</element>
+    <element type="xpath">//div[3]/div/div/div/div[2]/input</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22367.png</element>
+  </locator>
+  <locator name="ele_Submit81212927468313">
+    <element type="xpath">//button[@id='submit']</element>
+    <element type="xpath">//form[@id='userForm']/div[11]/div/button</element>
+    <element type="id">submitTGWEBCOMMA1</element>
+    <element type="css">#submit</element>
+    <element type="css">button#submitTGWEBCOMMA0</element>
+    <element type="xpath">//div/button</element>
+    <element type="class">btn btn-primaryTGWEBCOMMA34</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22368.png</element>
+  </locator>
+  <locator name="ele_Thanksforsubmittingthediv84213039795959">
+    <element type="xpath">//div[@id='example-modal-sizes-title-lg']</element>
+    <element type="id">example-modal-sizes-title-lgTGWEBCOMMA1</element>
+    <element type="css">#example-modal-sizes-title-lg</element>
+    <element type="css">div#example-modal-sizes-title-lgTGWEBCOMMA0</element>
+    <element type="xpath">//div[3]/div/div/div/div</element>
+    <element type="class">modal-title h4TGWEBCOMMA1</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22369.png</element>
+  </locator>
+  <locator name="ele_StudentNametd88213039795959">
+    <element type="xpath">//td[contains(text(),'John Doe')]</element>
+    <element type="css">td:nth-of-type(2)</element>
+    <element type="css">html &gt; body &gt; div:nth-of-type(3) &gt; div &gt; div &gt; div:nth-of-type(2) &gt; div &gt; table &gt; tbody &gt; tr &gt; td:nth-of-type(2)TGWEBCOMMA9</element>
+    <element type="xpath">//td[2]</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22370.png</element>
+  </locator>
+  <locator name="ele_StudentEmailtd90213039795959">
+    <element type="xpath">//td[contains(text(),'john.doe@example.com')]</element>
+    <element type="css">tr:nth-of-type(2) &gt; td:nth-of-type(2)</element>
+    <element type="css">html &gt; body &gt; div:nth-of-type(3) &gt; div &gt; div &gt; div:nth-of-type(2) &gt; div &gt; table &gt; tbody &gt; tr:nth-of-type(2) &gt; td:nth-of-type(2)TGWEBCOMMA0</element>
+    <element type="xpath">//tr[2]/td[2]</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22371.png</element>
+  </locator>
+  <locator name="ele_Gendertd92213039795959">
+    <element type="xpath">//td[contains(text(),'Male')]</element>
+    <element type="css">tr:nth-of-type(3) &gt; td:nth-of-type(2)</element>
+    <element type="css">html &gt; body &gt; div:nth-of-type(3) &gt; div &gt; div &gt; div:nth-of-type(2) &gt; div &gt; table &gt; tbody &gt; tr:nth-of-type(3) &gt; td:nth-of-type(2)TGWEBCOMMA0</element>
+    <element type="xpath">//tr[3]/td[2]</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22372.png</element>
+  </locator>
+  <locator name="ele_Mobiletd94213039795959">
+    <element type="xpath">//td[contains(text(),'9876543210')]</element>
+    <element type="css">tr:nth-of-type(4) &gt; td:nth-of-type(2)</element>
+    <element type="css">html &gt; body &gt; div:nth-of-type(3) &gt; div &gt; div &gt; div:nth-of-type(2) &gt; div &gt; table &gt; tbody &gt; tr:nth-of-type(4) &gt; td:nth-of-type(2)TGWEBCOMMA0</element>
+    <element type="xpath">//tr[4]/td[2]</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22373.png</element>
+  </locator>
+  <locator name="ele_DateofBirthtd96213039795959">
+    <element type="xpath">//td[contains(text(),'08 July,2026')]</element>
+    <element type="css">tr:nth-of-type(5) &gt; td:nth-of-type(2)</element>
+    <element type="css">html &gt; body &gt; div:nth-of-type(3) &gt; div &gt; div &gt; div:nth-of-type(2) &gt; div &gt; table &gt; tbody &gt; tr:nth-of-type(5) &gt; td:nth-of-type(2)TGWEBCOMMA0</element>
+    <element type="xpath">//tr[5]/td[2]</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22374.png</element>
+  </locator>
+  <locator name="ele_Hobbiestd99213039795959">
+    <element type="xpath">//td[contains(text(),'Sports, Reading, Music')]</element>
+    <element type="css">tr:nth-of-type(7) &gt; td:nth-of-type(2)</element>
+    <element type="css">html &gt; body &gt; div:nth-of-type(3) &gt; div &gt; div &gt; div:nth-of-type(2) &gt; div &gt; table &gt; tbody &gt; tr:nth-of-type(7) &gt; td:nth-of-type(2)TGWEBCOMMA0</element>
+    <element type="xpath">//tr[7]/td[2]</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22375.png</element>
+  </locator>
+  <locator name="ele_Addresstd101213039795959">
+    <element type="xpath">//td[contains(text(),'Address')]</element>
+    <element type="css">tr:nth-of-type(9) &gt; td</element>
+    <element type="css">html &gt; body &gt; div:nth-of-type(3) &gt; div &gt; div &gt; div:nth-of-type(2) &gt; div &gt; table &gt; tbody &gt; tr:nth-of-type(9) &gt; tdTGWEBCOMMA1</element>
+    <element type="xpath">//tr[9]/td</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22376.png</element>
+  </locator>
+  <locator name="ele_StateandCitytd102213039795959">
+    <element type="xpath">//td[contains(text(),'State and City')]</element>
+    <element type="css">tr:nth-of-type(10) &gt; td</element>
+    <element type="css">html &gt; body &gt; div:nth-of-type(3) &gt; div &gt; div &gt; div:nth-of-type(2) &gt; div &gt; table &gt; tbody &gt; tr:nth-of-type(10) &gt; tdTGWEBCOMMA1</element>
+    <element type="xpath">//tr[10]/td</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22377.png</element>
+  </locator>
+  <locator name="ele_Close103213039795959">
+    <element type="xpath">//button[@id='closeLargeModal']</element>
+    <element type="id">closeLargeModalTGWEBCOMMA1</element>
+    <element type="css">#closeLargeModal</element>
+    <element type="css">button#closeLargeModalTGWEBCOMMA0</element>
+    <element type="xpath">//div[3]/button</element>
+    <element type="class">btn btn-primaryTGWEBCOMMA35</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22378.png</element>
+  </locator>
+  <locator name="ele_Submit81175208716539">
+    <element type="xpath">//button[@id='submit']</element>
+    <element type="xpath">//form[@id='userForm']/div[11]/div/button</element>
+    <element type="id">submitTGWEBCOMMA1</element>
+    <element type="css">#submit</element>
+    <element type="css">button#submitTGWEBCOMMA0</element>
+    <element type="xpath">//div/button</element>
+    <element type="class">btn btn-primaryTGWEBCOMMA34</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22379.png</element>
+  </locator>
+  <locator name="ele_Submit81175218582079">
+    <element type="xpath">//button[@id='submit']</element>
+    <element type="xpath">//form[@id='userForm']/div[11]/div/button</element>
+    <element type="id">submitTGWEBCOMMA1</element>
+    <element type="css">#submit</element>
+    <element type="css">button#submitTGWEBCOMMA0</element>
+    <element type="xpath">//div/button</element>
+    <element type="class">btn btn-primaryTGWEBCOMMA34</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22380.png</element>
+  </locator>
+  <locator name="ele_Submit81175301829707">
+    <element type="xpath">//button[@id='submit']</element>
+    <element type="xpath">//form[@id='userForm']/div[11]/div/button</element>
+    <element type="id">submitTGWEBCOMMA1</element>
+    <element type="css">#submit</element>
+    <element type="css">button#submitTGWEBCOMMA0</element>
+    <element type="xpath">//div/button</element>
+    <element type="class">btn btn-primaryTGWEBCOMMA34</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22381.png</element>
+  </locator>
+  <locator name="ele_Submit81180332226125">
+    <element type="xpath">//button[@id='submit']</element>
+    <element type="xpath">//form[@id='userForm']/div[11]/div/button</element>
+    <element type="id">submitTGWEBCOMMA1</element>
+    <element type="css">#submit</element>
+    <element type="css">button#submitTGWEBCOMMA0</element>
+    <element type="xpath">//div/button</element>
+    <element type="class">btn btn-primaryTGWEBCOMMA34</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22382.png</element>
+  </locator>
+  <locator name="ele_Practiceheading41181009394430">
+    <element type="xpath">//h1[contains(text(),'Practice Form')]</element>
+    <element type="xpath">//div[@id='root']/div/div/div/div[2]/div/h1</element>
+    <element type="css">h1.text-center</element>
+    <element type="css">div#root &gt; div &gt; div &gt; div &gt; div:nth-of-type(2) &gt; div &gt; h1TGWEBCOMMA0</element>
+    <element type="xpath">//h1</element>
+    <element type="class">text-centerTGWEBCOMMA1</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22383.png</element>
+  </locator>
+  <locator name="ele_FirstName44181009394430">
+    <element type="xpath">//input[@id='firstName']</element>
+    <element type="xpath">//div[@id='userName-wrapper']/div[2]/input</element>
+    <element type="id">firstNameTGWEBCOMMA1</element>
+    <element type="css">#firstName</element>
+    <element type="css">input#firstNameTGWEBCOMMA0</element>
+    <element type="xpath">//input</element>
+    <element type="class"> mr-sm-2 form-controlTGWEBCOMMA1</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22384.png</element>
+  </locator>
+  <locator name="ele_LastName45181009394430">
+    <element type="xpath">//input[@id='lastName']</element>
+    <element type="xpath">//div[@id='userName-wrapper']/div[4]/input</element>
+    <element type="id">lastNameTGWEBCOMMA1</element>
+    <element type="css">#lastName</element>
+    <element type="css">input#lastNameTGWEBCOMMA0</element>
+    <element type="xpath">//div[4]/input</element>
+    <element type="class"> mr-sm-2 form-controlTGWEBCOMMA2</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22385.png</element>
+  </locator>
+  <locator name="ele_Email47181009394430">
+    <element type="xpath">//input[@id='userEmail']</element>
+    <element type="xpath">//div[@id='userEmail-wrapper']/div[2]/input</element>
+    <element type="id">userEmailTGWEBCOMMA1</element>
+    <element type="css">#userEmail</element>
+    <element type="css">input#userEmailTGWEBCOMMA0</element>
+    <element type="xpath">//div[2]/div[2]/input</element>
+    <element type="class">mr-sm-2 form-controlTGWEBCOMMA3</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22386.png</element>
+  </locator>
+  <locator name="ele_Male49181009394430">
+    <element type="xpath">//input[@id='gender-radio-1']</element>
+    <element type="xpath">//div[@id='genterWrapper']/div[2]/div/input</element>
+    <element type="id">gender-radio-1TGWEBCOMMA1</element>
+    <element type="css">#gender-radio-1</element>
+    <element type="css">input#gender-radio-1TGWEBCOMMA0</element>
+    <element type="xpath">//div[3]/div[2]/div/input</element>
+    <element type="class">form-check-inputTGWEBCOMMA1</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22387.png</element>
+  </locator>
+  <locator name="ele_MobileNumber57181009394430">
+    <element type="xpath">//input[@id='userNumber']</element>
+    <element type="xpath">//div[@id='userNumber-wrapper']/div[2]/input</element>
+    <element type="id">userNumberTGWEBCOMMA1</element>
+    <element type="css">#userNumber</element>
+    <element type="css">input#userNumberTGWEBCOMMA0</element>
+    <element type="xpath">//div[4]/div[2]/input</element>
+    <element type="class"> mr-sm-2 form-controlTGWEBCOMMA4</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22388.png</element>
+  </locator>
+  <locator name="ele_Sports64181009394430">
+    <element type="xpath">//input[@id='hobbies-checkbox-1']</element>
+    <element type="xpath">//div[@id='hobbiesWrapper']/div[2]/div/input</element>
+    <element type="id">hobbies-checkbox-1TGWEBCOMMA1</element>
+    <element type="css">#hobbies-checkbox-1</element>
+    <element type="css">input#hobbies-checkbox-1TGWEBCOMMA0</element>
+    <element type="xpath">//div[7]/div[2]/div/input</element>
+    <element type="class">form-check-inputTGWEBCOMMA4</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22389.png</element>
+  </locator>
+  <locator name="ele_CurrentAddress73181009394430">
+    <element type="xpath">//textarea[@id='currentAddress']</element>
+    <element type="xpath">//div[@id='currentAddress-wrapper']/div[2]/textarea</element>
+    <element type="id">currentAddressTGWEBCOMMA1</element>
+    <element type="css">#currentAddress</element>
+    <element type="css">textarea#currentAddressTGWEBCOMMA0</element>
+    <element type="xpath">//textarea</element>
+    <element type="class">form-controlTGWEBCOMMA7</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22390.png</element>
+  </locator>
+  <locator name="ele_Submit81181009394430">
+    <element type="xpath">//button[@id='submit']</element>
+    <element type="xpath">//form[@id='userForm']/div[11]/div/button</element>
+    <element type="id">submitTGWEBCOMMA1</element>
+    <element type="css">#submit</element>
+    <element type="css">button#submitTGWEBCOMMA0</element>
+    <element type="xpath">//div/button</element>
+    <element type="class">btn btn-primaryTGWEBCOMMA34</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22391.png</element>
+  </locator>
+  <locator name="ele_Practiceele41181020103853">
+    <element type="xpath">//h1[contains(text(),'Practice Form')]</element>
+    <element type="xpath">//div[@id='root']/div/div/div/div[2]/div/h1</element>
+    <element type="css">h1.text-center</element>
+    <element type="css">div#root &gt; div &gt; div &gt; div &gt; div:nth-of-type(2) &gt; div &gt; h1TGWEBCOMMA0</element>
+    <element type="xpath">//h1</element>
+    <element type="class">text-centerTGWEBCOMMA1</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22392.png</element>
+  </locator>
+  <locator name="ele_FirstNameele44181020103853">
+    <element type="xpath">//input[@id='firstName']</element>
+    <element type="xpath">//div[@id='userName-wrapper']/div[2]/input</element>
+    <element type="id">firstNameTGWEBCOMMA1</element>
+    <element type="css">#firstName</element>
+    <element type="css">input#firstNameTGWEBCOMMA0</element>
+    <element type="xpath">//input</element>
+    <element type="class"> mr-sm-2 form-controlTGWEBCOMMA1</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22393.png</element>
+  </locator>
+  <locator name="ele_LastNameele45181020103853">
+    <element type="xpath">//input[@id='lastName']</element>
+    <element type="xpath">//div[@id='userName-wrapper']/div[4]/input</element>
+    <element type="id">lastNameTGWEBCOMMA1</element>
+    <element type="css">#lastName</element>
+    <element type="css">input#lastNameTGWEBCOMMA0</element>
+    <element type="xpath">//div[4]/input</element>
+    <element type="class"> mr-sm-2 form-controlTGWEBCOMMA2</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22394.png</element>
+  </locator>
+  <locator name="ele_Emailele47181020103853">
+    <element type="xpath">//input[@id='userEmail']</element>
+    <element type="xpath">//div[@id='userEmail-wrapper']/div[2]/input</element>
+    <element type="id">userEmailTGWEBCOMMA1</element>
+    <element type="css">#userEmail</element>
+    <element type="css">input#userEmailTGWEBCOMMA0</element>
+    <element type="xpath">//div[2]/div[2]/input</element>
+    <element type="class">mr-sm-2 form-controlTGWEBCOMMA3</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22395.png</element>
+  </locator>
+  <locator name="ele_Maleele49181020103853">
+    <element type="xpath">//input[@id='gender-radio-1']</element>
+    <element type="xpath">//div[@id='genterWrapper']/div[2]/div/input</element>
+    <element type="id">gender-radio-1TGWEBCOMMA1</element>
+    <element type="css">#gender-radio-1</element>
+    <element type="css">input#gender-radio-1TGWEBCOMMA0</element>
+    <element type="xpath">//div[3]/div[2]/div/input</element>
+    <element type="class">form-check-inputTGWEBCOMMA1</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22396.png</element>
+  </locator>
+  <locator name="ele_MobileNumberele57181020103853">
+    <element type="xpath">//input[@id='userNumber']</element>
+    <element type="xpath">//div[@id='userNumber-wrapper']/div[2]/input</element>
+    <element type="id">userNumberTGWEBCOMMA1</element>
+    <element type="css">#userNumber</element>
+    <element type="css">input#userNumberTGWEBCOMMA0</element>
+    <element type="xpath">//div[4]/div[2]/input</element>
+    <element type="class"> mr-sm-2 form-controlTGWEBCOMMA4</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22397.png</element>
+  </locator>
+  <locator name="ele_Sportsele64181020103853">
+    <element type="xpath">//input[@id='hobbies-checkbox-1']</element>
+    <element type="xpath">//div[@id='hobbiesWrapper']/div[2]/div/input</element>
+    <element type="id">hobbies-checkbox-1TGWEBCOMMA1</element>
+    <element type="css">#hobbies-checkbox-1</element>
+    <element type="css">input#hobbies-checkbox-1TGWEBCOMMA0</element>
+    <element type="xpath">//div[7]/div[2]/div/input</element>
+    <element type="class">form-check-inputTGWEBCOMMA4</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22398.png</element>
+  </locator>
+  <locator name="ele_CurrentAddressele73181020103853">
+    <element type="xpath">//textarea[@id='currentAddress']</element>
+    <element type="xpath">//div[@id='currentAddress-wrapper']/div[2]/textarea</element>
+    <element type="id">currentAddressTGWEBCOMMA1</element>
+    <element type="css">#currentAddress</element>
+    <element type="css">textarea#currentAddressTGWEBCOMMA0</element>
+    <element type="xpath">//textarea</element>
+    <element type="class">form-controlTGWEBCOMMA7</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22399.png</element>
+  </locator>
+  <locator name="ele_Submitele81181020103853">
+    <element type="xpath">//button[@id='submit']</element>
+    <element type="xpath">//form[@id='userForm']/div[11]/div/button</element>
+    <element type="id">submitTGWEBCOMMA1</element>
+    <element type="css">#submit</element>
+    <element type="css">button#submitTGWEBCOMMA0</element>
+    <element type="xpath">//div/button</element>
+    <element type="class">btn btn-primaryTGWEBCOMMA34</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22400.png</element>
+  </locator>
+  <locator name="ele_Practicespan13183449145551">
+    <element type="xpath">//span[contains(text(),'Practice Form')]</element>
+    <element type="xpath">xpath=(//li[@id='item-0']/a/span)[2]</element>
+    <element type="css">div.element-list.accordion-collapse.collapse.show &gt; ul.menu-list &gt; #item-0 &gt; a.router-link &gt; span.text</element>
+    <element type="css">li#item-0 &gt; a &gt; spanTGWEBCOMMA5</element>
+    <element type="xpath">//div[2]/div/ul/li/a/span</element>
+    <element type="class">textTGWEBCOMMA10</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22433.png</element>
+  </locator>
+  <locator name="ele_Submit81183547680869">
+    <element type="xpath">//button[@id='submit']</element>
+    <element type="xpath">//form[@id='userForm']/div[11]/div/button</element>
+    <element type="id">submitTGWEBCOMMA1</element>
+    <element type="css">#submit</element>
+    <element type="css">button#submitTGWEBCOMMA0</element>
+    <element type="xpath">//div/button</element>
+    <element type="class">btn btn-primaryTGWEBCOMMA34</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22434.png</element>
+  </locator>
+  <locator name="ele_Submit81183607722213">
+    <element type="xpath">//button[@id='submit']</element>
+    <element type="xpath">//form[@id='userForm']/div[11]/div/button</element>
+    <element type="id">submitTGWEBCOMMA1</element>
+    <element type="css">#submit</element>
+    <element type="css">button#submitTGWEBCOMMA0</element>
+    <element type="xpath">//div/button</element>
+    <element type="class">btn btn-primaryTGWEBCOMMA34</element>
+    <element type="image">http://192.168.5.24/s/ele-imgs/387/22435.png</element>
+  </locator>
+</locators>
