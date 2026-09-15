@@ -23,7 +23,7 @@ public class metro_metroios_home_validate_billcard {
 	public void metro_metroios_home_validate_billcard() {
 		tg.openDevice();
 		tg.testFunction("fnMetroAppIOSLoginwithForgotPIN", new Object[]{});
-		// [DISABLED] tg.testFunction("fnMetroAppIOSLogin", new Object[]{});
+		tg.testFunction("fnMetroAppIOSLogin", new Object[]{});
 		tg.testFunction("fnMetroAppIOSBillCardValidation", new Object[]{});
 		tg.close();
 	}

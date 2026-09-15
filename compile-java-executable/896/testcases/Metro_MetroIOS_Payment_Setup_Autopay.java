@@ -22,6 +22,7 @@ public class metro_metroios_payment_setup_autopay {
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
 	public void metro_metroios_payment_setup_autopay() {
 		tg.openDevice();
+		tg.testFunction("fnMetroAppIOSLoginwithForgotPIN", new Object[]{});
 		tg.testFunction("fnMetroAppIOSAddcard", new Object[]{});
 		tg.testFunction("fnMetroAppIOSSetupAutopay", new Object[]{});
 		tg.testFunction("fnMetroAppIOSRemovecard", new Object[]{});
