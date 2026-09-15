@@ -1,0 +1,70 @@
+import java.util.concurrent.ThreadLocalRandom;
+import io.testgrid.listeners.TestListener;
+import io.testgrid.listeners.RetryFailedTestCases;
+import io.testgrid.tg;
+import org.testng.annotations.*;
+import app.getxray.xray.testng.annotations.XrayTest;
+import io.testgrid.enums.ComparisonType;
+import org.json.JSONObject;
+import io.testgrid.enums.Direction;
+import io.testgrid.enums.Size;
+import io.testgrid.enums.Buttons;
+import static io.testgrid.baseClass.driver;
+import org.openqa.selenium.*;
+import io.testgrid.enums.Alert;
+import io.appium.java_client.android.AndroidDriver;
+import io.appium.java_client.ios.IOSDriver;
+import org.testng.annotations.Test;
+
+class fnmetroappiosaddingaline {
+
+	public static void fnmetroappiosaddingaline() {
+		tg.wait(4);
+		tg.wait("ele_MetroAppIOSBtnShop", ComparisonType.IS_VISIBLE);
+		tg.click("ele_MetroAppIOSBtnShop", 1);
+		tg.scroll("ele_MetroAppIOSBtnAddaline", Direction.DOWN);
+		tg.click("ele_MetroAppIOSBtnAddaline", 1);
+		tg.wait("ele_MetroAppIOSBtnPhoneselect", ComparisonType.IS_VISIBLE);
+		tg.click("ele_MetroAppIOSBtnPhoneselect", 1);
+		tg.wait("ele_MetroAppIOSBtnShopforanewdevice", ComparisonType.IS_VISIBLE);
+		tg.click("ele_MetroAppIOSBtnShopforanewdevice", 1);
+		tg.wait(5);
+		tg.wait("ele_MetroAppIOSTextShopphones", ComparisonType.IS_VISIBLE);
+		tg.click("ele_MetroAppIOSFirstphone", 1);
+		tg.wait("ele_MetroAppIOSTextCustomizeyourdevice", ComparisonType.IS_VISIBLE);
+		tg.scroll("ele_MetroAppIOSBtnStorage", Direction.DOWN);
+		tg.check.isVisible("ele_MetroAppIOSBtnStorage");
+		tg.scroll("ele_MetroAppIOSBtnGetanewnumber", Direction.DOWN);
+		tg.wait("ele_metroIOSBtnShipping", ComparisonType.IS_VISIBLE);
+		tg.wait("ele_MetroAppIOSBtnGetanewnumber", ComparisonType.IS_VISIBLE);
+		tg.click("ele_MetroAppIOSBtnGetanewnumber", 1);
+		tg.scroll("ele_MetroAppIOSBtnSkipaccessories", Direction.DOWN);
+		tg.click("ele_MetroAppIOSBtnSkipaccessories", 1);
+		tg.wait("ele_MetroAppIOSBtnContinueatcustomizeyourdevice", ComparisonType.IS_VISIBLE);
+		tg.click("ele_MetroAppIOSBtnContinueatcustomizeyourdevice", 1);
+		tg.wait(5);
+		tg.wait("ele_MetroAppIOSTextYourPlan", ComparisonType.IS_VISIBLE);
+		tg.check.isVisible("ele_MetroAppIOSTextViewfullplandetails");
+		tg.wait("ele_MetroAppIOSBtnAddtocart", ComparisonType.IS_VISIBLE);
+		tg.click("ele_MetroAppIOSBtnAddtocart", 1);
+		tg.wait(5);
+		tg.wait("ele_MetroAppIOSLINKPurchasebreakdown", ComparisonType.IS_VISIBLE);
+		tg.click("ele_MetroAppIOSLINKPurchasebreakdown", 1);
+		tg.wait("ele_MetroAppIOSLinkSeealltaxes", ComparisonType.IS_VISIBLE);
+		tg.click("ele_MetroAppIOSLinkSeealltaxes", 1);
+		tg.check.isVisible("ele_MetroAppIOSTextEstimatedtaxes");
+		tg.click("ele_MetroAppIOSBtnCloseatestimatedtax", 1);
+		tg.click("ele_MetroAppIOSBtnCloseatpurchasebreakdownpage", 1);
+		tg.scroll("ele_MetroAppIOSBtnCheckoutatcart", Direction.DOWN);
+		tg.click("ele_MetroAppIOSBtnCheckoutatcart", 1);
+		tg.wait(5);
+		tg.wait("ele_MetroAppIOSTextRevieworder", ComparisonType.IS_VISIBLE);
+		tg.click("ele_MetroAppIOSEnteremailatrevieworder", 1);
+		tg_String var_Email = "null";
+		var_Email = tg.saveToVariable(var_Email, "regex", "^[a-z]{5,10}[0-9]{2,4}@[a-z]{4,8}[.](com|net|org)$");
+		tg.type("ele_MetroAppIOSEnteremailatrevieworder", var_Email, true);
+		tg.click("ele_MetroAppIOSTextemailtap", 1);
+		tg.wait("ele_MetroAppIOSBtnAddpaymentmethodatrevieworder", ComparisonType.IS_VISIBLE);
+		tg.click("ele_MetroAppIOSBtnAddpaymentmethod", 1);
+	}
+}
