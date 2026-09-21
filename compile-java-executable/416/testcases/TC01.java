@@ -20,12 +20,12 @@ import org.openqa.selenium.remote.RemoteWebDriver;
 import org.testng.annotations.Test;
 
 @Listeners(TestListener.class);
-public class cot {
+public class tc01 {
 
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
-	public void cot() {
+	public void tc01() {
 		tg.openBrowser();
-				tg.click("ele_Submit81183607722213", 1);
+		tg.wait("ele_pathtgwebc437", ComparisonType.IS_VISIBLE);
 		tg.close();
 	}
 }
