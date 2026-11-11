@@ -5,88 +5,88 @@
     <element type="xpath">(//XCUIElementTypeButton[@label='App Environment, Staging'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74264.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74264.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnQlab03">
     <element type="xpath">(//XCUIElementTypeButton[@name='Qlab03'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Qlab03'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[3]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[6]/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[8]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74265.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74265.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnSave">
     <element type="xpath">(//XCUIElementTypeButton[@name='Save'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Save'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeNavigationBar/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74266.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74266.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnProceed">
     <element type="xpath">(//XCUIElementTypeButton[@name='Proceed'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Proceed'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeAlert/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeScrollView[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='2'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74267.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74267.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnLetsgetstarted">
     <element type="xpath">(//XCUIElementTypeButton[@name='welcome_intro_slides_button_lets_get_started'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='3'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74268.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74268.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextboxEnterPINTextbox">
     <element type="xpath">(//XCUIElementTypeSecureTextField[@name='textFieldEnterPin'])[1]</element>
     <element type="xpath">(//XCUIElementTypeSecureTextField[@label='Enter PIN, '])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeSecureTextField</element>
     <element type="xpath">(//XCUIElementTypeSecureTextField[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74269.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74269.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnLogin">
     <element type="xpath">(//XCUIElementTypeButton[@name='buttonLogin'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Log in'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='3'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74270.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74270.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnNotificationNext">
     <element type="xpath">(//XCUIElementTypeButton[@name='Next'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Next'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74271.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74271.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnsendnotificationAllow">
     <element type="xpath">(//XCUIElementTypeButton[@name='Allow'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Allow'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[16]/XCUIElementTypeOther[3]/XCUIElementTypeAlert/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeScrollView[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74272.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74272.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnLocationAccessNext">
     <element type="xpath">(//XCUIElementTypeButton[@name='location_permission_primary_button'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Next'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74273.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74273.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnAllowWhileUsingApp">
     <element type="xpath">(//XCUIElementTypeButton[@name='Allow While Using App'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Allow While Using App'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[16]/XCUIElementTypeOther[3]/XCUIElementTypeAlert/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeScrollView[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74274.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74274.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnExitPersonalizeshortcut">
     <element type="xpath">(//XCUIElementTypeButton[@name='home_shortcuts_tooltip_more_shortcuts_close_icon'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[3]/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74275.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74275.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnhomeshortcutstooltipmoreshortc">
     <element type="xpath">(//XCUIElementTypeButton[@name='home_shortcuts_tooltip_more_shortcuts_close_icon'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[3]/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74276.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74276.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextDueAmount">
     <element type="xpath">//XCUIElementTypeStaticText[starts-with(@name,'$')]</element>
@@ -94,7 +94,7 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='$0.00'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeStaticText[5]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='6'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74277.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74277.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextNextpaymentdue">
     <element type="xpath">//XCUIElementTypeStaticText[contains(@value, 'due by')]</element>
@@ -102,35 +102,35 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Next payment due by April 23, 2026 to continue service.'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeStaticText[6]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='8'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74278.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74278.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnPaynow">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Pay now'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Pay now'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[4]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74279.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74279.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnProduction">
     <element type="xpath">(//XCUIElementTypeButton[@name='Production'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Production'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[3]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[3]/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[5]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74280.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74280.png</element>
   </locator>
   <locator name="ele_MetroAppIOSCardSetupAutoPay">
     <element type="xpath">(//XCUIElementTypeButton[@name='billing_card_autopay_promotion_title_text-billing_card_autopay_promotion_description_text'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Set up AutoPay, Avoid missed payments and service interruptions.'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='10'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74281.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74281.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextTurnonAutoPay">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='metro_autopay_promotion_title_text'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Turn on AutoPay'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74282.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74282.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnAddpaymentmethod">
     <element type="xpath">//XCUIElementTypeButton[@name='add_Payment_Method']</element>
@@ -138,28 +138,28 @@
     <element type="xpath">(//XCUIElementTypeButton[@label='Add payment method'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='4'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74283.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74283.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnAllow1">
     <element type="xpath">(//XCUIElementTypeButton[@name='Allow'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Allow'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[12]/XCUIElementTypeOther[3]/XCUIElementTypeAlert/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeScrollView[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[3]/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74284.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74284.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnAllowWhileUsingAPP2">
     <element type="xpath">(//XCUIElementTypeButton[@name='Allow While Using App'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Allow While Using App'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[12]/XCUIElementTypeOther[3]/XCUIElementTypeAlert/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeScrollView[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[3]/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74285.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74285.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnManage">
     <element type="xpath">(//XCUIElementTypeButton[@name='Manage'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Manage'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTabBar/XCUIElementTypeButton[5]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='4'])[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74286.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74286.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnLinesButton">
     <element type="xpath">//XCUIElementTypeButton[@name="people_section_line_info_name-people_section_line_description-people_section_line_info_msisdn"]</element>
@@ -167,42 +167,42 @@
     <element type="xpath">(//XCUIElementTypeButton[@label='Chiefbbalul Benedicto, iPhone 12 Pro, (913) 603-2881'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74287.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74287.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnChangePlan">
     <element type="xpath">(//XCUIElementTypeButton[@name='Change Plan'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Change Plan'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[7]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='20'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74288.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74288.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnForgotPIN">
     <element type="xpath">(//XCUIElementTypeButton[@name='buttonForgotPin'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Forgot PIN'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[3]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[3]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='4'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74289.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74289.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTexttextFieldAnswer1">
     <element type="xpath">(//XCUIElementTypeSecureTextField[@name='textFieldAnswer, '])[1]</element>
     <element type="xpath">(//XCUIElementTypeSecureTextField[@label='textFieldAnswer, '])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[3]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeSecureTextField</element>
     <element type="xpath">(//XCUIElementTypeSecureTextField[@index='2'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74290.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74290.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTexttextFieldAnswer2">
     <element type="xpath">(//XCUIElementTypeSecureTextField[@name='textFieldAnswer, '])[2]</element>
     <element type="xpath">(//XCUIElementTypeSecureTextField[@label='textFieldAnswer, '])[2]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeSecureTextField[2]</element>
     <element type="xpath">(//XCUIElementTypeSecureTextField[@index='5'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74291.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74291.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTexttextFieldAnswer3">
     <element type="xpath">(//XCUIElementTypeSecureTextField[@name='textFieldAnswer, '])[3]</element>
     <element type="xpath">(//XCUIElementTypeSecureTextField[@label='textFieldAnswer, '])[3]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeSecureTextField[3]</element>
     <element type="xpath">(//XCUIElementTypeSecureTextField[@index='8'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74292.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74292.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnSubmit">
     <element type="xpath">//XCUIElementTypeStaticText[@name="Submit"]</element>
@@ -210,351 +210,351 @@
     <element type="xpath">(//XCUIElementTypeButton[@label='Submit'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[4]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='10'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74293.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74293.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextEnterdigitaccountPIN1">
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeSecureTextField</element>
     <element type="xpath">(//XCUIElementTypeSecureTextField[@index='4'])[1]</element>
     <element type="xpath">(//XCUIElementTypeSecureTextField[@name='enterPin'])[1]</element>
     <element type="xpath">(//XCUIElementTypeSecureTextField[@label='Enter 6-15 digit account PIN, '])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74294.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74294.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextConfirmdigitaccountPIN2">
     <element type="xpath">(//XCUIElementTypeSecureTextField[@name='confirmPin'])[1]</element>
     <element type="xpath">(//XCUIElementTypeSecureTextField[@label='Confirm 6-15 digit account PIN, '])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeSecureTextField[2]</element>
     <element type="xpath">(//XCUIElementTypeSecureTextField[@index='6'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74295.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74295.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnContinue">
     <element type="xpath">(//XCUIElementTypeButton[@name='continueButton'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Continue'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[4]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='8'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74296.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74296.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextNameoncard">
     <element type="xpath">(//XCUIElementTypeTextField[@name='payment_addcard_name'])[1]</element>
     <element type="xpath">(//XCUIElementTypeTextField[@label='Name on card, '])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeTextField</element>
     <element type="xpath">(//XCUIElementTypeTextField[@index='2'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74297.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74297.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextCardnumber">
     <element type="xpath">(//XCUIElementTypeTextField[@name='payment_addcard_cardNumber'])[1]</element>
     <element type="xpath">(//XCUIElementTypeTextField[@label='Card number, '])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeTextField[2]</element>
     <element type="xpath">(//XCUIElementTypeTextField[@index='5'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74298.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74298.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextExpirationdate">
     <element type="xpath">(//XCUIElementTypeTextField[@name='payment_addcard_expiryDate'])[1]</element>
     <element type="xpath">(//XCUIElementTypeTextField[@label='Expiration date, '])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeTextField[3]</element>
     <element type="xpath">(//XCUIElementTypeTextField[@index='7'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74299.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74299.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextCVV">
     <element type="xpath">(//XCUIElementTypeTextField[@name='payment_addcard_cvv'])[1]</element>
     <element type="xpath">(//XCUIElementTypeTextField[@label='CVV, '])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeTextField[4]</element>
     <element type="xpath">(//XCUIElementTypeTextField[@index='11'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74300.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74300.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextZipcode">
     <element type="xpath">(//XCUIElementTypeTextField[@name='payment_addcard_zip_code'])[1]</element>
     <element type="xpath">(//XCUIElementTypeTextField[@label='Zip code, '])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeTextField[5]</element>
     <element type="xpath">(//XCUIElementTypeTextField[@index='14'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74301.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74301.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnContinueaddingcard">
     <element type="xpath">(//XCUIElementTypeButton[@name='payment_addcard_continue_btn'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Continue'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='4'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74302.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74302.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextNameoncard1">
     <element type="xpath">(//XCUIElementTypeTextField[@name='payment_addcard_name'])[1]</element>
     <element type="xpath">(//XCUIElementTypeTextField[@label='Name on card, '])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeTextField</element>
     <element type="xpath">(//XCUIElementTypeTextField[@index='2'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74303.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74303.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextCardnumber1">
     <element type="xpath">(//XCUIElementTypeTextField[@name='payment_addcard_cardNumber'])[1]</element>
     <element type="xpath">(//XCUIElementTypeTextField[@label='Card number, '])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeTextField[2]</element>
     <element type="xpath">(//XCUIElementTypeTextField[@index='5'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74304.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74304.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextExpirationdate1">
     <element type="xpath">(//XCUIElementTypeTextField[@name='payment_addcard_expiryDate'])[1]</element>
     <element type="xpath">(//XCUIElementTypeTextField[@label='Expiration date, '])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeTextField[3]</element>
     <element type="xpath">(//XCUIElementTypeTextField[@index='7'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74305.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74305.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextCVV1">
     <element type="xpath">(//XCUIElementTypeTextField[@name='payment_addcard_cvv'])[1]</element>
     <element type="xpath">(//XCUIElementTypeTextField[@label='CVV, '])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeTextField[4]</element>
     <element type="xpath">(//XCUIElementTypeTextField[@index='10'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74306.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74306.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextZipcode1">
     <element type="xpath">(//XCUIElementTypeTextField[@name='payment_addcard_zip_code'])[1]</element>
     <element type="xpath">(//XCUIElementTypeTextField[@label='Zip code, '])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeTextField[5]</element>
     <element type="xpath">(//XCUIElementTypeTextField[@index='12'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74307.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74307.png</element>
   </locator>
   <locator name="ele_MetroAppIOSCardSavedCard">
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@name='Selected, American Express Card, Ending in 1362, Default - 11/31, 1 of 1'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Selected, American Express Card, Ending in 1362, Default - 11/31, 1 of 1'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74308.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74308.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnSetupAutoPay">
     <element type="xpath">(//XCUIElementTypeButton[@name='metro_autopay_setup_autopay_button'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Set up AutoPay'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[3]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='5'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74309.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74309.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBannerAutoPayissuccessfullyupdate">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='AutoPay is successfully updated!'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='AutoPay is successfully updated!'])[3]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeStaticText[2]/XCUIElementTypeStaticText/XCUIElementTypeStaticText[2]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74310.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74310.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnXCUIElementTypeButton">
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74311.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74311.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnClose">
     <element type="xpath">(//XCUIElementTypeButton[@name='noticeBarCloseButtonID'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Close'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74312.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74312.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextAutoPayOn">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='AutoPay On'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='AutoPay On'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeStaticText[4]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='4'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74313.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74313.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnSettings">
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='2'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74314.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74314.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnBillingpayments">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Billing &amp; payments'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Billing &amp; payments'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[2]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[4]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74315.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74315.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnEdit">
     <element type="xpath">(//XCUIElementTypeButton[@name='edit_button_click'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Edit'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='5'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74316.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74316.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnDelete">
     <element type="xpath">(//XCUIElementTypeButton[@name='payment_addcard_delete_btn'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Delete'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[3]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='4'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74317.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74317.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnRemove">
     <element type="xpath">(//XCUIElementTypeButton[@name='payment_addcard_delete_alert_delete_btn'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Remove'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeAlert/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeScrollView[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[3]/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74318.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74318.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextAutoPayhasbeendisabled">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='AutoPay has been disabled'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='AutoPay has been disabled'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeStaticText[2]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='3'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74319.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74319.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnBack1">
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74320.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74320.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextAutoPayOff">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='AutoPay Off'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='AutoPay Off'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeStaticText[4]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='4'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74321.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74321.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnAutopaybanner">
     <element type="xpath">(//XCUIElementTypeButton[@name='billing_card_autopay_promotion_title_text-billing_card_autopay_promotion_description_text'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Set up AutoPay, Avoid missed payments and service interruptions.'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='10'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74322.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74322.png</element>
   </locator>
   <locator name="ele_DoneButton1777022757022">
     <element type="xpath">(//XCUIElementTypeButton[@name='Done'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Done'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[2]/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeToolbar/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74323.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74323.png</element>
   </locator>
   <locator name="ele_MetroAppIOSEmptyDiscovercard">
     <element type="xpath">(//XCUIElementTypeImage[@name='Discover_Card_Image'])[1]</element>
     <element type="xpath">(//XCUIElementTypeImage[@label='Discover card'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeImage[4]</element>
     <element type="xpath">(//XCUIElementTypeImage[@index='3'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74324.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74324.png</element>
   </locator>
   <locator name="ele_MetroAppIOSRadioBtnPlanbutton">
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@name='icon-radio-unselected'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='icon-radio-unselected'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[3]/XCUIElementTypeButton</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74325.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74325.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnChangeplan1">
     <element type="xpath">(//XCUIElementTypeButton[@name='Change plan'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Change plan'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='7'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74326.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74326.png</element>
   </locator>
   <locator name="ele_MetroAppIOSRBtnPlan">
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@name='icon-radio-selected'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='icon-radio-selected'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[3]/XCUIElementTypeButton</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74327.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74327.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnChangeplan2">
     <element type="xpath">(//XCUIElementTypeButton[@name='Change plan'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Change plan'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='7'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74328.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74328.png</element>
   </locator>
   <locator name="ele_MetroAppIOSRBtnNextbillingcycle">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Next billing cycle'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Next billing cycle'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeStaticText/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74329.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74329.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnConfirm1">
     <element type="xpath">(//XCUIElementTypeButton[@name='plans_confirm_button'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Confirm'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[4]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='12'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74330.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74330.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnAgreeandsubmit">
     <element type="xpath">(//XCUIElementTypeButton[@name='Agree and submit'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Agree and submit'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='3'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74331.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74331.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextSuccess">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Success!'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Success!'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[4]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74332.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74332.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnDoneatconfirmation">
     <element type="xpath">(//XCUIElementTypeButton[@name='Agree and submit'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Agree and submit'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='3'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74333.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74333.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnConfirmationpageDone">
     <element type="xpath">(//XCUIElementTypeButton[@name='Done'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Done'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='2'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74334.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74334.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextYoucurrentlyhavependingcha">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='You currently have pending changes to your account that will go into effect on . To make additional changes, contact Customer Care.'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='You currently have pending changes to your account that will go into effect on . To make additional changes, contact Customer Care.'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeStaticText[13]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='18'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74335.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74335.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextUsername">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='device_detail_device_name'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Chiefbbalul Benedicto'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74336.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74336.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnNextallownotification">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Next'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Next'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74337.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74337.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnpopup1">
     <element type="xpath">(//XCUIElementTypeButton[@name='Allow'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Allow'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[12]/XCUIElementTypeOther[3]/XCUIElementTypeAlert/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeScrollView[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[3]/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74338.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74338.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnLocationaccessbutton">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Next'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Next'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74339.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74339.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnAllowWhileUsingApppopup">
     <element type="xpath">(//XCUIElementTypeButton[@name='Allow While Using App'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Allow While Using App'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[12]/XCUIElementTypeOther[3]/XCUIElementTypeAlert/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeScrollView[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[3]/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74340.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74340.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnAllowNotifiactionsNextButton">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Next'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Next'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74341.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74341.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnsendNotificationsAllow">
     <element type="xpath">(//XCUIElementTypeButton[@name='Allow'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Allow'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[16]/XCUIElementTypeOther[3]/XCUIElementTypeAlert/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeScrollView[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74342.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74342.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnAllowLocationAccessNext">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Next'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Next'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74343.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74343.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnlocationaccesswhileusingapp">
     <element type="xpath">//XCUIElementTypeButton[contains(@name,'Allow While Using App')] </element>
@@ -562,48 +562,48 @@
     <element type="xpath">(//XCUIElementTypeButton[@label='Allow While Using App'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[16]/XCUIElementTypeOther[3]/XCUIElementTypeAlert/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeScrollView[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74344.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74344.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextNewfromMetro">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='New from Metro'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='New from Metro'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74345.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74345.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnManageLogin">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Log in'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Log in'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[3]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74346.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74346.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnTuesdays">
     <element type="xpath">(//XCUIElementTypeButton[@name='Tuesdays'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Tuesdays'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTabBar/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74347.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74347.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnGreetingsContinue">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Continue'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Continue'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[10]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74348.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74348.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnHometab">
     <element type="xpath">(//XCUIElementTypeImage[@name='action'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTabBar/XCUIElementTypeButton/XCUIElementTypeImage</element>
     <element type="xpath">(//XCUIElementTypeImage[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74349.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74349.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextCheckeligibility">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Check eligibility or activate your gateway for Metro by T-Mobile 5G Home Internet!'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Check eligibility or activate your gateway for Metro by T-Mobile 5G Home Internet!'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeStaticText[2]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74350.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74350.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnPaynowHome">
     <element type="xpath">//XCUIElementTypeStaticText[@name="Pay now"]</element>
@@ -611,7 +611,7 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Pay now'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74351.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74351.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnlineiconchevronrightfilled">
     <element type="xpath">//XCUIElementTypeImage[@name="icon-chevron-right-filled"]</element>
@@ -619,7 +619,7 @@
     <element type="xpath">(//XCUIElementTypeImage[@label='icon-chevron-right-filled'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeImage[3]</element>
     <element type="xpath">(//XCUIElementTypeImage[@index='15'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74352.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74352.png</element>
   </locator>
   <locator name="ele_IOSTextLinedetails">
     <element type="xpath">//XCUIElementTypeStaticText[@name="device_detail_header_title"]</element>
@@ -627,7 +627,7 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Line details'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74353.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74353.png</element>
   </locator>
   <locator name="ele_IOSTextData">
     <element type="xpath">//XCUIElementTypeStaticText[@name="data"]</element>
@@ -635,7 +635,7 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Data'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeStaticText[8]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='17'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74354.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74354.png</element>
   </locator>
   <locator name="ele_IOSLinkviewdataandusage">
     <element type="xpath">//XCUIElementTypeStaticText[@name="View data and usage"]  </element>
@@ -643,7 +643,7 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='View data and usage'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[5]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='1'])[5]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74355.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74355.png</element>
   </locator>
   <locator name="ele_UsagedetailsStaticText1783956767939">
     <element type="xpath">//XCUIElementTypeStaticText[@name="Usage details"]     </element>
@@ -651,7 +651,7 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Usage details'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74356.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74356.png</element>
   </locator>
   <locator name="ele_datausageneedmoredatasectionButton1783956974248">
     <element type="xpath">//XCUIElementTypeButton[@label="One-time Data top-up"]</element>
@@ -659,7 +659,7 @@
     <element type="xpath">(//XCUIElementTypeButton[@label='One-time Data top-up'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='4'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74357.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74357.png</element>
   </locator>
   <locator name="ele_adddatatitleStaticText1783957237391">
     <element type="xpath">   //XCUIElementTypeStaticText[@name="add_data_title"]</element>
@@ -667,7 +667,7 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Add Data'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74358.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74358.png</element>
   </locator>
   <locator name="ele_AdddatatopupStaticText1783957382277">
     <element type="xpath">//XCUIElementTypeButton[@name="add_data_top_up_button"]</element>
@@ -675,7 +675,7 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Add data top-up'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[3]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74359.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74359.png</element>
   </locator>
   <locator name="ele_ConfirmdatatopupStaticText1783957521291">
     <element type="xpath">//XCUIElementTypeStaticText[@name="Confirm data top-up" and @accessible="true"]</element>
@@ -683,7 +683,7 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Confirm data top-up'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeAlert/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[4]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74360.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74360.png</element>
   </locator>
   <locator name="ele_CancelButton1783957627326">
     <element type="xpath">//XCUIElementTypeButton[@label="Cancel"]</element>
@@ -691,14 +691,14 @@
     <element type="xpath">(//XCUIElementTypeButton[@label='Cancel'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeAlert/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeScrollView[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74361.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74361.png</element>
   </locator>
   <locator name="ele_actionselectedImage1783958107671">
     <element type="xpath"> //XCUIElementTypeImage[@name="action-selected"]</element>
     <element type="xpath">(//XCUIElementTypeImage[@name='action-selected'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTabBar/XCUIElementTypeButton/XCUIElementTypeImage</element>
     <element type="xpath">(//XCUIElementTypeImage[@index='0'])[12]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74362.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74362.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnsendNotificationsAllowOnce">
     <element type="xpath">(//XCUIElementTypeButton[@name='Allow Once'])[1]</element>
@@ -721,7 +721,7 @@
     <element type="xpath">(//XCUIElementTypeButton[@label='Allow While Using App'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[15]/XCUIElementTypeOther[3]/XCUIElementTypeAlert/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeScrollView[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74363.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74363.png</element>
   </locator>
   <locator name="ele_MetroAppiOSTextAppVersion">
     <element type="xpath">//XCUIElementTypeStaticText[contains(@name,'me_setting_label_app_version')] </element>
@@ -731,7 +731,7 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='App Version 12.0.0 (2631820738.1)'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeStaticText[3]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeStaticText[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74364.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74364.png</element>
   </locator>
   <locator name="ele_MetroAppiOSBtnLogoutofMetro">
     <element type="xpath">//XCUIElementTypeStaticText[contains(@name,'Log out of Metro')] </element>
@@ -739,14 +739,14 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Log out of Metro'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeStaticText[2]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='4'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74365.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74365.png</element>
   </locator>
   <locator name="ele_MetroAppiOSCloseonPersonaliseShortCut">
     <element type="xpath">//XCUIElementTypeButton[contains(@name, 'close')] </element>
     <element type="xpath">(//XCUIElementTypeButton[@name='home_shortcuts_tooltip_more_shortcuts_close_icon'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[3]/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74366.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74366.png</element>
   </locator>
   <locator name="ele_MetroAppiOSTextNointernetconnection">
     <element type="xpath">//XCUIElementTypeStaticText[contains(@name,'No internet connection')]</element>
@@ -754,7 +754,7 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='No internet connection'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74367.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74367.png</element>
   </locator>
   <locator name="ele_MetroAppiOSBtnTryAgain">
     <element type="xpath">//XCUIElementTypeButton[contains(@name,'Try again')]</element>
@@ -784,7 +784,7 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Manage my gateway'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[3]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[4]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74368.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74368.png</element>
   </locator>
   <locator name="ele_MetroAppiOSBtnManagemygateway">
     <element type="xpath">//XCUIElementTypeStaticText[contains(@name,'Manage my gateway')]</element>
@@ -792,7 +792,7 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Manage my gateway'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[3]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[4]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74369.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74369.png</element>
   </locator>
   <locator name="ele_MetroAppiOSBtnGotosatellitemode">
     <element type="xpath">//XCUIElementTypeStaticText[contains(@name,'Go to satellite mode')]</element>
@@ -800,107 +800,107 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Go to satellite mode'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74370.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74370.png</element>
   </locator>
   <locator name="ele_welcomeintroslidesheadertitleStaticText1784055648010">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='welcome_intro_slides_header_title'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Welcome to the Metro app'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74371.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74371.png</element>
   </locator>
   <locator name="ele_welcomeintroslidesimage1Image1784055925430">
     <element type="xpath">(//XCUIElementTypeImage[@name='welcome_intro_slides_image_1'])[1]</element>
     <element type="xpath">(//XCUIElementTypeImage[@label='welcome_image'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeImage</element>
     <element type="xpath">(//XCUIElementTypeImage[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74372.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74372.png</element>
   </locator>
   <locator name="ele_welcomeintroslidesimage2Image1784056015581">
     <element type="xpath">(//XCUIElementTypeImage[@name='welcome_intro_slides_image_2'])[1]</element>
     <element type="xpath">(//XCUIElementTypeImage[@label='welcomeTuesdays'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeImage</element>
     <element type="xpath">(//XCUIElementTypeImage[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74373.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74373.png</element>
   </locator>
   <locator name="ele_welcomeintroslidesimage3Image1784056040803">
     <element type="xpath">(//XCUIElementTypeImage[@name='welcome_intro_slides_image_3'])[1]</element>
     <element type="xpath">(//XCUIElementTypeImage[@label='welcomeMe'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeImage</element>
     <element type="xpath">(//XCUIElementTypeImage[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74374.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74374.png</element>
   </locator>
   <locator name="ele_LetsgetstartedStaticText1784056306790">
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74375.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74375.png</element>
   </locator>
   <locator name="ele_ContinuewithoutlogginginStaticText1784056967184">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Continue without logging in'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Continue without logging in'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[4]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[4]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74376.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74376.png</element>
   </locator>
   <locator name="ele_actionselectedImage1784057604770">
     <element type="xpath">(//XCUIElementTypeImage[@name='action-selected'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTabBar/XCUIElementTypeButton/XCUIElementTypeImage</element>
     <element type="xpath">(//XCUIElementTypeImage[@index='0'])[6]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74377.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74377.png</element>
   </locator>
   <locator name="ele_connectImage1784057624526">
     <element type="xpath">(//XCUIElementTypeImage[@name='connect'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTabBar/XCUIElementTypeButton[3]/XCUIElementTypeImage</element>
     <element type="xpath">(//XCUIElementTypeImage[@index='0'])[8]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74378.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74378.png</element>
   </locator>
   <locator name="ele_connecttopmenuitemplacesButton1784057651521">
     <element type="xpath">(//XCUIElementTypeButton[@name='connect_top_menu_item_places'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Stores, 1 of 2'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74379.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74379.png</element>
   </locator>
   <locator name="ele_connecttopmenuitemdealsButton1784057661667">
     <element type="xpath">(//XCUIElementTypeButton[@name='connect_top_menu_item_deals'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Dining, 2 of 2'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74380.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74380.png</element>
   </locator>
   <locator name="ele_personalizeexperiencenewflowheadingStaticText1784069269602">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='personalize_experience_new_flow_heading'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Personalize your experience'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74381.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74381.png</element>
   </locator>
   <locator name="ele_AcceptStaticText1784069344973">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Accept'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Accept'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[2]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74382.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74382.png</element>
   </locator>
   <locator name="ele_Viewpendingchangesbutton">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='View pending changes'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='View pending changes'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[6]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[6]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74383.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74383.png</element>
   </locator>
   <locator name="ele_Pendingchanges">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Pending changes'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Pending changes'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeStaticText[4]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='7'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74384.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74384.png</element>
   </locator>
   <locator name="ele_ErrorPINdoesntmeetrequirem">
     <element type="xpath">(//XCUIElementTypeButton[@name='noticeBarCombinedContentID'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74385.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74385.png</element>
   </locator>
   <locator name="ele_ButtonSubmitatsecurityquestions">
     <element type="xpath">//XCUIElementTypeButton[@name="submitButton"]/XCUIElementTypeStaticText[@value="Submit"]</element>
@@ -908,7 +908,7 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Submit'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[4]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[5]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74386.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74386.png</element>
   </locator>
   <locator name="ele_welcomeintroslidesheaderitem1StaticText17854349264">
     <element type="xpath">//XCUIElementTypeButton[.//XCUIElementTypeStaticText[@name="Submit"]]</element>
@@ -916,14 +916,14 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Start Exploring'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='1'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74387.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74387.png</element>
   </locator>
   <locator name="ele_UpdateaccountPIN">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Update account PIN'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Update account PIN'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeNavigationBar/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74388.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74388.png</element>
   </locator>
   <locator name="ele_submitbtnbtnbtn">
     <element type="xpath">//XCUIElementTypeButton[@enabled="true" and @name="submitButton"]</element>
@@ -931,47 +931,47 @@
     <element type="xpath">(//XCUIElementTypeKey[@label='y'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[5]/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeKeyboard/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeKey[7]</element>
     <element type="xpath">(//XCUIElementTypeKey[@index='6'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74389.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74389.png</element>
   </locator>
   <locator name="ele_Paymentmethodsatbillingandapayments">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Payment methods'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Payment methods'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74390.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74390.png</element>
   </locator>
   <locator name="ele_Agreeandsubmitwhileaddingcard">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Agree and submit'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Agree and submit'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74391.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74391.png</element>
   </locator>
   <locator name="ele_ManageAutoPayatmanagewallet">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Manage AutoPay'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Manage AutoPay'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74392.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74392.png</element>
   </locator>
   <locator name="ele_closetheautopay">
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74393.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74393.png</element>
   </locator>
   <locator name="ele_textEnrolledinAutoPay">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='enrolled_in_autopay_text'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Enrolled in AutoPay'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeStaticText[3]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='6'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74394.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74394.png</element>
   </locator>
   <locator name="ele_AutoPayOnatmanagetab">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='AutoPay On'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='AutoPay On'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeStaticText[3]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='3'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74395.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74395.png</element>
   </locator>
   <locator name="ele_MetroIOSBtnSubmitatsecurityquestions">
     <element type="xpath">(//XCUIElementTypeButton[@name='submitButton'])[1]</element>
@@ -1005,7 +1005,7 @@
     <element type="xpath">(//XCUIElementTypeKey[@label='r'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[5]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeKeyboard/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeKey[5]</element>
     <element type="xpath">(//XCUIElementTypeKey[@index='4'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74396.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74396.png</element>
   </locator>
   <locator name="ele_finalsubmitatsecurityquestions">
     <element type="xpath">//XCUIElementTypeButton[@name="submitButton"]</element>
@@ -1040,35 +1040,35 @@
     <element type="xpath">(//XCUIElementTypeKey[@label='y'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[5]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeKeyboard/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeKey[7]</element>
     <element type="xpath">(//XCUIElementTypeKey[@index='6'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74397.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74397.png</element>
   </locator>
   <locator name="ele_SubmitStaticText1787010773353">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Submit'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Submit'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[4]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[5]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74398.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74398.png</element>
   </locator>
   <locator name="ele_taponrandomtext">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Please enter your security answers to log into my account'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Please enter your security answers to log into my account'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[4]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74399.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74399.png</element>
   </locator>
   <locator name="ele_MetroiosbtnManagepaymentmethods">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Manage payment methods'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Manage payment methods'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[10]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[7]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74400.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74400.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnShop">
     <element type="xpath">(//XCUIElementTypeButton[@name='Shop'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Shop'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTabBar/XCUIElementTypeButton[4]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='3'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74401.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74401.png</element>
   </locator>
   <locator name="ele_UpgradeLOOPBACKsBYODIPHONE9132900959Button">
     <element type="xpath">//XCUIElementTypeButton[.//XCUIElementTypeStaticText[@name="upgrade_eligible_device_image"]]</element>
@@ -1086,7 +1086,7 @@
     <element type="xpath">(//XCUIElementTypeOther[@index='0'])[17]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther</element>
     <element type="xpath">(//XCUIElementTypeOther[@index='0'])[18]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74402.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74402.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextShopphones">
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Shop Phones'])[1]</element>
@@ -1103,7 +1103,7 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther</element>
     <element type="xpath">(//XCUIElementTypeOther[@index='0'])[11]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74403.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74403.png</element>
   </locator>
   <locator name="ele_SamsungGalaxyA175GAvailablecoloroption1BlackFullPrice22999Button">
     <element type="xpath">(//XCUIElementTypeButton[contains(@name, "Available color option") and contains(@name, "Full Price")])[1]</element>
@@ -1121,7 +1121,7 @@
     <element type="xpath">(//XCUIElementTypeButton[@label='Samsung Galaxy A17 5G, Available color option: 1 Black, , , Full Price, $229.99, '])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74404.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74404.png</element>
   </locator>
   <locator name="ele_MetroAppIOSFirstphone">
     <element type="xpath">(//XCUIElementTypeButton[contains(@name, "Available color option") and contains(@name, "Full Price")])[1]</element>
@@ -1139,14 +1139,14 @@
     <element type="xpath">(//XCUIElementTypeOther[@index='1'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView</element>
     <element type="xpath">(//XCUIElementTypeScrollView[@index='3'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74405.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74405.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextCustomizeyourdevice">
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Customize your device'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@name='titleAccessibilityId'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='2'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74406.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74406.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnStorage">
     <element type="xpath">(//XCUIElementTypeStaticText[@name="storage_size_title"])[1]</element>
@@ -1169,7 +1169,7 @@
 + tax, , Plus $35 Device Connection Charge, If you select to pay monthly and cancel wireless service, the remaining balance on the device becomes due. For well-qualified buyers, 0 0X0P+0PR. Qualifying service required.'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeOther[3]/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[4]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74407.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74407.png</element>
   </locator>
   <locator name="ele_metroIOSBtnShipping">
     <element type="xpath">//XCUIElementTypeButton[@name="pdp_bopis_ship_to_Me"]</element>
@@ -1191,49 +1191,49 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Est. ship date'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[3]/XCUIElementTypeStaticText[2]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='2'])[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74408.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74408.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnSkipaccessories">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Skip accessories'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Skip accessories'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[11]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[5]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74409.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74409.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnAddtocartatcustomizedevice">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Add to cart'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Add to cart'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[3]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[5]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74410.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74410.png</element>
   </locator>
   <locator name="ele_MetroAppIOSLINKPurchasebreakdown">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Purchase breakdown'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Purchase breakdown'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[4]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74411.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74411.png</element>
   </locator>
   <locator name="ele_MetroAppIOSLinkSeealltaxes">
     <element type="xpath">(//XCUIElementTypeButton[@name='See all taxes'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='See all taxes'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74412.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74412.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextEstimatedtaxes">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Estimated taxes'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Estimated taxes'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[3]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[26]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74413.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74413.png</element>
   </locator>
   <locator name="ele_Estimatedtaxamountsection">
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[17]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Description Galaxy A17 5G. 128GB Black.. Full price: $229.99. Due monthly. No charge . Due today. $229.99'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Description Galaxy A17 5G. 128GB Black.. Full price: $229.99. Due monthly. No charge . Due today. $229.99'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74414.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74414.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTexttaxduetoday">
     <element type="xpath">//XCUIElementTypeStaticText[@name="Estimated tax due today"]/following-sibling::XCUIElementTypeStaticText[1]</element>
@@ -1263,35 +1263,35 @@
     <element type="xpath">(//XCUIElementTypeOther[@index='0'])[29]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther</element>
     <element type="xpath">(//XCUIElementTypeOther[@index='0'])[12]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74415.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74415.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnCloseatestimatedtax">
     <element type="xpath">(//XCUIElementTypeButton[@name='Close'])[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Close'])[2]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[3]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[4]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74416.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74416.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnCloseatpurchasebreakdownpage">
     <element type="xpath">(//XCUIElementTypeButton[@name='Close'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Close'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='2'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74417.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74417.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnCheckoutatcart">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Check out'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Check out'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[2]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[15]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74418.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74418.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextRevieworder">
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Review order'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@name='titleAccessibilityId'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74419.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74419.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnAddpaymentmethodatrevieworder">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Add payment method'])[1]</element>
@@ -1314,21 +1314,21 @@
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Payment method'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[5]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74420.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74420.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnContinueataddcardupgrades">
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Continue'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Continue'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74421.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74421.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextPleaseenteranemailaddressrevieworde">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Please enter an email address'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Please enter an email address'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeStaticText[2]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='1'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74422.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74422.png</element>
   </locator>
   <locator name="ele_EmailaddressTextField">
     <element type="xpath">(//XCUIElementTypeTextField[@label='Email address, '])[1]</element>
@@ -1345,7 +1345,7 @@
     <element type="xpath">(//XCUIElementTypeScrollView[@index='2'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther</element>
     <element type="xpath">(//XCUIElementTypeOther[@index='0'])[11]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74423.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74423.png</element>
   </locator>
   <locator name="ele_MetroAppIOSEnteremailatrevieworder">
     <element type="xpath">(//XCUIElementTypeTextField[@label='Email address, '])[1]</element>
@@ -1362,40 +1362,40 @@
     <element type="xpath">(//XCUIElementTypeTextField[@name='Email address, '])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeTextField</element>
     <element type="xpath">(//XCUIElementTypeTextField[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74424.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74424.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextemailtap">
     <element type="xpath">//XCUIElementTypeStaticText[@name='We'll send your order updates to this email.']</element>
     <element type="xpath">//XCUIElementTypeStaticText[@label='We'll send your order updates to this email.']</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74425.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74425.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnSaveatemail">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Save'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Save'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74426.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74426.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnPlaceorderupgrades">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Place order'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Place order'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[6]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74427.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74427.png</element>
   </locator>
   <locator name="ele_revieworderback">
     <element type="xpath">(//XCUIElementTypeButton[@name='back_button'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='back'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74428.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74428.png</element>
   </locator>
   <locator name="ele_threedotsremoveline">
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74429.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74429.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnMorethreedots">
     <element type="xpath">(//XCUIElementTypeButton[@label='upgrade__reviewcart__more_options_label'])[1]</element>
@@ -1423,7 +1423,7 @@
     <element type="xpath">(//XCUIElementTypeButton[@index='2'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther</element>
     <element type="xpath">(//XCUIElementTypeOther[@index='0'])[13]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74430.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74430.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnRemovelineatcart">
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[3]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell</element>
@@ -1442,186 +1442,288 @@
     <element type="xpath">(//XCUIElementTypeButton[@label='Remove line'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[3]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74431.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74431.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnRemoveline">
     <element type="xpath">(//XCUIElementTypeButton[@name='Remove'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Remove'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeAlert/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeScrollView[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='2'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74432.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74432.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBTNcloseatcartafterlineremoval">
     <element type="xpath">(//XCUIElementTypeButton[@name='close'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='close'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74433.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74433.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnWiFi">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Wi-Fi'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Wi-Fi'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[6]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[6]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74434.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74434.png</element>
   </locator>
   <locator name="ele_WiFiSwitch1788287794746">
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTable/XCUIElementTypeCell[2]/XCUIElementTypeSwitch</element>
     <element type="xpath">(//XCUIElementTypeSwitch[@index='3'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74435.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74435.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnWifiSwitch">
     <element type="xpath">//XCUIElementTypeSwitch[@name="Wi‑Fi"]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTable/XCUIElementTypeCell[2]/XCUIElementTypeSwitch</element>
     <element type="xpath">(//XCUIElementTypeSwitch[@index='3'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74436.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74436.png</element>
   </locator>
   <locator name="ele_BackButtonButton1788294117121">
     <element type="xpath">(//XCUIElementTypeButton[@name='BackButton'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Settings'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeNavigationBar/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74437.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74437.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnCellular">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Cellular'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Cellular'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[6]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[6]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74438.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74438.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnCellularSwitch">
     <element type="xpath">//XCUIElementTypeSwitch[@name='MOBILE_DATA_SETTINGS']/XCUIElementTypeSwitch</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTable/XCUIElementTypeCell[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeSwitch/XCUIElementTypeSwitch</element>
     <element type="xpath">(//XCUIElementTypeSwitch[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74439.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74439.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnDismiss">
     <element type="xpath">(//XCUIElementTypeButton[@name='Dismiss'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Dismiss'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeWebView/XCUIElementTypeWebView/XCUIElementTypeWebView/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74440.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74440.png</element>
   </locator>
   <locator name="ele_closetabpopup">
     <element type="xpath">(//XCUIElementTypeButton[@name='home_shortcuts_tooltip_more_shortcuts_close_icon'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[3]/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74441.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74441.png</element>
   </locator>
   <locator name="ele_Airplanemodeoff">
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[4]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeSwitch/XCUIElementTypeSwitch</element>
     <element type="xpath">(//XCUIElementTypeSwitch[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74442.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74442.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnAddaline">
     <element type="xpath">(//XCUIElementTypeButton[@name='Add a line, Add a new line for family, friends, or another device., Add a line'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Add a line, Add a new line for family, friends, or another device., Add a line'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[4]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='5'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74443.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74443.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnPhoneselect">
     <element type="xpath">(//XCUIElementTypeButton[@name='Phone'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Phone'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74444.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74444.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnShopforanewdevice">
     <element type="xpath">(//XCUIElementTypeButton[@name='Shop for a new device'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Shop for a new device'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[2]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74445.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74445.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnGetanewnumber">
     <element type="xpath">(//XCUIElementTypeButton[@name='Get a new number'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Get a new number'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton[7]</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='15'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74446.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74446.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnContinueatcustomizeyourdevice">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Continue'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Continue'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[3]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[4]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74447.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74447.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextYourPlan">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='titleAccessibilityId'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Your Plan'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74448.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74448.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextViewfullplandetails">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='View full plan details'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='View full plan details'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeButton/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74449.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74449.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnAddtocart">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Add to cart'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Add to cart'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[4]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74450.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74450.png</element>
   </locator>
   <locator name="ele_MetroAppIOSCheckboxagree">
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeScrollView/XCUIElementTypeOther/XCUIElementTypeSwitch</element>
     <element type="xpath">(//XCUIElementTypeSwitch[@index='20'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74451.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74451.png</element>
   </locator>
   <locator name="ele_MetroAppIOSTextPlaceorderDisabled">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Place order'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Place order'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[7]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74452.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74452.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtncloseatcartforAAL">
     <element type="xpath">(//XCUIElementTypeButton[@name='close'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='close'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='1'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74453.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74453.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnCartwithitem">
     <element type="xpath">(//XCUIElementTypeButton[@name='Cart with 1 item'])[2]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='Cart with 1 item'])[2]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='0'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74454.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74454.png</element>
   </locator>
   <locator name="ele_Yourcartisempty">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Your cart is empty'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Your cart is empty'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeStaticText[2]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='3'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74455.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74455.png</element>
   </locator>
   <locator name="ele_Shopdevices">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Shop devices'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Shop devices'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74456.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74456.png</element>
   </locator>
   <locator name="ele_MetroAppIOSInternetpopupCouldnotactivatecellularda">
     <element type="xpath">(//XCUIElementTypeStaticText[@name='Could not activate cellular data network'])[1]</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@label='Could not activate cellular data network'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[3]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[4]/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeStaticText</element>
     <element type="xpath">(//XCUIElementTypeStaticText[@index='0'])[3]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74457.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74457.png</element>
   </locator>
   <locator name="ele_MetroAppIOSBtnpopinternetOK">
     <element type="xpath">(//XCUIElementTypeButton[@name='OK'])[1]</element>
     <element type="xpath">(//XCUIElementTypeButton[@label='OK'])[1]</element>
     <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[3]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[4]/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
     <element type="xpath">(//XCUIElementTypeButton[@index='3'])[1]</element>
-    <element type="image">192.168.88.204/s/ele-imgs/896/74458.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/74458.png</element>
+  </locator>
+  <locator name="ele_TextField1793112322049">
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89347.png</element>
+  </locator>
+  <locator name="ele_TextField1793112327523">
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField[2]</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89348.png</element>
+  </locator>
+  <locator name="ele_TextField1793112331129">
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField[3]</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89349.png</element>
+  </locator>
+  <locator name="ele_TextField1793112334709">
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField[4]</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89350.png</element>
+  </locator>
+  <locator name="ele_TextField1793112338774">
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89351.png</element>
+  </locator>
+  <locator name="ele_TextField1793123319792">
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89352.png</element>
+  </locator>
+  <locator name="ele_TextField1793123322735">
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField[2]</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89353.png</element>
+  </locator>
+  <locator name="ele_TextField1793123325776">
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField[3]</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89354.png</element>
+  </locator>
+  <locator name="ele_TextField1793123328214">
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField[4]</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89355.png</element>
+  </locator>
+  <locator name="ele_TextField1793123350907">
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField[3]</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89356.png</element>
+  </locator>
+  <locator name="ele_TextField1793351025660">
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField[2]</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89357.png</element>
+  </locator>
+  <locator name="ele_TextField1793351031768">
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField[3]</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89358.png</element>
+  </locator>
+  <locator name="ele_TextField1793351035556">
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField[4]</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89359.png</element>
+  </locator>
+  <locator name="ele_TextField1793351040227">
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField[3]</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89360.png</element>
+  </locator>
+  <locator name="ele_TextField1793351045328">
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField[2]</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89361.png</element>
+  </locator>
+  <locator name="ele_TextField1793351048904">
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89362.png</element>
+  </locator>
+  <locator name="ele_TextField1793351167189">
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89363.png</element>
+  </locator>
+  <locator name="ele_TextField1793351174301">
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField[2]</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89364.png</element>
+  </locator>
+  <locator name="ele_ContinueButton1793351260744">
+    <element type="xpath">(//XCUIElementTypeButton[@name='Continue'])[1]</element>
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[12]/XCUIElementTypeOther[3]/XCUIElementTypeAlert/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeScrollView[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[12]/XCUIElementTypeOther[3]/XCUIElementTypeAlert/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeScrollView[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89365.png</element>
+  </locator>
+  <locator name="ele_ContinuewithGoogleOpensinnewtabButton1793351269810">
+    <element type="xpath">(//XCUIElementTypeButton[@name='Continue with Google. Opens in new tab'])[1]</element>
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeWebView/XCUIElementTypeWebView/XCUIElementTypeWebView/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[6]/XCUIElementTypeButton</element>
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeWebView/XCUIElementTypeWebView/XCUIElementTypeWebView/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[6]/XCUIElementTypeButton</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89366.png</element>
+  </locator>
+  <locator name="ele_CloseButton1793351279628">
+    <element type="xpath">(//XCUIElementTypeButton[@name='Close'])[1]</element>
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89367.png</element>
+  </locator>
+  <locator name="ele_ChooseImageButton1793351514321">
+    <element type="xpath">(//XCUIElementTypeButton[@name='Choose Image'])[1]</element>
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89368.png</element>
+  </locator>
+  <locator name="ele_kTCCServiceCameraallowbuttonButton1793351519167">
+    <element type="xpath">(//XCUIElementTypeButton[@name='kTCCServiceCamera-allow-button'])[2]</element>
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[12]/XCUIElementTypeOther[3]/XCUIElementTypeAlert/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeScrollView[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]/XCUIElementTypeButton</element>
+    <element type="xpath">//XCUIElementTypeApplication/XCUIElementTypeWindow[12]/XCUIElementTypeOther[3]/XCUIElementTypeAlert/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeScrollView[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]/XCUIElementTypeButton</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/896/89369.png</element>
   </locator>
 </locators>
