@@ -25,12 +25,12 @@
         "app_id": "240",
         "project_id": "90",
         "name": "TP01_3fec561bde29c56f",
-        "display_name": "9TP01",
+        "display_name": "9TP01d",
         "user_id": "1",
         "os_type": "0",
         "platform": "3",
         "nob": "27",
-        "cm_version_id": "1,506,508,509,520,521,522,528,531,535,540,541,542,543,544,545,546,549",
+        "cm_version_id": "1,506,508,509,520,521,522,528,531,535,540,541,542,543,544,545,546,549,552",
         "is_autoheal": "1",
         "is_autoheal_autofixed": "0",
         "is_testcase_retries": "0",
@@ -44,7 +44,7 @@
         "project_restriction_type": "1",
         "is_delete": "0",
         "created": "2026-10-22 18:10:04",
-        "updated": "2026-11-26 10:09:39"
+        "updated": "2026-11-30 08:54:45"
     },
     "abo_version_module": [
         {
@@ -61,7 +61,7 @@
             "cm_test_case_ai": "",
             "cm_network": "",
             "cm_renderer": null,
-            "view_updated_date_time": "2026-11-30 13:59:32",
+            "view_updated_date_time": "2026-11-30 15:02:50",
             "is_updated": "1",
             "is_complie": "1",
             "server_ids": null,
@@ -106,7 +106,7 @@
                     "tc_website_url": "https://facebook.com",
                     "it_json": "",
                     "cm_step_list": "",
-                    "is_compiled": "0",
+                    "is_compiled": "1",
                     "xray_type_of_issue_id": null,
                     "xray_type_of_issue_key": null,
                     "is_deleted": "0000-00-00 00:00:00",
@@ -115,7 +115,7 @@
                     "created_source": "manual_conversion",
                     "created_source_ref": "mtc_1028",
                     "is_draft": "0",
-                    "updated_at": "2026-11-26 17:16:51",
+                    "updated_at": "2026-11-30 09:33:31",
                     "created_at": "2026-11-26 22:46:04",
                     "qtest_skip_sync": "1",
                     "status": "2",
@@ -618,7 +618,21 @@
     "abo_import_statement": [],
     "abo_maven_dependency": [],
     "abo_external_jar": [],
-    "abo_global_variable": [],
+    "abo_global_variable": [
+        {
+            "variable_id": "2477",
+            "user_id": "1",
+            "app_id": "240",
+            "version_id": "549",
+            "variable_type": "Double",
+            "variable_name": "dfsf",
+            "variable_value": "9.00",
+            "gv_category": "runtime",
+            "is_device": "0",
+            "created": "2026-11-30 09:33:31",
+            "updated": "2026-11-30 09:33:31"
+        }
+    ],
     "ab_scheduler": [],
     "domain": "192.168.88.204"
 }

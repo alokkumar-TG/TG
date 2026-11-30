@@ -18,6 +18,7 @@ import java.io.*;
 import java.util.concurrent.TimeUnit;
 import org.openqa.selenium.remote.RemoteWebDriver;
 import org.testng.annotations.Test;
+
 @Listeners(TestListener.class);
 public class tcmtc02 {
 
@@ -25,6 +26,7 @@ public class tcmtc02 {
 	public void tcmtc02() {
 		tg.openBrowser();
 		tg.wait(1);
+		tg.click("ele_emailaddre558", 1300);
 		tg.close();
 	}
 }
