@@ -693,13 +693,26 @@
             "user_id": "1",
             "app_id": "240",
             "version_id": "549",
-            "variable_type": "Double",
+            "variable_type": "int",
             "variable_name": "dfsf",
-            "variable_value": "9.00",
+            "variable_value": "8",
             "gv_category": "runtime",
             "is_device": "0",
             "created": "2026-11-30 09:33:31",
-            "updated": "2026-11-30 09:33:31"
+            "updated": "2026-11-30 10:15:17"
+        },
+        {
+            "variable_id": "2478",
+            "user_id": "1",
+            "app_id": "240",
+            "version_id": "549",
+            "variable_type": "int",
+            "variable_name": "sdfdsfd",
+            "variable_value": "6",
+            "gv_category": "global",
+            "is_device": "0",
+            "created": "2026-11-30 10:15:17",
+            "updated": "2026-11-30 10:15:17"
         }
     ],
     "ab_scheduler": [],
