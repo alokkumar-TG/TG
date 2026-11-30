@@ -1,0 +1,150 @@
+{
+    "status": true,
+    "message": "Version data loaded successfully.",
+    "version_id": "554",
+    "user_id": 1,
+    "abo_version": {
+        "version_id": "554",
+        "app_id": "240",
+        "version_name": "18",
+        "version_description": "",
+        "cm_version_module": "'',1297",
+        "platform": "3",
+        "ai_modal_id": null,
+        "script_type": "3",
+        "is_master": "1",
+        "is_delete": "0",
+        "xray_project_version": null,
+        "restore_id": "0",
+        "is_git_enabled": "0",
+        "git_restore_id": "0"
+    },
+    "app_id": "240",
+    "platform": "3",
+    "ab_applications": {
+        "app_id": "240",
+        "project_id": "90",
+        "name": "TP01_3fec561bde29c56f",
+        "display_name": "9TP01d",
+        "user_id": "1",
+        "os_type": "0",
+        "platform": "3",
+        "nob": "27",
+        "cm_version_id": "1,506,508,509,520,521,522,528,531,535,540,541,542,543,544,545,546,549,552,553,554,555",
+        "is_autoheal": "1",
+        "is_autoheal_autofixed": "0",
+        "is_testcase_retries": "0",
+        "is_adaptive_ai": "0",
+        "testcase_retries_number": "1",
+        "is_ai_autoheal": "0",
+        "is_ai_autoheal_autofixed": "0",
+        "ai_modal_id": null,
+        "jira_project_id": null,
+        "created_by": "1",
+        "project_restriction_type": "1",
+        "is_delete": "0",
+        "created": "2026-10-22 18:10:04",
+        "updated": "2026-11-30 08:54:45"
+    },
+    "abo_version_module": [
+        {
+            "version_module_id": "1297",
+            "version_id": "554",
+            "parent_id": "0",
+            "module_name": "xxc",
+            "module_description": "",
+            "count_resource": "0",
+            "cm_resource_pages": null,
+            "cm_default_resource": null,
+            "cm_test_function": null,
+            "cm_test_case": null,
+            "cm_test_case_ai": "",
+            "cm_network": null,
+            "cm_renderer": null,
+            "view_updated_date_time": "2026-11-30 21:49:41",
+            "is_updated": "1",
+            "is_complie": "1",
+            "server_ids": null,
+            "is_running": "0",
+            "is_delete": "0",
+            "qtest_skip_module_sync": "0",
+            "qtest_skip_exec_sync": "0",
+            "vault_secret_path": null,
+            "default_wait_timeout": "0",
+            "abo_vm_test_case": [],
+            "abo_version_proc": [],
+            "abo_vm_test_case_manual": [],
+            "abo_vm_network_assert": [],
+            "abo_update": [
+                {
+                    "id": "4584",
+                    "user_id": "1",
+                    "app_id": "240",
+                    "version_id": "554",
+                    "version_module_id": "1297",
+                    "description": "",
+                    "action_process": "add_version_module"
+                }
+            ],
+            "abo_vm_test_story_manual": [],
+            "abo_version_pages": [
+                {
+                    "version_page_id": 0,
+                    "version_module_id": "1297",
+                    "cm_resource": null,
+                    "page_name": "Manually Added Resources ",
+                    "image_url": "",
+                    "abo_version_maps": []
+                }
+            ]
+        }
+    ],
+    "abo_version_capabilities": [],
+    "abo_import_statement": [],
+    "abo_maven_dependency": [
+        {
+            "maven_id": "148",
+            "user_id": "1",
+            "app_id": "240",
+            "version_id": "554",
+            "maven_title": "JSON",
+            "group_id": "org.json",
+            "artifact_id": "json",
+            "version": "20231013",
+            "maven_dependency": "<dependency>\r\n    <groupId>org.json</groupId>\r\n    <artifactId>json</artifactId>\r\n    <version>20231013</version>\r\n</dependency>",
+            "created": "2026-11-30 20:29:50",
+            "updated": "2026-11-30 20:29:50"
+        }
+    ],
+    "abo_external_jar": [
+        {
+            "jar_id": "46",
+            "user_id": "1",
+            "app_id": "240",
+            "version_id": "554",
+            "group_id": "vcbcvbcv",
+            "artifact_id": "d",
+            "version": "sd",
+            "external_jar": "WebIDE_46.jar",
+            "created": "2026-11-30 18:41:25",
+            "updated": "2026-11-30 18:41:25"
+        }
+    ],
+    "abo_global_variable": [
+        {
+            "variable_id": "2480",
+            "user_id": "1",
+            "app_id": "240",
+            "version_id": "554",
+            "variable_type": "int",
+            "variable_name": "isFalse",
+            "variable_value": "1",
+            "gv_category": "global",
+            "is_device": "0",
+            "created": "2026-11-30 15:59:36",
+            "updated": "2026-11-30 15:59:36"
+        }
+    ],
+    "ab_scheduler": [],
+    "domain": "192.168.88.204"
+}

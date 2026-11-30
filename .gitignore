@@ -1,0 +1,8 @@
+# Version History Git Ignore
+# Generated on 2026-11-30 16:21:49
+
+*.tmp
+.DS_Store
+*.jar
+external_jar/
+external_jar/*.jar
