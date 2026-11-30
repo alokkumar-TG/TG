@@ -97,4 +97,7 @@
   <locator name="ele_evenoddeve246">
     <element type="xpath">div#mount_0_0_Z6 &gt; div &gt; div &gt; div &gt; div:nth-of-type(2) &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; svg &gt; pathTGWEBCOMMA0</element>
   </locator>
+  <locator name="ele_df">
+    <element type="partiallinktext">dfTGWEBCOMMAPartialLinkTextTGWEBCOMMA0</element>
+  </locator>
 </locators>
