@@ -2,7 +2,7 @@
     "status": true,
     "message": "Version data loaded successfully.",
     "version_id": "528",
-    "user_id": 1,
+    "user_id": 0,
     "abo_version": {
         "version_id": "528",
         "app_id": "240",
@@ -16,7 +16,7 @@
         "is_delete": "0",
         "xray_project_version": "",
         "restore_id": "0",
-        "is_git_enabled": "0",
+        "is_git_enabled": "1",
         "git_restore_id": "0"
     },
     "app_id": "240",
@@ -25,12 +25,12 @@
         "app_id": "240",
         "project_id": "90",
         "name": "TP01_3fec561bde29c56f",
-        "display_name": "TP01ss",
+        "display_name": "9TP01d",
         "user_id": "1",
         "os_type": "0",
         "platform": "3",
-        "nob": "16",
-        "cm_version_id": "1,506,508,509,520,521,522,528,531,535,540,541,542,543",
+        "nob": "28",
+        "cm_version_id": "1,506,508,509,520,521,522,528,531,535,540,541,542,543,544,545,546,549,552,553,554,555,556,557,558",
         "is_autoheal": "1",
         "is_autoheal_autofixed": "0",
         "is_testcase_retries": "0",
@@ -44,7 +44,7 @@
         "project_restriction_type": "1",
         "is_delete": "0",
         "created": "2026-10-22 18:10:04",
-        "updated": "2026-11-09 18:48:15"
+        "updated": "2026-11-30 08:54:45"
     },
     "abo_version_module": [
         {
@@ -57,11 +57,11 @@
             "cm_resource_pages": "3788,3789",
             "cm_default_resource": "89576",
             "cm_test_function": "10748,10749,10750,10751,10752",
-            "cm_test_case": "4981,4982,4983,4984,4985,4986,4987,4988,4989,4990,4991",
+            "cm_test_case": "4981,4982,4983,4984,4985,4986,4987,4988,4989,4990,4991,5080",
             "cm_test_case_ai": "",
             "cm_network": "121",
             "cm_renderer": "",
-            "view_updated_date_time": "2026-11-21 12:32:35",
+            "view_updated_date_time": "2026-12-01 17:42:31",
             "is_updated": "1",
             "is_complie": "1",
             "server_ids": null,
@@ -374,6 +374,32 @@
                     "test_case_tags": [],
                     "iterative_test_case": [],
                     "java_file": "/Applications/XAMPP/xamppfiles/htdocs/process/compile-java-executable/240/528/1280/testcases/tc01_copy.java",
+                    "vault_paths": []
+                },
+                {
+                    "tc_id": "5080",
+                    "version_module_id": "1280",
+                    "tc_name": "TCfcopy",
+                    "tc_description": " (Generated from Manual Test Case)",
+                    "tc_website_url": "https://facebook.com",
+                    "it_json": "",
+                    "cm_step_list": "",
+                    "is_compiled": "0",
+                    "xray_type_of_issue_id": null,
+                    "xray_type_of_issue_key": null,
+                    "is_deleted": "0000-00-00 00:00:00",
+                    "is_auto": "0",
+                    "is_ai_generated": "1",
+                    "created_source": "manual_conversion",
+                    "created_source_ref": "mtc_838",
+                    "is_draft": "0",
+                    "updated_at": "2026-12-01 12:13:32",
+                    "created_at": "2026-12-01 17:42:26",
+                    "qtest_skip_sync": "1",
+                    "status": "2",
+                    "test_case_tags": [],
+                    "iterative_test_case": [],
+                    "java_file": "/Applications/XAMPP/xamppfiles/htdocs/process/compile-java-executable/240/528/1280/testcases/tcfcopy.java",
                     "vault_paths": []
                 }
             ],
@@ -2000,7 +2026,7 @@
                 },
                 {
                     "tc_id": "838",
-                    "test_case_id": "0",
+                    "test_case_id": "5080",
                     "jira_id": "0",
                     "azure_id": "0",
                     "version_module_id": "1280",
@@ -2010,7 +2036,7 @@
                     "created_source": "import_zip",
                     "created_source_ref": null,
                     "is_deleted": "0000-00-00 00:00:00",
-                    "updated_at": "2026-11-12 14:01:57",
+                    "updated_at": "2026-12-01 17:42:26",
                     "created_at": "2026-11-12 14:01:57",
                     "figma_id": "0",
                     "abo_vm_test_case_manual_steps": [
@@ -2049,89 +2075,7 @@
                     ]
                 }
             ],
-            "abo_update": [
-                {
-                    "id": "4468",
-                    "user_id": "1",
-                    "app_id": "240",
-                    "version_id": "528",
-                    "version_module_id": "1280",
-                    "description": "",
-                    "action_process": "add_version_module"
-                },
-                {
-                    "id": "4469",
-                    "user_id": "1",
-                    "app_id": "240",
-                    "version_id": "528",
-                    "version_module_id": "1280",
-                    "description": "",
-                    "action_process": "add_test_case"
-                },
-                {
-                    "id": "4470",
-                    "user_id": "1",
-                    "app_id": "240",
-                    "version_id": "528",
-                    "version_module_id": "1280",
-                    "description": "",
-                    "action_process": "edit_test_case"
-                },
-                {
-                    "id": "4471",
-                    "user_id": "1",
-                    "app_id": "240",
-                    "version_id": "528",
-                    "version_module_id": "1280",
-                    "description": "",
-                    "action_process": "add_test_function"
-                },
-                {
-                    "id": "4472",
-                    "user_id": "1",
-                    "app_id": "240",
-                    "version_id": "528",
-                    "version_module_id": "1280",
-                    "description": "",
-                    "action_process": "delete_test_function"
-                },
-                {
-                    "id": "4473",
-                    "user_id": "1",
-                    "app_id": "240",
-                    "version_id": "528",
-                    "version_module_id": "1280",
-                    "description": "demoo",
-                    "action_process": "edit_version_module"
-                },
-                {
-                    "id": "4474",
-                    "user_id": "1",
-                    "app_id": "240",
-                    "version_id": "528",
-                    "version_module_id": "1280",
-                    "description": "",
-                    "action_process": "edit_test_function"
-                },
-                {
-                    "id": "4475",
-                    "user_id": "1",
-                    "app_id": "240",
-                    "version_id": "528",
-                    "version_module_id": "1280",
-                    "description": "demoox",
-                    "action_process": "edit_version_module"
-                },
-                {
-                    "id": "4476",
-                    "user_id": "1",
-                    "app_id": "240",
-                    "version_id": "528",
-                    "version_module_id": "1280",
-                    "description": "",
-                    "action_process": "add_network_assert"
-                }
-            ],
+            "abo_update": [],
             "abo_vm_test_story_manual": [],
             "abo_version_pages": [
                 {
@@ -2176,6 +2120,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89551.png"
                         },
                         {
@@ -2210,6 +2156,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89552.png"
                         },
                         {
@@ -2244,6 +2192,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89553.png"
                         },
                         {
@@ -2278,6 +2228,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89554.png"
                         },
                         {
@@ -2312,6 +2264,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89555.png"
                         },
                         {
@@ -2346,6 +2300,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89556.png"
                         },
                         {
@@ -2380,6 +2336,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89557.png"
                         },
                         {
@@ -2414,6 +2372,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89558.png"
                         },
                         {
@@ -2448,6 +2408,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89559.png"
                         },
                         {
@@ -2482,6 +2444,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89560.png"
                         },
                         {
@@ -2516,6 +2480,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89561.png"
                         },
                         {
@@ -2550,6 +2516,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89562.png"
                         },
                         {
@@ -2584,6 +2552,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89563.png"
                         },
                         {
@@ -2618,6 +2588,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89564.png"
                         },
                         {
@@ -2652,6 +2624,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89565.png"
                         },
                         {
@@ -2686,6 +2660,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89566.png"
                         },
                         {
@@ -2720,6 +2696,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89567.png"
                         },
                         {
@@ -2754,6 +2732,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89568.png"
                         },
                         {
@@ -2788,6 +2768,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89569.png"
                         },
                         {
@@ -2798,8 +2780,8 @@
                             "element_name": "ele_rc9l6neapp176",
                             "element_display_name": "rc9l6neapp176",
                             "element_image_url": "http://192.168.88.204/s/ele-imgs/1263/89289.png",
-                            "element_path_rid": "//input[@id='_R_c9l6neappb6amH1_']",
-                            "autoheal_elements": "[{\"locators\":\"Xpath\",\"locators_val\":\"//input[@id='_R_c9l6neappb6amH1_']\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\"},{\"locators\":\"Xpath\",\"locators_val\":\"//form[@id='login_form']/div/div/div/div/div/div/div/input\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\"},{\"locators\":\"id\",\"locators_val\":\"_R_c9l6neappb6amH1_TGWEBCOMMA1\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\"},{\"locators\":\"CSS selector\",\"locators_val\":\"#_R_c9l6neappb6amH1_\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\"},{\"locators\":\"Xpath\",\"locators_val\":\"//input\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\"},{\"locators\":\"Tag\",\"locators_val\":\"input\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\"},{\"locators\":\"class\",\"locators_val\":\"x1i10hfl xggy1nq xtpw4lu x1tutvks x1s3xk63 x1s07b3s x1a2a7pz xjbqb8w x1v8p93f x1o3jo1z x16stqrj xv5lvn5 x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 xzsf02u x1sfh74k x1lliihq x15h3p50 x10emqs4 x3fqe8q x1vr9vpq x1iyjqo2 x10d0gm4 x1p97g3g x1fhayk4 xmtqnhx x16wdlz0 x3cjxhe x11ig0mb xe9ewy2 x11lt19s xeuugli xgmu6d7 xlyipyv x1quw8ve xx0ingd x1hcrkkg xfvqz1d x12vv892 x1hu168l xttzon8 xdj266r xyiysdx x14vy60q x109j2v6 x1x1zemo x1y44fgy xdzva22 xs8nzd4 x1fzehxr xha3pabTGWEBCOMMA1\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\"}]",
+                            "element_path_rid": "ele_GBFullPricetaxIfyouselecttopaymonthlyandcancelwirelessservicetheremainingbalanceonthedevicebecomesdueForwellqualifiedbuyersAPRQualifyingservicerequiredRadioButton1778553349139",
+                            "autoheal_elements": "[{\"locators\":\"Xpath\",\"locators_val\":\"\\/\\/input[@id='_R_c9l6neappb6amH1_']\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\",\"locator_id\":\"3\"},{\"locators\":\"Xpath\",\"locators_val\":\"\\/\\/form[@id='login_form']\\/div\\/div\\/div\\/div\\/div\\/div\\/div\\/input\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\",\"locator_id\":\"3\"},{\"locators\":\"id\",\"locators_val\":\"_R_c9l6neappb6amH1_TGWEBCOMMA1\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\",\"locator_id\":\"7\"},{\"locators\":\"CSS selector\",\"locators_val\":\"#_R_c9l6neappb6amH1_\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\",\"locator_id\":\"9\"},{\"locators\":\"Xpath\",\"locators_val\":\"\\/\\/input\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\",\"locator_id\":\"3\"},{\"locators\":\"Tag\",\"locators_val\":\"input\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\",\"locator_id\":\"8\"},{\"locators\":\"class\",\"locators_val\":\"x1i10hfl xggy1nq xtpw4lu x1tutvks x1s3xk63 x1s07b3s x1a2a7pz xjbqb8w x1v8p93f x1o3jo1z x16stqrj xv5lvn5 x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 xzsf02u x1sfh74k x1lliihq x15h3p50 x10emqs4 x3fqe8q x1vr9vpq x1iyjqo2 x10d0gm4 x1p97g3g x1fhayk4 xmtqnhx x16wdlz0 x3cjxhe x11ig0mb xe9ewy2 x11lt19s xeuugli xgmu6d7 xlyipyv x1quw8ve xx0ingd x1hcrkkg xfvqz1d x12vv892 x1hu168l xttzon8 xdj266r xyiysdx x14vy60q x109j2v6 x1x1zemo x1y44fgy xdzva22 xs8nzd4 x1fzehxr xha3pabTGWEBCOMMA1\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\",\"locator_id\":\"6\"}]",
                             "shadow_data": "",
                             "sibling_selector": "\"\"",
                             "tg_text": "",
@@ -2822,6 +2804,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89570.png"
                         },
                         {
@@ -2856,6 +2840,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89571.png"
                         },
                         {
@@ -2890,6 +2876,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89572.png"
                         },
                         {
@@ -2924,6 +2912,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89573.png"
                         },
                         {
@@ -2958,6 +2948,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89574.png"
                         },
                         {
@@ -2992,6 +2984,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89575.png"
                         }
                     ]
@@ -3038,6 +3032,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89551.png"
                         },
                         {
@@ -3072,6 +3068,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89552.png"
                         },
                         {
@@ -3106,6 +3104,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89553.png"
                         },
                         {
@@ -3140,6 +3140,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89554.png"
                         },
                         {
@@ -3174,6 +3176,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89555.png"
                         },
                         {
@@ -3208,6 +3212,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89556.png"
                         },
                         {
@@ -3242,6 +3248,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89557.png"
                         },
                         {
@@ -3276,6 +3284,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89558.png"
                         },
                         {
@@ -3310,6 +3320,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89559.png"
                         },
                         {
@@ -3344,6 +3356,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89560.png"
                         },
                         {
@@ -3378,6 +3392,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89561.png"
                         },
                         {
@@ -3412,6 +3428,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89562.png"
                         },
                         {
@@ -3446,6 +3464,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89563.png"
                         },
                         {
@@ -3480,6 +3500,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89564.png"
                         },
                         {
@@ -3514,6 +3536,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89565.png"
                         },
                         {
@@ -3548,6 +3572,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89566.png"
                         },
                         {
@@ -3582,6 +3608,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89567.png"
                         },
                         {
@@ -3616,6 +3644,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89568.png"
                         },
                         {
@@ -3650,6 +3680,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89569.png"
                         },
                         {
@@ -3660,8 +3692,8 @@
                             "element_name": "ele_rc9l6neapp176",
                             "element_display_name": "rc9l6neapp176",
                             "element_image_url": "http://192.168.88.204/s/ele-imgs/1263/89289.png",
-                            "element_path_rid": "//input[@id='_R_c9l6neappb6amH1_']",
-                            "autoheal_elements": "[{\"locators\":\"Xpath\",\"locators_val\":\"//input[@id='_R_c9l6neappb6amH1_']\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\"},{\"locators\":\"Xpath\",\"locators_val\":\"//form[@id='login_form']/div/div/div/div/div/div/div/input\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\"},{\"locators\":\"id\",\"locators_val\":\"_R_c9l6neappb6amH1_TGWEBCOMMA1\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\"},{\"locators\":\"CSS selector\",\"locators_val\":\"#_R_c9l6neappb6amH1_\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\"},{\"locators\":\"Xpath\",\"locators_val\":\"//input\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\"},{\"locators\":\"Tag\",\"locators_val\":\"input\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\"},{\"locators\":\"class\",\"locators_val\":\"x1i10hfl xggy1nq xtpw4lu x1tutvks x1s3xk63 x1s07b3s x1a2a7pz xjbqb8w x1v8p93f x1o3jo1z x16stqrj xv5lvn5 x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 xzsf02u x1sfh74k x1lliihq x15h3p50 x10emqs4 x3fqe8q x1vr9vpq x1iyjqo2 x10d0gm4 x1p97g3g x1fhayk4 xmtqnhx x16wdlz0 x3cjxhe x11ig0mb xe9ewy2 x11lt19s xeuugli xgmu6d7 xlyipyv x1quw8ve xx0ingd x1hcrkkg xfvqz1d x12vv892 x1hu168l xttzon8 xdj266r xyiysdx x14vy60q x109j2v6 x1x1zemo x1y44fgy xdzva22 xs8nzd4 x1fzehxr xha3pabTGWEBCOMMA1\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\"}]",
+                            "element_path_rid": "ele_GBFullPricetaxIfyouselecttopaymonthlyandcancelwirelessservicetheremainingbalanceonthedevicebecomesdueForwellqualifiedbuyersAPRQualifyingservicerequiredRadioButton1778553349139",
+                            "autoheal_elements": "[{\"locators\":\"Xpath\",\"locators_val\":\"\\/\\/input[@id='_R_c9l6neappb6amH1_']\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\",\"locator_id\":\"3\"},{\"locators\":\"Xpath\",\"locators_val\":\"\\/\\/form[@id='login_form']\\/div\\/div\\/div\\/div\\/div\\/div\\/div\\/input\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\",\"locator_id\":\"3\"},{\"locators\":\"id\",\"locators_val\":\"_R_c9l6neappb6amH1_TGWEBCOMMA1\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\",\"locator_id\":\"7\"},{\"locators\":\"CSS selector\",\"locators_val\":\"#_R_c9l6neappb6amH1_\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\",\"locator_id\":\"9\"},{\"locators\":\"Xpath\",\"locators_val\":\"\\/\\/input\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\",\"locator_id\":\"3\"},{\"locators\":\"Tag\",\"locators_val\":\"input\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\",\"locator_id\":\"8\"},{\"locators\":\"class\",\"locators_val\":\"x1i10hfl xggy1nq xtpw4lu x1tutvks x1s3xk63 x1s07b3s x1a2a7pz xjbqb8w x1v8p93f x1o3jo1z x16stqrj xv5lvn5 x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 xzsf02u x1sfh74k x1lliihq x15h3p50 x10emqs4 x3fqe8q x1vr9vpq x1iyjqo2 x10d0gm4 x1p97g3g x1fhayk4 xmtqnhx x16wdlz0 x3cjxhe x11ig0mb xe9ewy2 x11lt19s xeuugli xgmu6d7 xlyipyv x1quw8ve xx0ingd x1hcrkkg xfvqz1d x12vv892 x1hu168l xttzon8 xdj266r xyiysdx x14vy60q x109j2v6 x1x1zemo x1y44fgy xdzva22 xs8nzd4 x1fzehxr xha3pabTGWEBCOMMA1\",\"d_h\":38,\"d_w\":516,\"d_x\":762,\"d_y\":264.484375,\"suggest_name\":\"rc9l6neapp176\",\"locator_id\":\"6\"}]",
                             "shadow_data": "",
                             "sibling_selector": "\"\"",
                             "tg_text": "",
@@ -3684,6 +3716,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89570.png"
                         },
                         {
@@ -3718,6 +3752,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89571.png"
                         },
                         {
@@ -3752,6 +3788,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89572.png"
                         },
                         {
@@ -3786,6 +3824,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89573.png"
                         },
                         {
@@ -3820,6 +3860,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89574.png"
                         },
                         {
@@ -3854,6 +3896,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89575.png"
                         }
                     ]
@@ -3897,6 +3941,8 @@
                             "restore_maps_id": "0",
                             "git_restore_maps_id": "0",
                             "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1280/89576.png"
                         }
                     ]
@@ -3913,15 +3959,6 @@
         }
     ],
     "abo_import_statement": [
-        {
-            "import_statement_id": "389",
-            "user_id": "1",
-            "app_id": "240",
-            "version_id": "528",
-            "import_statement": "dfg; ",
-            "created": "2026-11-09 13:07:19",
-            "updated": "2026-11-09 13:07:19"
-        },
         {
             "import_statement_id": "390",
             "user_id": "1",
