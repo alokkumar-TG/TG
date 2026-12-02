@@ -1,3 +1,5 @@
+import java.util.Scan;
+import java.util.Scanner;
 import io.testgrid.listeners.TestListener;
 import io.testgrid.listeners.RetryFailedTestCases;
 import io.testgrid.tg;

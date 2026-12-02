@@ -1,3 +1,5 @@
+import java.util.Scan;
+import java.util.Scanner;
 import io.testgrid.listeners.TestListener;
 import io.testgrid.listeners.RetryFailedTestCases;
 import io.testgrid.tg;
@@ -22,6 +24,6 @@ import org.testng.annotations.Test;
 class hjkhjk {
 
 	public static void hjkhjk() {
-		tg.wait(1);
+		tg.wait(2);
 	}
 }
