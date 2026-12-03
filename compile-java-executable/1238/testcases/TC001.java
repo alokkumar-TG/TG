@@ -25,8 +25,8 @@ public class tc001 {
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
 	public void tc001() {
 		tg.openBrowser();
-		tg.wait(2);
-		tg.testFunction("csv", new Object[]{});
+				tg.wait(2);
+				tg.testFunction("csv", new Object[]{});
 		tg.close();
 	}
 }
