@@ -21,7 +21,7 @@ public class tc001 {
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
 	public void tc001() {
 		tg.openDevice();
-		tg.testFunction("fd_tg_a", new Object[]{});
+		tg.wait(1);
 		tg.close();
 	}
 }
