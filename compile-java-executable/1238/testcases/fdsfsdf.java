@@ -25,7 +25,7 @@ public class fdsfsdf {
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
 	public void fdsfsdf() {
 		tg.openBrowser();
-		tg.wait(1);
+		tg.wait("ele_sdsdsdsd", ComparisonType.IS_VISIBLE);
 		tg.close();
 	}
 }
