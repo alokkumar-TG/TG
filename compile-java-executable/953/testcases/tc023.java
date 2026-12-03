@@ -25,7 +25,20 @@ public class tc023 {
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
 	public void tc023() {
 		tg.openBrowser();
-		tg.wait(1);
+				tg.wait("ele_rc9l6neapp587", ComparisonType.IS_VISIBLE);
+				tg.click("ele_rc9l6neapp587", 1);
+				tg.wait("ele_rc9l6neapp587", ComparisonType.IS_VISIBLE);
+				tg.type("ele_rc9l6neapp587", "dfsdfsdfdsf");
+				tg.wait("ele_rcdl6neapp778", ComparisonType.IS_VISIBLE);
+				tg.click("ele_rcdl6neapp778", 1);
+				tg.wait("ele_rcdl6neapp778", ComparisonType.IS_VISIBLE);
+				tg.typeEncrypted("ele_rcdl6neapp778", "DHFb3XPJM/QrInp7/pQIcw==:MTIzNDU2Nzg5MTAxMTEyMQ==");
+				tg.wait("ele_rcdl6neapp180", ComparisonType.IS_VISIBLE);
+				tg.click("ele_rcdl6neapp180", 1);
+				tg.wait("ele_rcdl6neapp180", ComparisonType.IS_VISIBLE);
+				tg.typeEncrypted("ele_rcdl6neapp180", "DCjGOY+ZH/I7Sr3f4/vZfw==:MTIzNDU2Nzg5MTAxMTEyMQ==");
+				tg.wait("ele_login825", ComparisonType.IS_VISIBLE);
+				tg.click("ele_login825", 1);
 		tg.close();
 	}
 }

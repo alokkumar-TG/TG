@@ -1,0 +1,29 @@
+{
+    "manifest_version": 1,
+    "fingerprint": "ea596e26ba3d1f30384ffd7df6bee0b924a26212",
+    "version_module_id": 958,
+    "origin_build_id": 774,
+    "created_at": "2026-11-10 00:39:35",
+    "files": {
+        "constants.java": {
+            "sha256": "7e5385da740275b99801ede39ea47e3be3997cf0a3b3e7accd69f7bba02a2588",
+            "size": 239
+        },
+        "TS005.java": {
+            "sha256": "3e6910399b99f902b1dbee4844a96c129bdd3f38dcab89752f919a80f286c5d6",
+            "size": 4915
+        },
+        "locator.xml": {
+            "sha256": "64e5d8bdb3ddb590dbaa57687165e6afe67189013ad3454bd2bbe381ef02f1f1",
+            "size": 181194
+        },
+        "sibling.json": {
+            "sha256": "cd609fd1f864d02c27492bcfad3bcc22c360c41c24070c503f41ac7fe88dfc5b",
+            "size": 1355256
+        },
+        "POM.xml": {
+            "sha256": "c6616ce1051d7eea4f29101ad1964cd683f1375a2d023a46d16e75f2c9312c1d",
+            "size": 8662
+        }
+    }
+}

@@ -18,3 +18,10 @@ import java.io.*;
 import java.util.concurrent.TimeUnit;
 import org.openqa.selenium.remote.RemoteWebDriver;
 import org.testng.annotations.Test;
+
+class dfgdfg {
+
+	public static void dfgdfg() {
+		tg.wait(2);
+	}
+}
