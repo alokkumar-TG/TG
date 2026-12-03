@@ -1,0 +1,86 @@
+import io.testgrid.listeners.TestListener;
+import io.testgrid.listeners.RetryFailedTestCases;
+import io.testgrid.tg;
+import org.testng.annotations.*;
+import app.getxray.xray.testng.annotations.XrayTest;
+import io.testgrid.enums.ComparisonType;
+import org.json.JSONObject;
+import io.testgrid.enums.Direction;
+import io.testgrid.enums.Size;
+import io.testgrid.enums.Buttons;
+import static io.testgrid.baseClass.driver;
+import org.openqa.selenium.*;
+import static io.testgrid.enums.KeyboardKeys.*;
+import org.openqa.selenium.support.ui.Select;
+import java.net.*;
+import java.util.*;
+import java.io.*;
+import java.util.concurrent.TimeUnit;
+import org.openqa.selenium.remote.RemoteWebDriver;
+import org.testng.annotations.Test;
+
+@Listeners(TestListener.class);
+public class tcmtc02 {
+
+	@Test(retryAnalyzer = RetryFailedTestCases.class)
+	public void tcmtc02() {
+		tg.openBrowser();
+		tg.wait(2);
+		tg.wait(2);
+		tg.wait("ele_rc9l6neapp127", ComparisonType.IS_VISIBLE);
+		tg.click("ele_rc9l6neapp127", 1);
+		tg.wait("ele_rc9l6neapp127", ComparisonType.IS_VISIBLE);
+		tg.type("ele_rc9l6neapp127", "dasdasdasd");
+		tg.wait("ele_emailaddre205", ComparisonType.IS_VISIBLE);
+		tg.click("ele_emailaddre205", 1);
+		tg.wait("ele_login291", ComparisonType.IS_VISIBLE);
+		tg.click("ele_login291", 1);
+		tg.wait("ele_login093", ComparisonType.IS_VISIBLE);
+		tg.click("ele_login093", 1);
+		tg.wait("ele_createnewa069", ComparisonType.IS_VISIBLE);
+		tg.click("ele_createnewa069", 1);
+		tg.wait("ele_r1cl2p4jik368", ComparisonType.IS_VISIBLE);
+		tg.click("ele_r1cl2p4jik368", 1);
+		tg.wait("ele_r1cl2p4jik368", ComparisonType.IS_VISIBLE);
+		tg.type("ele_r1cl2p4jik368", "sdfsdfsdfsdf");
+		tg.wait("ele_surname413", ComparisonType.IS_VISIBLE);
+		tg.click("ele_surname413", 1);
+		tg.wait("ele_surname413", ComparisonType.IS_VISIBLE);
+		tg.type("ele_surname413", "fsddsfdsfsdf");
+		tg.wait("ele_day947", ComparisonType.IS_VISIBLE);
+		tg.click("ele_day947", 1);
+		tg.wait("ele_div064", ComparisonType.IS_VISIBLE);
+		tg.click("ele_div064", 1);
+		tg.wait("ele_mobilenumb456", ComparisonType.IS_VISIBLE);
+		tg.click("ele_mobilenumb456", 1);
+		tg.wait("ele_month041", ComparisonType.IS_VISIBLE);
+		tg.click("ele_month041", 1);
+		tg.wait("ele_svg002424c776", ComparisonType.IS_VISIBLE);
+		tg.click("ele_svg002424c776", 1);
+		tg.wait("ele_year742", ComparisonType.IS_VISIBLE);
+		tg.click("ele_year742", 1);
+		tg.wait("ele_year584", ComparisonType.IS_VISIBLE);
+		tg.click("ele_year584", 1);
+		tg.wait("ele_male409", ComparisonType.IS_VISIBLE);
+		tg.click("ele_male409", 1);
+		tg.wait("ele_r6ad8p4jik996", ComparisonType.IS_VISIBLE);
+		tg.click("ele_r6ad8p4jik996", 1);
+		tg.wait("ele_r6ad8p4jik996", ComparisonType.IS_VISIBLE);
+		tg.type("ele_r6ad8p4jik996", "789787494984");
+		tg.wait("ele_englishukm174", ComparisonType.IS_VISIBLE);
+		tg.click("ele_englishukm174", 1);
+		tg.wait("ele_englishukm901", ComparisonType.IS_VISIBLE);
+		tg.click("ele_englishukm901", 1);
+		tg.wait("ele_help465", ComparisonType.IS_VISIBLE);
+		tg.click("ele_help465", 1);
+		tg.wait("ele_login876", ComparisonType.IS_VISIBLE);
+		tg.click("ele_login876", 1);
+		tg.wait("ele_forgottenp583", ComparisonType.IS_VISIBLE);
+		tg.click("ele_forgottenp583", 1);
+		tg.wait("ele_r114", ComparisonType.IS_VISIBLE);
+		tg.click("ele_r114", 1);
+		tg.wait("ele_r114", ComparisonType.IS_VISIBLE);
+		tg.type("ele_r114", "45444654654");
+		tg.close();
+	}
+}
