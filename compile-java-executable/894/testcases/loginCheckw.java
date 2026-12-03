@@ -22,6 +22,7 @@ public class logincheckw {
 	public void logincheckw() {
 		tg.openDevice();
 		tg.wait(1);
+		tg.testFunction("abc_tg_c", new Object[]{});
 		tg.close();
 	}
 }
