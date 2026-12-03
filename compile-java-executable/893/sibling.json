@@ -54,7 +54,7 @@
             ],
             "iframe_and_shadow_root_data": [],
             "element_type": "xpath",
-            "image_url": "192.168.88.204/s/ele-imgs/839/72016.png"
+            "image_url": "http://192.168.88.204/s/ele-imgs/893/74252.png"
         },
         {
             "testcase_element": "ele_r1h6kqsqpp017",
@@ -119,7 +119,7 @@
             ],
             "iframe_and_shadow_root_data": [],
             "element_type": "xpath",
-            "image_url": "192.168.88.204/s/ele-imgs/839/72017.png"
+            "image_url": "http://192.168.88.204/s/ele-imgs/893/74253.png"
         },
         {
             "testcase_element": "ele_r1hmkqsqpp756",
@@ -184,7 +184,7 @@
             ],
             "iframe_and_shadow_root_data": [],
             "element_type": "xpath",
-            "image_url": "192.168.88.204/s/ele-imgs/839/72018.png"
+            "image_url": "http://192.168.88.204/s/ele-imgs/893/74254.png"
         },
         {
             "testcase_element": "ele_login597",
@@ -240,7 +240,7 @@
             ],
             "iframe_and_shadow_root_data": [],
             "element_type": "xpath",
-            "image_url": "192.168.88.204/s/ele-imgs/839/72019.png"
+            "image_url": "http://192.168.88.204/s/ele-imgs/893/74255.png"
         },
         {
             "testcase_element": "ele_r1h6kqsqpp937",
@@ -305,7 +305,7 @@
             ],
             "iframe_and_shadow_root_data": [],
             "element_type": "xpath",
-            "image_url": "192.168.88.204/s/ele-imgs/839/72042.png"
+            "image_url": "http://192.168.88.204/s/ele-imgs/893/74256.png"
         },
         {
             "testcase_element": "ele_r1hmkqsqpp584",
@@ -370,7 +370,7 @@
             ],
             "iframe_and_shadow_root_data": [],
             "element_type": "xpath",
-            "image_url": "192.168.88.204/s/ele-imgs/839/72043.png"
+            "image_url": "http://192.168.88.204/s/ele-imgs/893/74257.png"
         },
         {
             "testcase_element": "ele_r1hmkqsqpp703",
@@ -435,7 +435,7 @@
             ],
             "iframe_and_shadow_root_data": [],
             "element_type": "xpath",
-            "image_url": "192.168.88.204/s/ele-imgs/839/72044.png"
+            "image_url": "http://192.168.88.204/s/ele-imgs/893/74258.png"
         },
         {
             "testcase_element": "ele_login058",
@@ -491,7 +491,7 @@
             ],
             "iframe_and_shadow_root_data": [],
             "element_type": "xpath",
-            "image_url": "192.168.88.204/s/ele-imgs/839/72045.png"
+            "image_url": "http://192.168.88.204/s/ele-imgs/893/74259.png"
         },
         {
             "testcase_element": "ele_login005",
@@ -547,7 +547,7 @@
             ],
             "iframe_and_shadow_root_data": [],
             "element_type": "xpath",
-            "image_url": "192.168.88.204/s/ele-imgs/839/72046.png"
+            "image_url": "http://192.168.88.204/s/ele-imgs/893/74260.png"
         }
     ]
 }

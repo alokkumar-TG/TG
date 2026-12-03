@@ -22,6 +22,6 @@ import org.testng.annotations.Test;
 class dsfdsf {
 
 	public static void dsfdsf() {
-		tg.wait(1);
+		tg.wait(2);
 	}
 }
