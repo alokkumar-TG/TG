@@ -26,6 +26,7 @@ public class tcmtc02 {
 	public void tcmtc02() {
 		tg.openBrowser();
 		tg.wait(2);
+		tg.wait(2);
 		tg.close();
 	}
 }

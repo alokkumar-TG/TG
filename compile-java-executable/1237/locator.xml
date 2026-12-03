@@ -2,6 +2,193 @@
 <locators>
   <locator name="ele_abc1sdsdsd">
     <element type="class">sdsdTGWEBCOMMACssClassTGWEBCOMMA0</element>
-    <element type="image">192.168.88.204/s/ele-imgs/1237/89085.png</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89085.png</element>
+  </locator>
+  <locator name="ele_rc9l6neapp127">
+    <element type="xpath">//input[@id='_R_c9l6neappb6amH1_']</element>
+    <element type="xpath">//form[@id='login_form']/div/div/div/div/div/div/div/input</element>
+    <element type="id">_R_c9l6neappb6amH1_TGWEBCOMMA1</element>
+    <element type="css">#_R_c9l6neappb6amH1_</element>
+    <element type="xpath">//input</element>
+    <element type="class">x1i10hfl xggy1nq xtpw4lu x1tutvks x1s3xk63 x1s07b3s x1a2a7pz xjbqb8w x1v8p93f x1o3jo1z x16stqrj xv5lvn5 x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 xzsf02u x1sfh74k x1lliihq x15h3p50 x10emqs4 x3fqe8q x1vr9vpq x1iyjqo2 x10d0gm4 x1p97g3g x1fhayk4 xmtqnhx x16wdlz0 x3cjxhe x11ig0mb xe9ewy2 x11lt19s xeuugli xgmu6d7 xlyipyv x1quw8ve xx0ingd x1hcrkkg xfvqz1d x12vv892 x1hu168l xttzon8 xdj266r xyiysdx x14vy60q x109j2v6 x1x1zemo x1y44fgy xdzva22 xs8nzd4 x1fzehxr xha3pabTGWEBCOMMA1</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89948.png</element>
+  </locator>
+  <locator name="ele_emailaddre205">
+    <element type="xpath">//body/div[@id='mount_0_0_qQ']/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/form[@id='login_form']/div/div/div[1]</element>
+    <element type="xpath">//form[@id='login_form']/div/div/div</element>
+    <element type="css">div.x1n2onr6.x1ja2u2z.x9f619.x78zum5.xdt5ytf.x2lah0s.x193iq5w.xz9dl7a &gt; div.x9f619.x1n2onr6.x1ja2u2z.x78zum5.xdt5ytf.x1iyjqo2.x2lwn1j</element>
+    <element type="xpath">//form/div/div/div</element>
+    <element type="class">x9f619 x1n2onr6 x1ja2u2z x78zum5 xdt5ytf x1iyjqo2 x2lwn1jTGWEBCOMMA34</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89949.png</element>
+  </locator>
+  <locator name="ele_login291">
+    <element type="xpath">//div[@role='none']//span//span[contains(text(),'Log in')]</element>
+    <element type="xpath">//form[@id='login_form']/div/div/div/div[3]/div/div/div/div/div/span/span</element>
+    <element type="css">span.x1lliihq.x193iq5w.x6ikm8r.x10wlt62.xlyipyv.xuxw1ft</element>
+    <element type="xpath">//div[3]/div/div/div/div/div/span/span</element>
+    <element type="class">x1lliihq x193iq5w x6ikm8r x10wlt62 xlyipyv xuxw1ftTGWEBCOMMA9</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89950.png</element>
+  </locator>
+  <locator name="ele_login093">
+    <element type="xpath">//div[@role='none']//span//span[contains(text(),'Log in')]</element>
+    <element type="xpath">//form[@id='login_form']/div/div/div/div[3]/div/div/div/div/div/span/span</element>
+    <element type="css">span.x1lliihq.x193iq5w.x6ikm8r.x10wlt62.xlyipyv.xuxw1ft</element>
+    <element type="xpath">//div[3]/div/div/div/div/div/span/span</element>
+    <element type="class">x1lliihq x193iq5w x6ikm8r x10wlt62 xlyipyv xuxw1ftTGWEBCOMMA9</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89951.png</element>
+  </locator>
+  <locator name="ele_createnewa069">
+    <element type="xpath">//span[contains(text(),'Create new account')]</element>
+    <element type="xpath">//form[@id='login_form']/div/div/div/div[5]/div/a/div/div/div/span/span</element>
+    <element type="css">span.x1lliihq.x1plvlek.xryxfnj.x1n2onr6.xyejjpt.x15dsfln.x193iq5w.xeuugli.x1fj9vlw.x13faqbe.x1vvkbs.x1s928wv.xhkezso.x1gmr53x.x1cpjm7i.x1fgarty.x1943h6x.xlh3980.xvmahel.x1sfkdl8.xurcqga.x3vd66c.xcd4a2j.x1fey0fg.x1yc453h.xudqn12.x41vudc &gt; span.x1lliihq.x193iq5w.x6ikm8r.x10wlt62.xlyipyv.xuxw1ft</element>
+    <element type="xpath">//div[5]/div/a/div/div/div/span/span</element>
+    <element type="class">x1lliihq x193iq5w x6ikm8r x10wlt62 xlyipyv xuxw1ftTGWEBCOMMA13</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89952.png</element>
+  </locator>
+  <locator name="ele_r1cl2p4jik368">
+    <element type="xpath">//input[@id='_R_1cl2p4jikacppb6amH1_']</element>
+    <element type="xpath">//div[@id='mount_0_0_wm']/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div[2]/div/div/div/div/div/div/div/div[3]/label/div/div/div[2]/div/div/div/div/div/input</element>
+    <element type="id">_R_1cl2p4jikacppb6amH1_TGWEBCOMMA1</element>
+    <element type="css">#_R_1cl2p4jikacppb6amH1_</element>
+    <element type="xpath">//input</element>
+    <element type="class">x1i10hfl xggy1nq xtpw4lu x1tutvks x1s3xk63 x1s07b3s x1a2a7pz xjbqb8w x1v8p93f x1o3jo1z x16stqrj xv5lvn5 x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 xzsf02u x1sfh74k x1lliihq x15h3p50 x10emqs4 x3fqe8q x1vr9vpq x1iyjqo2 x10d0gm4 x1p97g3g x1fhayk4 xmtqnhx x16wdlz0 x3cjxhe x11ig0mb xe9ewy2 x11lt19s xeuugli xgmu6d7 xlyipyv x1quw8ve xx0ingd x1hcrkkg xfvqz1d x12vv892 x1hu168l xttzon8 xdj266r xyiysdx x14vy60q x109j2v6 x1x1zemo x1y44fgy xdzva22 xs8nzd4 x1fzehxr xha3pabTGWEBCOMMA2</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89953.png</element>
+  </locator>
+  <locator name="ele_r1kl2p4jik335">
+    <element type="xpath">//input[@id='_R_1kl2p4jikacppb6amH1_']</element>
+    <element type="xpath">//div[@id='mount_0_0_wm']/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div[2]/div/div/div/div/div/div/div/div[3]/label/div/div/div[2]/div/div[2]/div/div/div/input</element>
+    <element type="id">_R_1kl2p4jikacppb6amH1_TGWEBCOMMA1</element>
+    <element type="css">#_R_1kl2p4jikacppb6amH1_</element>
+    <element type="xpath">//div[2]/div/div/div/input</element>
+    <element type="class">x1i10hfl xggy1nq xtpw4lu x1tutvks x1s3xk63 x1s07b3s x1a2a7pz xjbqb8w x1v8p93f x1o3jo1z x16stqrj xv5lvn5 x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 xzsf02u x1sfh74k x1lliihq x15h3p50 x10emqs4 x3fqe8q x1vr9vpq x1iyjqo2 x10d0gm4 x1p97g3g x1fhayk4 xmtqnhx x16wdlz0 x3cjxhe x11ig0mb xe9ewy2 x11lt19s xeuugli xgmu6d7 xlyipyv x1quw8ve xx0ingd x1hcrkkg xfvqz1d x12vv892 x1hu168l xttzon8 xdj266r xyiysdx x14vy60q x109j2v6 x1x1zemo x1y44fgy xdzva22 xs8nzd4 x1fzehxr xha3pabTGWEBCOMMA3</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89954.png</element>
+  </locator>
+  <locator name="ele_surname413">
+    <element type="xpath">//body/div[@id='mount_0_0_wm']/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div[@aria-hidden='false']/div/div/div/div/div/div/div/div[@role='main']/div/div/div/div/label/div/div/div/div/div[2]/div[1]/div[1]</element>
+    <element type="xpath">//div[@id='mount_0_0_wm']/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div[2]/div/div/div/div/div/div/div/div[3]/label/div/div/div[2]/div/div[2]/div/div</element>
+    <element type="css">div.xjhjgkd.x11lwdb5.xfxe0gy.x1szzd0g.xh2argp.x13fuv20.x18b5jzi.x1q0q8m5.x1t7ytsu.x178xt8z.x1lun4ml.xso031l.xpilrb4.x9f619.x78zum5.xdt5ytf.xl56j7k.x1l0fimt.x6ikm8r.x10wlt62.x8fpamh.x1plnv5r.xf7dkkf.xv54qhq.x1n2onr6.xh8yej3.x1ja2u2z.xggcdpo.xzxmhi2.x1bhcc0k.x1poa18a.xa7g0tp.x7b6lbf.x1yeidpz.xvirf5f.x1a2a7pz</element>
+    <element type="xpath">//div[2]/div/div[2]/div/div</element>
+    <element type="class">xjhjgkd x11lwdb5 xfxe0gy x1szzd0g xh2argp x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x178xt8z x1lun4ml xso031l xpilrb4 x9f619 x78zum5 xdt5ytf xl56j7k x1l0fimt x6ikm8r x10wlt62 x8fpamh x1plnv5r xf7dkkf xv54qhq x1n2onr6 xh8yej3 x1ja2u2z xggcdpo xzxmhi2 x1bhcc0k x1poa18a xa7g0tp x7b6lbf x1yeidpz xvirf5f x1a2a7pzTGWEBCOMMA2</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89955.png</element>
+  </locator>
+  <locator name="ele_day947">
+    <element type="xpath">//body/div[@id='mount_0_0_wm']/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div[@aria-hidden='false']/div/div/div/div/div/div/div/div[@role='main']/div/div/div/div/label/div/div/div/div/div/div/div[@role='group']/div/div/div/div[@id='_r_3_']/div[1]</element>
+    <element type="xpath">//div[@id='_r_3_']/div</element>
+    <element type="css">div.xwoeoq.x11lwdb5.xfxe0gy.x1szzd0g.xh2argp.x13fuv20.x18b5jzi.x1q0q8m5.x1t7ytsu.x178xt8z.x1lun4ml.xso031l.xpilrb4.x9f619.x78zum5.xozqiw3.xcvrjo4.x1qughib.x6ikm8r.x10wlt62.xz9dl7a.xsag5q8.xf7dkkf.xv54qhq.x1n2onr6.xh8yej3.x1ja2u2z.xggcdpo.xzxmhi2.x1bhcc0k.x1poa18a.xa7g0tp.x7b6lbf.x1yeidpz.xvirf5f</element>
+    <element type="xpath">//label/div/div/div[2]/div/div/div/div/div/div/div/div/div</element>
+    <element type="class">xwoeoq x11lwdb5 xfxe0gy x1szzd0g xh2argp x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x178xt8z x1lun4ml xso031l xpilrb4 x9f619 x78zum5 xozqiw3 xcvrjo4 x1qughib x6ikm8r x10wlt62 xz9dl7a xsag5q8 xf7dkkf xv54qhq x1n2onr6 xh8yej3 x1ja2u2z xggcdpo xzxmhi2 x1bhcc0k x1poa18a xa7g0tp x7b6lbf x1yeidpz xvirf5fTGWEBCOMMA1</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89956.png</element>
+  </locator>
+  <locator name="ele_div064">
+    <element type="xpath">//body/div[@id='mount_0_0_wm']/div/div/div/div/div/div/div/div/div/div/div[@id='_r_2_']/div/div/div/div/div[@id='_r_1___3']/div[1]</element>
+    <element type="xpath">//div[@id='_r_1___3']/div</element>
+    <element type="css">#_r_1___3 &gt; div.html-div.xdj266r.x14z9mp.xat24cr.x1lziwak.x1qjc9v5.x9f619.x78zum5.xdt5ytf.xl56j7k.xeuugli.xdl72j9.x1iyjqo2.x2lah0s.x1mq37bv.xdqstbe.x7oumki.xv54qhq.xf7dkkf.x1exlly7.x1e7cf47.x44cjkt.x1dygckn</element>
+    <element type="xpath">//div[4]/div</element>
+    <element type="class">html-div xdj266r x14z9mp xat24cr x1lziwak x1qjc9v5 x9f619 x78zum5 xdt5ytf xl56j7k xeuugli xdl72j9 x1iyjqo2 x2lah0s x1mq37bv xdqstbe x7oumki xv54qhq xf7dkkf x1exlly7 x1e7cf47 x44cjkt x1dygcknTGWEBCOMMA181</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89957.png</element>
+  </locator>
+  <locator name="ele_mobilenumb456">
+    <element type="xpath">div#mount_0_0_wm &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div:nth-of-type(2) &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div:nth-of-type(6) &gt; div &gt; div &gt; div &gt; label &gt; div &gt; divTGWEBCOMMA0</element>
+    <element type="class">x9f619 x1n2onr6 x1ja2u2z x78zum5 xdt5ytf x1iyjqo2 x2lwn1jTGWEBCOMMA86</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89958.png</element>
+  </locator>
+  <locator name="ele_month041">
+    <element type="xpath">//body/div[@id='mount_0_0_wm']/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div[@aria-hidden='false']/div/div/div/div/div/div/div/div[@role='main']/div/div/div/div/label/div/div/div/div/div/div/div[@role='group']/div/div/div/div[@id='_r_9_']/div[1]</element>
+    <element type="xpath">//div[@id='_r_9_']/div</element>
+    <element type="css">#_r_9_ &gt; div.xwoeoq.x1s9qjmn.x71vvrb.x7gj0x1.x167l43f.x11lwdb5.xfxe0gy.x1szzd0g.xh2argp.x13fuv20.x18b5jzi.x1q0q8m5.x1t7ytsu.x178xt8z.x1lun4ml.xso031l.xpilrb4.x9f619.x78zum5.xozqiw3.xcvrjo4.x1qughib.x6ikm8r.x10wlt62.xz9dl7a.xsag5q8.xf7dkkf.xv54qhq.x1n2onr6.xh8yej3.x1ja2u2z.xggcdpo.xzxmhi2.x1bhcc0k.x1poa18a</element>
+    <element type="xpath">//div[2]/div/div/div/div/div[2]/div/div/div/div</element>
+    <element type="class">xwoeoq x1s9qjmn x71vvrb x7gj0x1 x167l43f x11lwdb5 xfxe0gy x1szzd0g xh2argp x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x178xt8z x1lun4ml xso031l xpilrb4 x9f619 x78zum5 xozqiw3 xcvrjo4 x1qughib x6ikm8r x10wlt62 xz9dl7a xsag5q8 xf7dkkf xv54qhq x1n2onr6 xh8yej3 x1ja2u2z xggcdpo xzxmhi2 x1bhcc0k x1poa18aTGWEBCOMMA2</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89959.png</element>
+  </locator>
+  <locator name="ele_svg002424c776">
+    <element type="xpath">//body/div[@id='mount_0_0_wm']/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div[@aria-hidden='false']/div/div/div/div/div/div/div/div[@role='main']/div/div/div/div/label/div/div/div/div/div/div/div[@role='group']/div/div/div/div[@id='_r_f_']/div/div/*[1]</element>
+    <element type="css">div.xwoeoq.x11lwdb5.xfxe0gy.x1szzd0g.xh2argp.x13fuv20.x18b5jzi.x1q0q8m5.x1t7ytsu.x178xt8z.x1lun4ml.xso031l.xpilrb4.x9f619.x78zum5.xozqiw3.xcvrjo4.x1qughib.x6ikm8r.x10wlt62.xz9dl7a.xsag5q8.xf7dkkf.xv54qhq.x1n2onr6.xh8yej3.x1ja2u2z.xggcdpo.xzxmhi2.x1bhcc0k.x1poa18a.xa7g0tp.x7b6lbf.x1yeidpz.xvirf5f &gt; div.x6s0dn4.x78zum5.x14ju556.x13fj5qh.x1el4u5y &gt; svg.x1lliihq.x2lah0s.xa7nqf0.x2h7rmj.x1h5im7z.x198g3q0.xxk0z11.xvy4d1p</element>
+  </locator>
+  <locator name="ele_year742">
+    <element type="xpath">//body/div[@id='mount_0_0_wm']/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div[@aria-hidden='false']/div/div/div/div/div/div/div/div[@role='main']/div/div/div/div/label/div/div/div/div/div/div/div[@role='group']/div/div/div/div[@id='_r_f_']/div[1]</element>
+    <element type="xpath">//div[@id='_r_f_']/div</element>
+    <element type="css">#_r_f_ &gt; div.xwoeoq.x1s9qjmn.x71vvrb.x7gj0x1.x167l43f.x11lwdb5.xfxe0gy.x1szzd0g.xh2argp.x13fuv20.x18b5jzi.x1q0q8m5.x1t7ytsu.x178xt8z.x1lun4ml.xso031l.xpilrb4.x9f619.x78zum5.xozqiw3.xcvrjo4.x1qughib.x6ikm8r.x10wlt62.xz9dl7a.xsag5q8.xf7dkkf.xv54qhq.x1n2onr6.xh8yej3.x1ja2u2z.xggcdpo.xzxmhi2.x1bhcc0k.x1poa18a</element>
+    <element type="xpath">//div[3]/div/div/div/div</element>
+    <element type="class">xwoeoq x1s9qjmn x71vvrb x7gj0x1 x167l43f x11lwdb5 xfxe0gy x1szzd0g xh2argp x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x178xt8z x1lun4ml xso031l xpilrb4 x9f619 x78zum5 xozqiw3 xcvrjo4 x1qughib x6ikm8r x10wlt62 xz9dl7a xsag5q8 xf7dkkf xv54qhq x1n2onr6 xh8yej3 x1ja2u2z xggcdpo xzxmhi2 x1bhcc0k x1poa18aTGWEBCOMMA3</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89961.png</element>
+  </locator>
+  <locator name="ele_year584">
+    <element type="xpath">//body/div[@id='mount_0_0_wm']/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div[@aria-hidden='false']/div/div/div/div/div/div/div/div[@role='main']/div/div/div/div/label/div/div/div/div/div/div/div[@role='group']/div/div/div/div[@id='_r_f_']/div[1]</element>
+    <element type="xpath">//div[@id='_r_f_']/div</element>
+    <element type="css">#_r_f_ &gt; div.xwoeoq.x1s9qjmn.x71vvrb.x7gj0x1.x167l43f.x11lwdb5.xfxe0gy.x1szzd0g.xh2argp.x13fuv20.x18b5jzi.x1q0q8m5.x1t7ytsu.x178xt8z.x1lun4ml.xso031l.xpilrb4.x9f619.x78zum5.xozqiw3.xcvrjo4.x1qughib.x6ikm8r.x10wlt62.xz9dl7a.xsag5q8.xf7dkkf.xv54qhq.x1n2onr6.xh8yej3.x1ja2u2z.xggcdpo.xzxmhi2.x1bhcc0k.x1poa18a</element>
+    <element type="xpath">//div[3]/div/div/div/div</element>
+    <element type="class">xwoeoq x1s9qjmn x71vvrb x7gj0x1 x167l43f x11lwdb5 xfxe0gy x1szzd0g xh2argp x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x178xt8z x1lun4ml xso031l xpilrb4 x9f619 x78zum5 xozqiw3 xcvrjo4 x1qughib x6ikm8r x10wlt62 xz9dl7a xsag5q8 xf7dkkf xv54qhq x1n2onr6 xh8yej3 x1ja2u2z xggcdpo xzxmhi2 x1bhcc0k x1poa18aTGWEBCOMMA3</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89962.png</element>
+  </locator>
+  <locator name="ele_male409">
+    <element type="xpath">//body/div[@id='mount_0_0_wm']/div/div/div/div/div/div/div/div/div/div/div[@id='_R_mad6p4jikacppb6amH1_']/div/div/div/div/div[@id='_R_mad6p4jikacppb6am___1']/div[1]</element>
+    <element type="xpath">//div[@id='_R_mad6p4jikacppb6am___1']/div</element>
+    <element type="css">#_R_mad6p4jikacppb6am___1 &gt; div.html-div.xdj266r.x14z9mp.xat24cr.x1lziwak.x1qjc9v5.x9f619.x78zum5.xdt5ytf.xl56j7k.xeuugli.xdl72j9.x1iyjqo2.x2lah0s.x1mq37bv.xdqstbe.x7oumki.xv54qhq.xf7dkkf.x1exlly7.x1e7cf47.x44cjkt.x1dygckn</element>
+    <element type="xpath">//div[2]/div/div/div/div/div/div/div/div/div[2]/div</element>
+    <element type="class">html-div xdj266r x14z9mp xat24cr x1lziwak x1qjc9v5 x9f619 x78zum5 xdt5ytf xl56j7k xeuugli xdl72j9 x1iyjqo2 x2lah0s x1mq37bv xdqstbe x7oumki xv54qhq xf7dkkf x1exlly7 x1e7cf47 x44cjkt x1dygcknTGWEBCOMMA207</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89963.png</element>
+  </locator>
+  <locator name="ele_r6ad8p4jik996">
+    <element type="xpath">//input[@id='_R_6ad8p4jikacppb6amH1_']</element>
+    <element type="xpath">//div[@id='mount_0_0_wm']/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div[2]/div/div/div/div/div/div/div/div[6]/div/div/div/label/div/div/div[2]/div/div/div/input</element>
+    <element type="id">_R_6ad8p4jikacppb6amH1_TGWEBCOMMA1</element>
+    <element type="css">#_R_6ad8p4jikacppb6amH1_</element>
+    <element type="xpath">//label/div/div/div[2]/div/div/div/input</element>
+    <element type="class">x1i10hfl xggy1nq xtpw4lu x1tutvks x1s3xk63 x1s07b3s x1a2a7pz xjbqb8w x1v8p93f x1o3jo1z x16stqrj xv5lvn5 x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 xzsf02u x1sfh74k x1lliihq x15h3p50 x10emqs4 x3fqe8q x1vr9vpq x1iyjqo2 x10d0gm4 x1p97g3g x1fhayk4 xmtqnhx x16wdlz0 x3cjxhe x11ig0mb xe9ewy2 x11lt19s xeuugli xgmu6d7 xlyipyv x1quw8ve xx0ingd x1hcrkkg xfvqz1d x12vv892 x1hu168l xttzon8 xdj266r xyiysdx x14vy60q x109j2v6 x1x1zemo x1y44fgy xdzva22 xs8nzd4 x1fzehxr xha3pabTGWEBCOMMA11</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89964.png</element>
+  </locator>
+  <locator name="ele_englishukm174">
+    <element type="xpath">//body/div[@id='mount_0_0_wm']/div/div/div/div/div/div/div/div/div/div/div/div[1]/div[1]</element>
+    <element type="xpath">//div[@id='mount_0_0_wm']/div/div/div/div/div/div/div/div/div/div/div/div[2]/div</element>
+    <element type="css">div.xaplyd.x1p5oq8j</element>
+    <element type="xpath">//div/div/div/div/div/div/div/div/div[2]/div</element>
+    <element type="class">xaplyd x1p5oq8jTGWEBCOMMA1</element>
+  </locator>
+  <locator name="ele_rclap4jika955">
+    <element type="xpath">//input[@id='_R_clap4jikacppb6amH1_']</element>
+    <element type="xpath">//div[@id='mount_0_0_wm']/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div[2]/div/div/div/div/div/div/div/div[7]/label/div/div/div[2]/div/div/div/input</element>
+    <element type="id">_R_clap4jikacppb6amH1_TGWEBCOMMA1</element>
+    <element type="css">#_R_clap4jikacppb6amH1_</element>
+    <element type="xpath">//div[7]/label/div/div/div[2]/div/div/div/input</element>
+    <element type="class">x1i10hfl xggy1nq xtpw4lu x1tutvks x1s3xk63 x1s07b3s x1a2a7pz xjbqb8w x1v8p93f x1o3jo1z x16stqrj xv5lvn5 x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 xzsf02u x1sfh74k x1lliihq x15h3p50 x10emqs4 x3fqe8q x1vr9vpq x1iyjqo2 x10d0gm4 x1p97g3g x1fhayk4 xmtqnhx x16wdlz0 x3cjxhe x11ig0mb xe9ewy2 x11lt19s xeuugli xgmu6d7 xlyipyv x1quw8ve xx0ingd x1hcrkkg xfvqz1d x12vv892 x1hu168l xttzon8 xdj266r xyiysdx x14vy60q x109j2v6 x1x1zemo x1y44fgy xdzva22 xs8nzd4 x1fzehxr xha3pabTGWEBCOMMA13</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89966.png</element>
+  </locator>
+  <locator name="ele_englishukm901">
+    <element type="xpath">//body/div[@id='mount_0_0_wm']/div/div/div/div/div/div/div/div/div/div/div/div[1]/div[1]</element>
+    <element type="xpath">//div[@id='mount_0_0_wm']/div/div/div/div/div/div/div/div/div/div/div/div[2]/div</element>
+    <element type="css">div.xaplyd.x1p5oq8j</element>
+    <element type="xpath">//div/div/div/div/div/div/div/div/div[2]/div</element>
+    <element type="class">xaplyd x1p5oq8jTGWEBCOMMA1</element>
+  </locator>
+  <locator name="ele_help465">
+    <element type="xpath">//a[normalize-space()='Help']</element>
+    <element type="xpath">//div[@id='mount_0_0_wm']/div/div/div/div/div/div/div/div/div/div/div/div[2]/div/div/div/div/div/div/div/div/div/div/div/div[2]/div/div/div[24]/span/a</element>
+    <element type="css">div#mount_0_0_wm &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div:nth-of-type(2) &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div &gt; div:nth-of-type(2) &gt; div &gt; div &gt; div:nth-of-type(24) &gt; span &gt; aTGWEBCOMMA0</element>
+    <element type="partiallinktext">HelpTGWEBCOMMA0</element>
+    <element type="xpath">//div[24]/span/a</element>
+    <element type="class">x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 xggy1nq x1a2a7pz x1lku1pv xi81zsa xo1l8bmTGWEBCOMMA52</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89968.png</element>
+  </locator>
+  <locator name="ele_login876">
+    <element type="xpath">//body/div[@id='mount_0_0_22']/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/form[@id='login_form']/div/div/div/div/div/div[@aria-label='Log in']/div[1]</element>
+    <element type="xpath">//form[@id='login_form']/div/div/div/div[3]/div/div/div</element>
+    <element type="css">div.x1ja2u2z.x78zum5.x2lah0s.x1n2onr6.xl56j7k.x6s0dn4.xozqiw3.x1q0g3np.x972fbf.x10w94by.x1qhh985.x14e42zd.x9f619.xtvsq51.xqbgfmv.xbe3n85.x7a1id4.x1d9i5bo.x1xila8y.x1bumbmr.xc8cyl1</element>
+    <element type="xpath">//form/div/div/div/div[3]/div/div/div</element>
+    <element type="class">x1ja2u2z x78zum5 x2lah0s x1n2onr6 xl56j7k x6s0dn4 xozqiw3 x1q0g3np x972fbf x10w94by x1qhh985 x14e42zd x9f619 xtvsq51 xqbgfmv xbe3n85 x7a1id4 x1d9i5bo x1xila8y x1bumbmr xc8cyl1TGWEBCOMMA41</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89969.png</element>
+  </locator>
+  <locator name="ele_forgottenp583">
+    <element type="xpath">form#login_form &gt; div &gt; div &gt; div &gt; div:nth-of-type(4) &gt; div &gt; a &gt; divTGWEBCOMMA0</element>
+    <element type="class">x1ja2u2z x78zum5 x2lah0s x1n2onr6 xl56j7k x6s0dn4 xozqiw3 x1q0g3np x972fbf x10w94by x1qhh985 x14e42zd x9f619 xjbqb8w xqbgfmv xbe3n85 x7a1id4 x1d9i5bo x1xila8y x1bumbmr xc8cyl1TGWEBCOMMA48</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89970.png</element>
+  </locator>
+  <locator name="ele_r114">
+    <element type="xpath">//input[@id='_r_2_']</element>
+    <element type="xpath">//div[@id='mount_0_0_6h']/div/div/div/div[2]/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div[2]/form/div/div/div[3]/div/div/div/input</element>
+    <element type="id">_r_2_TGWEBCOMMA1</element>
+    <element type="css">#_r_2_</element>
+    <element type="xpath">//input</element>
+    <element type="class">x1i10hfl xggy1nq xtpw4lu x1tutvks x1s3xk63 x1s07b3s x1a2a7pz xjbqb8w x1v8p93f x1o3jo1z x16stqrj xv5lvn5 x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 xzsf02u x1sfh74k x1lliihq x15h3p50 x10emqs4 x3fqe8q x1vr9vpq x1iyjqo2 x10d0gm4 x1p97g3g x1fhayk4 xmtqnhx x16wdlz0 x3cjxhe x11ig0mb xe9ewy2 x11lt19s xeuugli xgmu6d7 xlyipyv x1quw8ve xx0ingd x1hcrkkg xfvqz1d x12vv892 x1hu168l xttzon8 xdj266r xyiysdx x14vy60q x109j2v6 x1x1zemo x1y44fgy xdzva22 xs8nzd4 x1fzehxr xha3pabTGWEBCOMMA2</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1237/89971.png</element>
   </locator>
 </locators>

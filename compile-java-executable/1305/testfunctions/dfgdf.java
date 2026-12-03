@@ -22,6 +22,6 @@ import org.testng.annotations.Test;
 class dfgdf {
 
 	public static void dfgdf() {
-		tg.wait(1);
+		tg.wait(2);
 	}
 }
