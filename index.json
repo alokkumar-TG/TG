@@ -61,7 +61,7 @@
             "cm_test_case_ai": "",
             "cm_network": "151",
             "cm_renderer": "",
-            "view_updated_date_time": "2026-12-04 19:35:40",
+            "view_updated_date_time": "2026-12-04 20:23:35",
             "is_updated": "1",
             "is_complie": "1",
             "server_ids": null,
@@ -367,11 +367,11 @@
             "cm_resource_pages": null,
             "cm_default_resource": null,
             "cm_test_function": null,
-            "cm_test_case": null,
+            "cm_test_case": "5127",
             "cm_test_case_ai": "",
             "cm_network": null,
             "cm_renderer": null,
-            "view_updated_date_time": "2026-12-04 20:21:43",
+            "view_updated_date_time": "2026-12-04 20:23:24",
             "is_updated": "1",
             "is_complie": "1",
             "server_ids": null,
@@ -389,7 +389,7 @@
                     "tc_description": "",
                     "tc_website_url": null,
                     "it_json": "",
-                    "cm_step_list": null,
+                    "cm_step_list": "726",
                     "is_compiled": "1",
                     "xray_type_of_issue_id": null,
                     "xray_type_of_issue_key": null,
@@ -406,7 +406,9 @@
                     "test_case_tags": [],
                     "iterative_test_case": [],
                     "java_file": "/Applications/XAMPP/xamppfiles/htdocs/process/compile-java-executable/277/577/1345/testcases/logincheck.java",
-                    "vault_paths": []
+                    "vault_paths": [
+                        "secret/testgrid/encryption"
+                    ]
                 }
             ],
             "abo_version_proc": [],
@@ -458,19 +460,6 @@
             "variable_type": "String",
             "variable_name": "user",
             "variable_value": "0",
-            "gv_category": "global",
-            "is_device": "0",
-            "created": "2026-12-04 12:11:02",
-            "updated": "2026-12-04 12:11:02"
-        },
-        {
-            "variable_id": "2549",
-            "user_id": "81",
-            "app_id": "277",
-            "version_id": "577",
-            "variable_type": "String",
-            "variable_name": "url",
-            "variable_value": "url",
             "gv_category": "global",
             "is_device": "0",
             "created": "2026-12-04 12:11:02",
