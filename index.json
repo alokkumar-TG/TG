@@ -2,13 +2,13 @@
     "status": true,
     "message": "Version data loaded successfully.",
     "version_id": "577",
-    "user_id": 0,
+    "user_id": "81",
     "abo_version": {
         "version_id": "577",
         "app_id": "277",
         "version_name": "V1",
         "version_description": "",
-        "cm_version_module": "1344",
+        "cm_version_module": "1344,1345",
         "platform": "3",
         "ai_modal_id": null,
         "script_type": "3",
@@ -61,7 +61,7 @@
             "cm_test_case_ai": "",
             "cm_network": "151",
             "cm_renderer": "",
-            "view_updated_date_time": "2026-12-04 18:39:38",
+            "view_updated_date_time": "2026-12-04 19:35:40",
             "is_updated": "1",
             "is_complie": "1",
             "server_ids": null,
@@ -114,7 +114,7 @@
                     "is_ai_generated": "0",
                     "created_source": "manual_add",
                     "created_source_ref": "ts_1343",
-                    "is_draft": "0",
+                    "is_draft": "82",
                     "updated_at": "2026-12-04 13:09:43",
                     "created_at": "2026-12-04 17:10:16",
                     "qtest_skip_sync": "0",
@@ -122,7 +122,9 @@
                     "test_case_tags": [],
                     "iterative_test_case": [],
                     "java_file": "/Applications/XAMPP/xamppfiles/htdocs/process/compile-java-executable/277/577/1344/testcases/tc002.java",
-                    "vault_paths": []
+                    "vault_paths": [
+                        "secret/testgrid/encryption"
+                    ]
                 }
             ],
             "abo_version_proc": [
@@ -199,7 +201,26 @@
                     ]
                 }
             ],
-            "abo_update": [],
+            "abo_update": [
+                {
+                    "id": "4784",
+                    "user_id": "81",
+                    "app_id": "277",
+                    "version_id": "577",
+                    "version_module_id": "1344",
+                    "description": "A",
+                    "action_process": "add_version_module"
+                },
+                {
+                    "id": "4786",
+                    "user_id": "81",
+                    "app_id": "277",
+                    "version_id": "577",
+                    "version_module_id": "1344",
+                    "description": "",
+                    "action_process": "edit_test_case"
+                }
+            ],
             "abo_vm_test_story_manual": [],
             "abo_version_pages": [
                 {
@@ -333,6 +354,57 @@
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/1344/89989.png"
                         }
                     ]
+                }
+            ]
+        },
+        {
+            "version_module_id": "1345",
+            "version_id": "577",
+            "parent_id": "0",
+            "module_name": "Demosd",
+            "module_description": "",
+            "count_resource": "0",
+            "cm_resource_pages": null,
+            "cm_default_resource": null,
+            "cm_test_function": null,
+            "cm_test_case": null,
+            "cm_test_case_ai": "",
+            "cm_network": null,
+            "cm_renderer": null,
+            "view_updated_date_time": null,
+            "is_updated": "1",
+            "is_complie": "1",
+            "server_ids": null,
+            "is_running": "0",
+            "is_delete": "0",
+            "qtest_skip_module_sync": "0",
+            "qtest_skip_exec_sync": "0",
+            "vault_secret_path": null,
+            "default_wait_timeout": "0",
+            "abo_vm_test_case": [],
+            "abo_version_proc": [],
+            "abo_vm_test_case_manual": [],
+            "abo_vm_network_assert": [],
+            "abo_update": [
+                {
+                    "id": "4787",
+                    "user_id": "81",
+                    "app_id": "277",
+                    "version_id": "577",
+                    "version_module_id": "1345",
+                    "description": "",
+                    "action_process": "add_version_module"
+                }
+            ],
+            "abo_vm_test_story_manual": [],
+            "abo_version_pages": [
+                {
+                    "version_page_id": 0,
+                    "version_module_id": "1345",
+                    "cm_resource": null,
+                    "page_name": "Manually Added Resources ",
+                    "image_url": "",
+                    "abo_version_maps": []
                 }
             ]
         }
