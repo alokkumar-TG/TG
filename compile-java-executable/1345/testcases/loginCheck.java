@@ -25,7 +25,7 @@ public class logincheck {
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
 	public void logincheck() {
 		tg.openBrowser();
-		tg.testFunction("tf01_tg_a", new Object[]{});
+		tg.testFunction("TF01", new Object[]{});
 		tg.close();
 	}
 }
