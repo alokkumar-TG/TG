@@ -25,7 +25,7 @@ public class tc002 {
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
 	public void tc002() {
 		tg.openBrowser();
-		tg.wait(1);
+		tg.wait(2);
 		tg.close();
 	}
 }

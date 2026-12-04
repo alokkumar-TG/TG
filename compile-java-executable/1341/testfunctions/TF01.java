@@ -22,6 +22,6 @@ import org.testng.annotations.Test;
 class tf01 {
 
 	public static void tf01() {
-		tg.wait(1);
+		tg.wait(2);
 	}
 }
