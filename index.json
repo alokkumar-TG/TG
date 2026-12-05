@@ -182,8 +182,8 @@
             "variable_value": "0",
             "gv_category": "global",
             "is_device": "0",
-            "created": "2026-12-04 12:11:02",
-            "updated": "2026-12-04 12:11:02"
+            "created": "2026-12-04 17:56:37",
+            "updated": "2026-12-04 17:56:37"
         },
         {
             "variable_id": "2550",
@@ -195,8 +195,8 @@
             "variable_value": "env",
             "gv_category": "runtime",
             "is_device": "0",
-            "created": "2026-12-04 12:11:02",
-            "updated": "2026-12-04 12:11:02"
+            "created": "2026-12-04 17:56:37",
+            "updated": "2026-12-04 17:56:37"
         },
         {
             "variable_id": "2557",
@@ -208,8 +208,47 @@
             "variable_value": "url",
             "gv_category": "global",
             "is_device": "0",
-            "created": "2026-12-04 15:47:02",
-            "updated": "2026-12-04 18:02:10"
+            "created": "2026-12-04 18:03:58",
+            "updated": "2026-12-04 18:03:58"
+        },
+        {
+            "variable_id": "2569",
+            "user_id": "81",
+            "app_id": "277",
+            "version_id": "577",
+            "variable_type": "String",
+            "variable_name": "pp0",
+            "variable_value": "=",
+            "gv_category": "runtime",
+            "is_device": "0",
+            "created": "2026-10-19 12:06:24",
+            "updated": "2026-10-19 12:06:24"
+        },
+        {
+            "variable_id": "2570",
+            "user_id": "81",
+            "app_id": "277",
+            "version_id": "577",
+            "variable_type": "int",
+            "variable_name": "customer",
+            "variable_value": "2",
+            "gv_category": "global",
+            "is_device": "0",
+            "created": "2026-12-02 13:40:47",
+            "updated": "2026-12-02 13:43:57"
+        },
+        {
+            "variable_id": "2571",
+            "user_id": "81",
+            "app_id": "277",
+            "version_id": "577",
+            "variable_type": "int",
+            "variable_name": "user_name",
+            "variable_value": "2",
+            "gv_category": "global",
+            "is_device": "0",
+            "created": "2026-12-02 13:41:05",
+            "updated": "2026-12-02 13:41:05"
         }
     ],
     "ab_scheduler": [],
