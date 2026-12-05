@@ -26,6 +26,7 @@ public class sdsd {
 	public void sdsd() {
 		tg.openBrowser();
 		tg.wait(1);
+		tg.wait(2);
 		tg.close();
 	}
 }
