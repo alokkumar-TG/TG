@@ -4,4 +4,5 @@ public class constants {
 	public static int var_user_name = 2;
 	public static String var_user = "0";
 	public static String var_ra_env = "env";
+	public static String var_URL = "url";
 }
