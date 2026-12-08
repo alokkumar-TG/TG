@@ -1,3 +1,4 @@
+import java.util.scanner;
 import io.testgrid.listeners.TestListener;
 import io.testgrid.listeners.RetryFailedTestCases;
 import io.testgrid.tg;
@@ -20,10 +21,10 @@ import org.openqa.selenium.remote.RemoteWebDriver;
 import org.testng.annotations.Test;
 
 @Listeners(TestListener.class);
-public class fgdfsgdfg {
+public class jhdgsyfufgvysdgvfukysdgfyugvsduyfgdsuyfguysdgfuydsgfydsgvfyusdgvfyudsvgfyvdsyfgvsdyfgvsdyvfydsvfdsvf {
 
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
-	public void fgdfsgdfg() {
+	public void jhdgsyfufgvysdgvfukysdgfyugvsduyfgdsuyfguysdgfuydsgfydsgvfyusdgvfyudsvgfyvdsyfgvsdyfgvsdyvfydsvfdsvf() {
 		tg.openBrowser();
 		tg.wait(2);
 		tg.close();
