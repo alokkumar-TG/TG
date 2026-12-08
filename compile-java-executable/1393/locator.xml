@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<locators>
+  <locator name="ele_dfdf">
+    <element type="class">sdsdTGWEBCOMMACssClassTGWEBCOMMA0</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1393/90082.png</element>
+  </locator>
+</locators>
