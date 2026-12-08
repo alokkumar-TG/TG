@@ -25,16 +25,16 @@ public class b {
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
 	public void b() {
 		tg.openBrowser();
-				tg.wait("ele_rc9l6neapp531", ComparisonType.IS_VISIBLE);
-				tg.click("ele_rc9l6neapp531", 1);
-				tg.wait("ele_rc9l6neapp531", ComparisonType.IS_VISIBLE);
-				tg.type("ele_rc9l6neapp531", "add");
-				tg.wait("ele_rcdl6neapp521", ComparisonType.IS_VISIBLE);
-				tg.click("ele_rcdl6neapp521", 1);
-				tg.wait("ele_rcdl6neapp415", ComparisonType.IS_VISIBLE);
-				tg.click("ele_rcdl6neapp415", 1);
-				tg.wait("ele_rcdl6neapp415", ComparisonType.IS_VISIBLE);
-				tg.typeEncrypted("ele_rcdl6neapp415", "x/8PN4tEUKtaMGFb+/7yAQ==:MTIzNDU2Nzg5MTAxMTEyMQ==");
+		tg.wait("ele_rc9l6neapp531", ComparisonType.IS_VISIBLE);
+		tg.click("ele_rc9l6neapp531", 1);
+		tg.wait("ele_rc9l6neapp531", ComparisonType.IS_VISIBLE);
+		tg.type("ele_rc9l6neapp531", "add");
+		tg.wait("ele_rcdl6neapp521", ComparisonType.IS_VISIBLE);
+		tg.click("ele_rcdl6neapp521", 1);
+		tg.wait("ele_rcdl6neapp415", ComparisonType.IS_VISIBLE);
+		tg.click("ele_rcdl6neapp415", 1);
+		tg.wait("ele_rcdl6neapp415", ComparisonType.IS_VISIBLE);
+		tg.typeEncrypted("ele_rcdl6neapp415", "x/8PN4tEUKtaMGFb+/7yAQ==:MTIzNDU2Nzg5MTAxMTEyMQ==");
 		tg.close();
 	}
 }
