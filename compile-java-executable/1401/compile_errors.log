@@ -1,0 +1,6 @@
+/Applications/XAMPP/xamppfiles/htdocs/process/compile-java-executable/temp_projects/6b18061415730_8779/appium-web/src/test/java/logincheckcopy.java:30: error: cannot find symbol
+        tg.pressKey(ALT_SHIFT_ARROWLEFT, 1);
+                    ^
+  symbol:   variable ALT_SHIFT_ARROWLEFT
+  location: class logincheckcopy
+1 error
