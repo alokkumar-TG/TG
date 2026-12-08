@@ -61,7 +61,7 @@
             "cm_test_case_ai": "",
             "cm_network": "",
             "cm_renderer": "",
-            "view_updated_date_time": "2026-12-08 14:25:08",
+            "view_updated_date_time": "2026-12-08 15:30:10",
             "is_updated": "1",
             "is_complie": "1",
             "server_ids": null,
@@ -1716,19 +1716,6 @@
     ],
     "abo_external_jar": [],
     "abo_global_variable": [
-        {
-            "variable_id": "2602",
-            "user_id": "81",
-            "app_id": "280",
-            "version_id": "597",
-            "variable_type": "int",
-            "variable_name": "xcv",
-            "variable_value": "5",
-            "gv_category": "global",
-            "is_device": "0",
-            "created": "2026-12-08 08:59:49",
-            "updated": "2026-12-08 08:59:49"
-        },
         {
             "variable_id": "2603",
             "user_id": "81",
