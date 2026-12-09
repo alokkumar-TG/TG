@@ -18,3 +18,14 @@ import java.io.*;
 import java.util.concurrent.TimeUnit;
 import org.openqa.selenium.remote.RemoteWebDriver;
 import org.testng.annotations.Test;
+
+@Listeners(TestListener.class);
+public class tcdfgdfg_copy_copy {
+
+	@Test(retryAnalyzer = RetryFailedTestCases.class)
+	public void tcdfgdfg_copy_copy() {
+		tg.openBrowser();
+		tg.wait(1);
+		tg.close();
+	}
+}
