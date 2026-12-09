@@ -25,5 +25,6 @@ class tf01_upd {
 		tg.wait("ele_rc9l6neapp506", ComparisonType.IS_VISIBLE);
 		tg.wait(10);
 		tg.wait(5);
+		tg.wait(2);
 	}
 }
