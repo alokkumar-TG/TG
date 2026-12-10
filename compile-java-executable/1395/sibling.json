@@ -19,6 +19,53 @@
             "iframe_and_shadow_root_data": [],
             "element_type": "class",
             "image_url": "http://192.168.88.204/s/ele-imgs/1395/90084.png"
+        },
+        {
+            "testcase_element": "ele_keysclicks964",
+            "tg_text": "",
+            "sibling_selector": "",
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='history-box']",
+                    "locator_id": "3",
+                    "d_h": 40,
+                    "d_w": 565,
+                    "d_x": 603,
+                    "d_y": 273,
+                    "suggest_name": "keysclicks964"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "history-boxTGWEBCOMMA1",
+                    "d_h": 40,
+                    "d_w": 565,
+                    "d_x": 603.28125,
+                    "d_y": 273,
+                    "suggest_name": "keysclicks964"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#history-box",
+                    "d_h": 40,
+                    "d_w": 565,
+                    "d_x": 603.28125,
+                    "d_y": 273,
+                    "suggest_name": "keysclicks964"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//input",
+                    "d_h": 40,
+                    "d_w": 565,
+                    "d_x": 603.28125,
+                    "d_y": 273,
+                    "suggest_name": "keysclicks964"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.88.204/s/ele-imgs/1395/90099.png"
         }
     ]
 }

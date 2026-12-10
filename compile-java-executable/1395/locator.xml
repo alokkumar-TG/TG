@@ -4,4 +4,11 @@
     <element type="class">sdsdTGWEBCOMMACssClassTGWEBCOMMA0</element>
     <element type="image">http://192.168.88.204/s/ele-imgs/1395/90084.png</element>
   </locator>
+  <locator name="ele_keysclicks964">
+    <element type="xpath">//input[@id='history-box']</element>
+    <element type="id">history-boxTGWEBCOMMA1</element>
+    <element type="css">#history-box</element>
+    <element type="xpath">//input</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1395/90099.png</element>
+  </locator>
 </locators>
