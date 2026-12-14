@@ -61,7 +61,7 @@
             "cm_test_case_ai": "",
             "cm_network": "",
             "cm_renderer": "",
-            "view_updated_date_time": "2026-12-01 17:47:48",
+            "view_updated_date_time": "2026-12-14 19:00:24",
             "is_updated": "0",
             "is_complie": "1",
             "server_ids": null,
@@ -279,7 +279,7 @@
                     "created_source": "recorder_wizard",
                     "created_source_ref": null,
                     "is_draft": "0",
-                    "updated_at": "2026-11-11 15:28:55",
+                    "updated_at": "2026-12-14 13:30:46",
                     "created_at": "2026-10-30 14:35:49",
                     "qtest_skip_sync": "0",
                     "status": "2",
@@ -999,6 +999,7 @@
                     "test_case_id": "4777",
                     "jira_id": "0",
                     "azure_id": "0",
+                    "confluence_id": "0",
                     "version_module_id": "896",
                     "tc_name": "TS1",
                     "thread_id": null,
@@ -1078,6 +1079,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74264.png"
                         },
                         {
@@ -1114,6 +1120,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74265.png"
                         },
                         {
@@ -1150,6 +1161,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74266.png"
                         },
                         {
@@ -1186,6 +1202,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74267.png"
                         }
                     ]
@@ -1234,6 +1255,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74268.png"
                         }
                     ]
@@ -1282,6 +1308,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74269.png"
                         },
                         {
@@ -1318,6 +1349,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74270.png"
                         }
                     ]
@@ -1366,6 +1402,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74271.png"
                         },
                         {
@@ -1402,6 +1443,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74272.png"
                         }
                     ]
@@ -1450,6 +1496,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74273.png"
                         },
                         {
@@ -1486,6 +1537,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74274.png"
                         },
                         {
@@ -1522,6 +1578,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74275.png"
                         }
                     ]
@@ -1570,6 +1631,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74276.png"
                         }
                     ]
@@ -1618,6 +1684,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74277.png"
                         },
                         {
@@ -1654,6 +1725,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74278.png"
                         },
                         {
@@ -1690,6 +1766,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74279.png"
                         },
                         {
@@ -1726,6 +1807,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74280.png"
                         },
                         {
@@ -1762,6 +1848,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74281.png"
                         },
                         {
@@ -1798,6 +1889,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74286.png"
                         },
                         {
@@ -1834,6 +1930,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74322.png"
                         }
                     ]
@@ -1882,6 +1983,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74282.png"
                         },
                         {
@@ -1918,6 +2024,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74283.png"
                         }
                     ]
@@ -1966,6 +2077,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74284.png"
                         }
                     ]
@@ -2014,6 +2130,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74285.png"
                         }
                     ]
@@ -2062,6 +2183,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74287.png"
                         }
                     ]
@@ -2110,6 +2236,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74288.png"
                         },
                         {
@@ -2146,6 +2277,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74289.png"
                         }
                     ]
@@ -2194,6 +2330,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74290.png"
                         },
                         {
@@ -2230,6 +2371,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74291.png"
                         },
                         {
@@ -2266,6 +2412,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74292.png"
                         },
                         {
@@ -2302,6 +2453,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74293.png"
                         }
                     ]
@@ -2350,6 +2506,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74294.png"
                         },
                         {
@@ -2386,6 +2547,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74295.png"
                         },
                         {
@@ -2422,6 +2588,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74296.png"
                         },
                         {
@@ -2458,6 +2629,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74297.png"
                         },
                         {
@@ -2494,6 +2670,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74298.png"
                         },
                         {
@@ -2530,6 +2711,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74299.png"
                         },
                         {
@@ -2566,6 +2752,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74300.png"
                         },
                         {
@@ -2602,6 +2793,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74301.png"
                         }
                     ]
@@ -2650,6 +2846,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74302.png"
                         },
                         {
@@ -2686,6 +2887,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74303.png"
                         },
                         {
@@ -2722,6 +2928,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74304.png"
                         },
                         {
@@ -2758,6 +2969,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74305.png"
                         },
                         {
@@ -2794,6 +3010,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74306.png"
                         },
                         {
@@ -2830,6 +3051,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74307.png"
                         },
                         {
@@ -2866,6 +3092,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74323.png"
                         }
                     ]
@@ -2914,6 +3145,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74308.png"
                         },
                         {
@@ -2950,6 +3186,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74309.png"
                         }
                     ]
@@ -2998,6 +3239,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74310.png"
                         },
                         {
@@ -3034,6 +3280,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74311.png"
                         }
                     ]
@@ -3082,6 +3333,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74312.png"
                         }
                     ]
@@ -3130,6 +3386,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74313.png"
                         },
                         {
@@ -3166,6 +3427,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74314.png"
                         },
                         {
@@ -3202,6 +3468,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74321.png"
                         }
                     ]
@@ -3250,6 +3521,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74315.png"
                         }
                     ]
@@ -3298,6 +3574,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74316.png"
                         }
                     ]
@@ -3346,6 +3627,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74317.png"
                         },
                         {
@@ -3382,6 +3668,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74318.png"
                         }
                     ]
@@ -3430,6 +3721,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74319.png"
                         },
                         {
@@ -3466,6 +3762,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74320.png"
                         }
                     ]
@@ -3514,6 +3815,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74324.png"
                         },
                         {
@@ -3550,6 +3856,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74325.png"
                         },
                         {
@@ -3586,6 +3897,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74326.png"
                         }
                     ]
@@ -3634,6 +3950,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74327.png"
                         },
                         {
@@ -3670,6 +3991,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74328.png"
                         }
                     ]
@@ -3718,6 +4044,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74329.png"
                         },
                         {
@@ -3754,6 +4085,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74330.png"
                         }
                     ]
@@ -3802,6 +4138,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74331.png"
                         }
                     ]
@@ -3850,6 +4191,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74332.png"
                         },
                         {
@@ -3886,6 +4232,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74333.png"
                         },
                         {
@@ -3922,6 +4273,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74334.png"
                         }
                     ]
@@ -3970,6 +4326,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74335.png"
                         },
                         {
@@ -4006,6 +4367,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74336.png"
                         }
                     ]
@@ -4054,6 +4420,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74337.png"
                         }
                     ]
@@ -4102,6 +4473,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74338.png"
                         }
                     ]
@@ -4150,6 +4526,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74339.png"
                         }
                     ]
@@ -4198,6 +4579,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74340.png"
                         }
                     ]
@@ -4246,6 +4632,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74341.png"
                         }
                     ]
@@ -4294,6 +4685,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74342.png"
                         }
                     ]
@@ -4342,6 +4738,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74343.png"
                         }
                     ]
@@ -4390,6 +4791,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74344.png"
                         },
                         {
@@ -4426,6 +4832,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74345.png"
                         },
                         {
@@ -4462,6 +4873,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74346.png"
                         }
                     ]
@@ -4510,6 +4926,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74347.png"
                         },
                         {
@@ -4546,6 +4967,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74349.png"
                         }
                     ]
@@ -4594,6 +5020,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74348.png"
                         }
                     ]
@@ -4642,6 +5073,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74350.png"
                         }
                     ]
@@ -4690,6 +5126,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74351.png"
                         },
                         {
@@ -4726,6 +5167,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74352.png"
                         }
                     ]
@@ -4774,6 +5220,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74353.png"
                         },
                         {
@@ -4810,6 +5261,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74354.png"
                         },
                         {
@@ -4846,6 +5302,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74355.png"
                         },
                         {
@@ -4882,6 +5343,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74356.png"
                         }
                     ]
@@ -4930,6 +5396,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74357.png"
                         }
                     ]
@@ -4978,6 +5449,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74358.png"
                         },
                         {
@@ -5014,6 +5490,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74359.png"
                         },
                         {
@@ -5050,6 +5531,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74360.png"
                         }
                     ]
@@ -5098,6 +5584,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74361.png"
                         },
                         {
@@ -5134,6 +5625,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74362.png"
                         },
                         {
@@ -5170,6 +5666,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74363.png"
                         },
                         {
@@ -5206,6 +5707,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74365.png"
                         },
                         {
@@ -5242,6 +5748,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74366.png"
                         },
                         {
@@ -5278,6 +5789,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74367.png"
                         },
                         {
@@ -5314,6 +5830,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74368.png"
                         },
                         {
@@ -5350,6 +5871,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74369.png"
                         },
                         {
@@ -5386,6 +5912,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74370.png"
                         },
                         {
@@ -5422,6 +5953,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74371.png"
                         },
                         {
@@ -5458,6 +5994,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74372.png"
                         },
                         {
@@ -5494,6 +6035,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74373.png"
                         },
                         {
@@ -5530,6 +6076,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74374.png"
                         },
                         {
@@ -5566,6 +6117,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74375.png"
                         }
                     ]
@@ -5614,6 +6170,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74376.png"
                         }
                     ]
@@ -5662,6 +6223,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74377.png"
                         },
                         {
@@ -5698,6 +6264,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74378.png"
                         },
                         {
@@ -5734,6 +6305,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74379.png"
                         },
                         {
@@ -5770,6 +6346,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74380.png"
                         },
                         {
@@ -5806,6 +6387,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74381.png"
                         },
                         {
@@ -5842,6 +6428,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74382.png"
                         }
                     ]
@@ -5890,6 +6481,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74383.png"
                         }
                     ]
@@ -5938,6 +6534,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74384.png"
                         }
                     ]
@@ -5986,6 +6587,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74385.png"
                         },
                         {
@@ -6022,6 +6628,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74386.png"
                         }
                     ]
@@ -6070,6 +6681,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74387.png"
                         }
                     ]
@@ -6118,6 +6734,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74388.png"
                         }
                     ]
@@ -6166,6 +6787,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74389.png"
                         }
                     ]
@@ -6214,6 +6840,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74390.png"
                         }
                     ]
@@ -6262,6 +6893,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74391.png"
                         }
                     ]
@@ -6310,6 +6946,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74392.png"
                         }
                     ]
@@ -6358,6 +6999,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74393.png"
                         },
                         {
@@ -6394,6 +7040,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74394.png"
                         },
                         {
@@ -6430,6 +7081,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74395.png"
                         }
                     ]
@@ -6478,6 +7134,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74396.png"
                         },
                         {
@@ -6514,6 +7175,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74397.png"
                         },
                         {
@@ -6550,6 +7216,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74398.png"
                         },
                         {
@@ -6586,6 +7257,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74399.png"
                         },
                         {
@@ -6622,6 +7298,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74400.png"
                         },
                         {
@@ -6658,6 +7339,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74401.png"
                         }
                     ]
@@ -6706,6 +7392,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74402.png"
                         },
                         {
@@ -6742,6 +7433,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74403.png"
                         },
                         {
@@ -6778,6 +7474,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74404.png"
                         }
                     ]
@@ -6826,6 +7527,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74405.png"
                         }
                     ]
@@ -6874,6 +7580,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74406.png"
                         }
                     ]
@@ -6922,6 +7633,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74407.png"
                         },
                         {
@@ -6958,6 +7674,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74408.png"
                         },
                         {
@@ -6994,6 +7715,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74409.png"
                         },
                         {
@@ -7030,6 +7756,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74410.png"
                         }
                     ]
@@ -7078,6 +7809,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74411.png"
                         }
                     ]
@@ -7126,6 +7862,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74412.png"
                         },
                         {
@@ -7162,6 +7903,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74413.png"
                         }
                     ]
@@ -7210,6 +7956,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74414.png"
                         },
                         {
@@ -7246,6 +7997,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74415.png"
                         }
                     ]
@@ -7294,6 +8050,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74416.png"
                         }
                     ]
@@ -7342,6 +8103,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74417.png"
                         }
                     ]
@@ -7390,6 +8156,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74418.png"
                         },
                         {
@@ -7426,6 +8197,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74419.png"
                         }
                     ]
@@ -7474,6 +8250,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74420.png"
                         }
                     ]
@@ -7522,6 +8303,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74421.png"
                         },
                         {
@@ -7558,6 +8344,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74422.png"
                         }
                     ]
@@ -7606,6 +8397,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74423.png"
                         },
                         {
@@ -7642,6 +8438,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74424.png"
                         },
                         {
@@ -7678,6 +8479,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74425.png"
                         },
                         {
@@ -7714,6 +8520,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74426.png"
                         },
                         {
@@ -7750,6 +8561,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74427.png"
                         }
                     ]
@@ -7798,6 +8614,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74428.png"
                         },
                         {
@@ -7834,6 +8655,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74429.png"
                         },
                         {
@@ -7870,6 +8696,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74430.png"
                         }
                     ]
@@ -7918,6 +8749,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74431.png"
                         }
                     ]
@@ -7966,6 +8802,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74432.png"
                         },
                         {
@@ -8002,6 +8843,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74433.png"
                         }
                     ]
@@ -8050,6 +8896,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74434.png"
                         }
                     ]
@@ -8098,6 +8949,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74435.png"
                         },
                         {
@@ -8134,6 +8990,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74436.png"
                         },
                         {
@@ -8170,6 +9031,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74437.png"
                         },
                         {
@@ -8206,6 +9072,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74438.png"
                         },
                         {
@@ -8242,6 +9113,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74439.png"
                         }
                     ]
@@ -8290,6 +9166,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74440.png"
                         }
                     ]
@@ -8338,6 +9219,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74441.png"
                         }
                     ]
@@ -8386,6 +9272,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74442.png"
                         },
                         {
@@ -8422,6 +9313,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74443.png"
                         }
                     ]
@@ -8470,6 +9366,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74444.png"
                         },
                         {
@@ -8506,6 +9407,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74445.png"
                         }
                     ]
@@ -8554,6 +9460,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74446.png"
                         }
                     ]
@@ -8602,6 +9513,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74447.png"
                         }
                     ]
@@ -8650,6 +9566,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74448.png"
                         },
                         {
@@ -8686,6 +9607,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74449.png"
                         },
                         {
@@ -8722,6 +9648,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74450.png"
                         },
                         {
@@ -8758,6 +9689,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74451.png"
                         }
                     ]
@@ -8806,6 +9742,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74452.png"
                         }
                     ]
@@ -8854,6 +9795,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74453.png"
                         }
                     ]
@@ -8902,6 +9848,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74454.png"
                         }
                     ]
@@ -8950,6 +9901,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74455.png"
                         },
                         {
@@ -8986,6 +9942,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74456.png"
                         },
                         {
@@ -9022,6 +9983,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74457.png"
                         },
                         {
@@ -9058,6 +10024,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74458.png"
                         }
                     ]
@@ -9103,6 +10074,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/74364.png"
                         },
                         {
@@ -9139,6 +10115,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89347.png"
                         },
                         {
@@ -9175,6 +10156,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89348.png"
                         },
                         {
@@ -9211,6 +10197,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89349.png"
                         },
                         {
@@ -9247,6 +10238,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89350.png"
                         },
                         {
@@ -9283,6 +10279,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89351.png"
                         },
                         {
@@ -9319,6 +10320,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89352.png"
                         },
                         {
@@ -9355,6 +10361,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89353.png"
                         },
                         {
@@ -9391,6 +10402,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89354.png"
                         },
                         {
@@ -9427,6 +10443,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89355.png"
                         },
                         {
@@ -9463,6 +10484,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89356.png"
                         },
                         {
@@ -9499,6 +10525,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89357.png"
                         },
                         {
@@ -9535,6 +10566,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89358.png"
                         },
                         {
@@ -9571,6 +10607,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89359.png"
                         },
                         {
@@ -9607,6 +10648,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89360.png"
                         },
                         {
@@ -9643,6 +10689,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89361.png"
                         },
                         {
@@ -9679,6 +10730,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89362.png"
                         },
                         {
@@ -9715,6 +10771,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89363.png"
                         },
                         {
@@ -9751,6 +10812,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89364.png"
                         },
                         {
@@ -9787,6 +10853,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89365.png"
                         },
                         {
@@ -9823,6 +10894,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89366.png"
                         },
                         {
@@ -9859,6 +10935,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89367.png"
                         },
                         {
@@ -9895,6 +10976,11 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89368.png"
                         },
                         {
@@ -9931,7 +11017,258 @@
                             "is_deleted": "0000-00-00 00:00:00",
                             "android_locators": null,
                             "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": null,
+                            "autoheal_hash": null,
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
                             "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/89369.png"
+                        },
+                        {
+                            "maps_id": "90100",
+                            "version_page_id": "0",
+                            "page_name": "",
+                            "version_module_id": "896",
+                            "element_name": "ele_FirstNameTextField1797254593772",
+                            "element_display_name": "First Name",
+                            "element_image_url": "http://192.168.88.204/s/ele-imgs/896/90100.png",
+                            "element_path_rid": "(//XCUIElementTypeTextField[@name='First Name'])[1]",
+                            "autoheal_elements": "[{\"temp_element_id\":0,\"name\":\"FirstNameTextField1797254593772\",\"radious\":0,\"typeofelement\":3,\"img\":\"\",\"d_h\":\"22\",\"d_w\":\"338\",\"d_x\":\"32\",\"d_y\":\"293\",\"element_area\":360,\"locators_val\":\"(//XCUIElementTypeTextField[@name='First Name'])[1]\",\"locators\":\"name\"},{\"temp_element_id\":0,\"name\":\"FirstNameTextField1797254593772\",\"radious\":0,\"typeofelement\":3,\"img\":\"\",\"d_h\":\"22\",\"d_w\":\"338\",\"d_x\":\"32\",\"d_y\":\"293\",\"element_area\":360,\"locators_val\":\"//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[3]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField\",\"locators\":\"xpath\"}]",
+                            "shadow_data": "",
+                            "sibling_selector": "",
+                            "tg_text": "",
+                            "iframe_and_shadow_root_data": "",
+                            "is_iframe_and_shadow_root": "false",
+                            "only_iframe_data": "false",
+                            "only_shadow_root_data": "false",
+                            "web_context_element": "0",
+                            "element_path_rid_ios": "",
+                            "element_xcui_element": "",
+                            "element_displayname": "&quot;undefined&quot;",
+                            "element_index": "",
+                            "element_parent_element": "",
+                            "element_path_rid_type": "3",
+                            "element_path_rid_ios_type": "",
+                            "d_x": "32",
+                            "d_y": "293",
+                            "d_w": "338",
+                            "d_h": "22",
+                            "restore_maps_id": "0",
+                            "git_restore_maps_id": "0",
+                            "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": "",
+                            "autoheal_hash": "65bf7b6b536807318f056994c11ddf00",
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
+                            "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/90100.png"
+                        },
+                        {
+                            "maps_id": "90101",
+                            "version_page_id": "0",
+                            "page_name": "",
+                            "version_module_id": "896",
+                            "element_name": "ele_LastNameTextField1797254599213",
+                            "element_display_name": "Last Name",
+                            "element_image_url": "http://192.168.88.204/s/ele-imgs/896/90101.png",
+                            "element_path_rid": "(//XCUIElementTypeTextField[@name='Last Name'])[1]",
+                            "autoheal_elements": "[{\"temp_element_id\":0,\"name\":\"LastNameTextField1797254599213\",\"radious\":0,\"typeofelement\":3,\"img\":\"\",\"d_h\":\"22\",\"d_w\":\"338\",\"d_x\":\"32\",\"d_y\":\"345\",\"element_area\":360,\"locators_val\":\"(//XCUIElementTypeTextField[@name='Last Name'])[1]\",\"locators\":\"name\"},{\"temp_element_id\":0,\"name\":\"LastNameTextField1797254599213\",\"radious\":0,\"typeofelement\":3,\"img\":\"\",\"d_h\":\"22\",\"d_w\":\"338\",\"d_x\":\"32\",\"d_y\":\"345\",\"element_area\":360,\"locators_val\":\"//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[4]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField\",\"locators\":\"xpath\"}]",
+                            "shadow_data": "",
+                            "sibling_selector": "",
+                            "tg_text": "",
+                            "iframe_and_shadow_root_data": "",
+                            "is_iframe_and_shadow_root": "false",
+                            "only_iframe_data": "false",
+                            "only_shadow_root_data": "false",
+                            "web_context_element": "0",
+                            "element_path_rid_ios": "",
+                            "element_xcui_element": "",
+                            "element_displayname": "&quot;undefined&quot;",
+                            "element_index": "",
+                            "element_parent_element": "",
+                            "element_path_rid_type": "3",
+                            "element_path_rid_ios_type": "",
+                            "d_x": "32",
+                            "d_y": "345",
+                            "d_w": "338",
+                            "d_h": "22",
+                            "restore_maps_id": "0",
+                            "git_restore_maps_id": "0",
+                            "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": "",
+                            "autoheal_hash": "a591d611dac78b06cffe46f8113bee28",
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
+                            "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/90101.png"
+                        },
+                        {
+                            "maps_id": "90102",
+                            "version_page_id": "0",
+                            "page_name": "",
+                            "version_module_id": "896",
+                            "element_name": "ele_EmailTextField1797254604658",
+                            "element_display_name": "Email",
+                            "element_image_url": "http://192.168.88.204/s/ele-imgs/896/90102.png",
+                            "element_path_rid": "(//XCUIElementTypeTextField[@name='Email'])[1]",
+                            "autoheal_elements": "[{\"temp_element_id\":0,\"name\":\"EmailTextField1797254604658\",\"radious\":0,\"typeofelement\":3,\"img\":\"\",\"d_h\":\"22\",\"d_w\":\"338\",\"d_x\":\"32\",\"d_y\":\"397\",\"element_area\":360,\"locators_val\":\"(//XCUIElementTypeTextField[@name='Email'])[1]\",\"locators\":\"name\"},{\"temp_element_id\":0,\"name\":\"EmailTextField1797254604658\",\"radious\":0,\"typeofelement\":3,\"img\":\"\",\"d_h\":\"22\",\"d_w\":\"338\",\"d_x\":\"32\",\"d_y\":\"397\",\"element_area\":360,\"locators_val\":\"//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[5]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField\",\"locators\":\"xpath\"}]",
+                            "shadow_data": "",
+                            "sibling_selector": "",
+                            "tg_text": "",
+                            "iframe_and_shadow_root_data": "",
+                            "is_iframe_and_shadow_root": "false",
+                            "only_iframe_data": "false",
+                            "only_shadow_root_data": "false",
+                            "web_context_element": "0",
+                            "element_path_rid_ios": "",
+                            "element_xcui_element": "",
+                            "element_displayname": "&quot;undefined&quot;",
+                            "element_index": "",
+                            "element_parent_element": "",
+                            "element_path_rid_type": "3",
+                            "element_path_rid_ios_type": "",
+                            "d_x": "32",
+                            "d_y": "397",
+                            "d_w": "338",
+                            "d_h": "22",
+                            "restore_maps_id": "0",
+                            "git_restore_maps_id": "0",
+                            "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": "",
+                            "autoheal_hash": "f9fc4f7abeb60b987ee550ee85519bee",
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
+                            "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/90102.png"
+                        },
+                        {
+                            "maps_id": "90103",
+                            "version_page_id": "0",
+                            "page_name": "",
+                            "version_module_id": "896",
+                            "element_name": "ele_passwordSecureTextField1797254608166",
+                            "element_display_name": "password",
+                            "element_image_url": "http://192.168.88.204/s/ele-imgs/896/90103.png",
+                            "element_path_rid": "(//XCUIElementTypeSecureTextField[@name='password'])[1]",
+                            "autoheal_elements": "[{\"temp_element_id\":0,\"name\":\"passwordSecureTextField1797254608166\",\"radious\":0,\"typeofelement\":3,\"img\":\"\",\"d_h\":\"22\",\"d_w\":\"338\",\"d_x\":\"32\",\"d_y\":\"449\",\"element_area\":360,\"locators_val\":\"(//XCUIElementTypeSecureTextField[@name='password'])[1]\",\"locators\":\"name\"},{\"temp_element_id\":0,\"name\":\"passwordSecureTextField1797254608166\",\"radious\":0,\"typeofelement\":3,\"img\":\"\",\"d_h\":\"22\",\"d_w\":\"338\",\"d_x\":\"32\",\"d_y\":\"449\",\"element_area\":360,\"locators_val\":\"//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[6]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeSecureTextField\",\"locators\":\"xpath\"}]",
+                            "shadow_data": "",
+                            "sibling_selector": "",
+                            "tg_text": "",
+                            "iframe_and_shadow_root_data": "",
+                            "is_iframe_and_shadow_root": "false",
+                            "only_iframe_data": "false",
+                            "only_shadow_root_data": "false",
+                            "web_context_element": "0",
+                            "element_path_rid_ios": "",
+                            "element_xcui_element": "",
+                            "element_displayname": "&quot;undefined&quot;",
+                            "element_index": "",
+                            "element_parent_element": "",
+                            "element_path_rid_type": "3",
+                            "element_path_rid_ios_type": "",
+                            "d_x": "32",
+                            "d_y": "449",
+                            "d_w": "338",
+                            "d_h": "22",
+                            "restore_maps_id": "0",
+                            "git_restore_maps_id": "0",
+                            "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": "",
+                            "autoheal_hash": "74db0a5edba6e7a8abc5395e6ee0f772",
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
+                            "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/90103.png"
+                        },
+                        {
+                            "maps_id": "90104",
+                            "version_page_id": "0",
+                            "page_name": "",
+                            "version_module_id": "896",
+                            "element_name": "ele_Cell1797254617746",
+                            "element_display_name": "XCUIElementTypeCell",
+                            "element_image_url": "http://192.168.88.204/s/ele-imgs/896/90104.png",
+                            "element_path_rid": "//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[3]",
+                            "autoheal_elements": "[{\"temp_element_id\":0,\"name\":\"Cell1797254617746\",\"radious\":0,\"typeofelement\":3,\"img\":\"\",\"d_h\":\"52\",\"d_w\":\"370\",\"d_x\":\"16\",\"d_y\":\"278\",\"element_area\":422,\"locators_val\":\"//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[3]\",\"locators\":\"xpath\"}]",
+                            "shadow_data": "",
+                            "sibling_selector": "",
+                            "tg_text": "",
+                            "iframe_and_shadow_root_data": "",
+                            "is_iframe_and_shadow_root": "false",
+                            "only_iframe_data": "false",
+                            "only_shadow_root_data": "false",
+                            "web_context_element": "0",
+                            "element_path_rid_ios": "",
+                            "element_xcui_element": "",
+                            "element_displayname": "&quot;undefined&quot;",
+                            "element_index": "",
+                            "element_parent_element": "",
+                            "element_path_rid_type": "3",
+                            "element_path_rid_ios_type": "",
+                            "d_x": "16",
+                            "d_y": "278",
+                            "d_w": "370",
+                            "d_h": "52",
+                            "restore_maps_id": "0",
+                            "git_restore_maps_id": "0",
+                            "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": "",
+                            "autoheal_hash": "e44f9986f91415d8b338d790b50b7190",
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
+                            "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/90104.png"
+                        },
+                        {
+                            "maps_id": "90105",
+                            "version_page_id": "0",
+                            "page_name": "",
+                            "version_module_id": "896",
+                            "element_name": "ele_CancelButton1797254904156",
+                            "element_display_name": "Cancel",
+                            "element_image_url": "http://192.168.88.204/s/ele-imgs/896/90105.png",
+                            "element_path_rid": "(//XCUIElementTypeButton[@name='Cancel'])[1]",
+                            "autoheal_elements": "[{\"temp_element_id\":0,\"name\":\"CancelButton1797254904156\",\"radious\":0,\"typeofelement\":3,\"img\":\"\",\"d_h\":\"52\",\"d_w\":\"370\",\"d_x\":\"16\",\"d_y\":\"573\",\"element_area\":422,\"locators_val\":\"(//XCUIElementTypeButton[@name='Cancel'])[1]\",\"locators\":\"name\"},{\"temp_element_id\":0,\"name\":\"CancelButton1797254904156\",\"radious\":0,\"typeofelement\":3,\"img\":\"\",\"d_h\":\"52\",\"d_w\":\"370\",\"d_x\":\"16\",\"d_y\":\"573\",\"element_area\":422,\"locators_val\":\"//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[8]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton\",\"locators\":\"xpath\"}]",
+                            "shadow_data": "",
+                            "sibling_selector": "",
+                            "tg_text": "",
+                            "iframe_and_shadow_root_data": "",
+                            "is_iframe_and_shadow_root": "false",
+                            "only_iframe_data": "false",
+                            "only_shadow_root_data": "false",
+                            "web_context_element": "0",
+                            "element_path_rid_ios": "",
+                            "element_xcui_element": "",
+                            "element_displayname": "&quot;undefined&quot;",
+                            "element_index": "",
+                            "element_parent_element": "",
+                            "element_path_rid_type": "3",
+                            "element_path_rid_ios_type": "",
+                            "d_x": "16",
+                            "d_y": "573",
+                            "d_w": "370",
+                            "d_h": "52",
+                            "restore_maps_id": "0",
+                            "git_restore_maps_id": "0",
+                            "is_deleted": "0000-00-00 00:00:00",
+                            "android_locators": null,
+                            "ios_locators": null,
+                            "edit_shadowroot_and_iframe_backup": "",
+                            "autoheal_hash": "dc1325377b74ff143f6432d425e2ebec",
+                            "sibling_selector_hash": null,
+                            "android_locators_hash": null,
+                            "ios_locators_hash": null,
+                            "img_url": "/Applications/XAMPP/xamppfiles/htdocs/s/ele-imgs/896/90105.png"
                         }
                     ]
                 }
@@ -9939,26 +11276,7 @@
         }
     ],
     "abo_version_capabilities": [],
-    "abo_import_statement": [
-        {
-            "import_statement_id": "292",
-            "user_id": "1",
-            "app_id": "211",
-            "version_id": "445",
-            "import_statement": "import java.util.concurrent.ThreadLocalRandom; ",
-            "created": "2026-09-15 18:41:20",
-            "updated": "2026-09-15 18:41:20"
-        },
-        {
-            "import_statement_id": "447",
-            "user_id": "1",
-            "app_id": "211",
-            "version_id": "445",
-            "import_statement": "import net.minidev.json.JSONObject; ",
-            "created": "2026-12-01 12:18:48",
-            "updated": "2026-12-01 12:18:48"
-        }
-    ],
+    "abo_import_statement": [],
     "abo_maven_dependency": [],
     "abo_external_jar": [],
     "abo_global_variable": [

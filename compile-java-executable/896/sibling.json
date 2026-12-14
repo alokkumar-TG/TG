@@ -12855,6 +12855,196 @@
             "iframe_and_shadow_root_data": [],
             "element_type": "xpath",
             "image_url": "http://192.168.88.204/s/ele-imgs/896/89369.png"
+        },
+        {
+            "testcase_element": "ele_FirstNameTextField1797254593772",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "(//XCUIElementTypeTextField[@name='First Name'])[1]",
+                    "locator_id": "3",
+                    "d_h": 22,
+                    "d_w": 338,
+                    "d_x": 32,
+                    "d_y": 293,
+                    "suggest_name": "FirstNameTextField1797254593772"
+                },
+                {
+                    "temp_element_id": 0,
+                    "name": "FirstNameTextField1797254593772",
+                    "radious": 0,
+                    "typeofelement": 3,
+                    "img": "",
+                    "d_h": "22",
+                    "d_w": "338",
+                    "d_x": "32",
+                    "d_y": "293",
+                    "element_area": 360,
+                    "locators_val": "//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[3]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField",
+                    "locators": "xpath"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.88.204/s/ele-imgs/896/90100.png"
+        },
+        {
+            "testcase_element": "ele_LastNameTextField1797254599213",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "(//XCUIElementTypeTextField[@name='Last Name'])[1]",
+                    "locator_id": "3",
+                    "d_h": 22,
+                    "d_w": 338,
+                    "d_x": 32,
+                    "d_y": 345,
+                    "suggest_name": "LastNameTextField1797254599213"
+                },
+                {
+                    "temp_element_id": 0,
+                    "name": "LastNameTextField1797254599213",
+                    "radious": 0,
+                    "typeofelement": 3,
+                    "img": "",
+                    "d_h": "22",
+                    "d_w": "338",
+                    "d_x": "32",
+                    "d_y": "345",
+                    "element_area": 360,
+                    "locators_val": "//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[4]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField",
+                    "locators": "xpath"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.88.204/s/ele-imgs/896/90101.png"
+        },
+        {
+            "testcase_element": "ele_EmailTextField1797254604658",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "(//XCUIElementTypeTextField[@name='Email'])[1]",
+                    "locator_id": "3",
+                    "d_h": 22,
+                    "d_w": 338,
+                    "d_x": 32,
+                    "d_y": 397,
+                    "suggest_name": "EmailTextField1797254604658"
+                },
+                {
+                    "temp_element_id": 0,
+                    "name": "EmailTextField1797254604658",
+                    "radious": 0,
+                    "typeofelement": 3,
+                    "img": "",
+                    "d_h": "22",
+                    "d_w": "338",
+                    "d_x": "32",
+                    "d_y": "397",
+                    "element_area": 360,
+                    "locators_val": "//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[5]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField",
+                    "locators": "xpath"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.88.204/s/ele-imgs/896/90102.png"
+        },
+        {
+            "testcase_element": "ele_passwordSecureTextField1797254608166",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "(//XCUIElementTypeSecureTextField[@name='password'])[1]",
+                    "locator_id": "3",
+                    "d_h": 22,
+                    "d_w": 338,
+                    "d_x": 32,
+                    "d_y": 449,
+                    "suggest_name": "passwordSecureTextField1797254608166"
+                },
+                {
+                    "temp_element_id": 0,
+                    "name": "passwordSecureTextField1797254608166",
+                    "radious": 0,
+                    "typeofelement": 3,
+                    "img": "",
+                    "d_h": "22",
+                    "d_w": "338",
+                    "d_x": "32",
+                    "d_y": "449",
+                    "element_area": 360,
+                    "locators_val": "//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[6]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeSecureTextField",
+                    "locators": "xpath"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.88.204/s/ele-imgs/896/90103.png"
+        },
+        {
+            "testcase_element": "ele_Cell1797254617746",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[3]",
+                    "locator_id": "3",
+                    "d_h": 52,
+                    "d_w": 370,
+                    "d_x": 16,
+                    "d_y": 278,
+                    "suggest_name": "Cell1797254617746"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.88.204/s/ele-imgs/896/90104.png"
+        },
+        {
+            "testcase_element": "ele_CancelButton1797254904156",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "(//XCUIElementTypeButton[@name='Cancel'])[1]",
+                    "locator_id": "3",
+                    "d_h": 52,
+                    "d_w": 370,
+                    "d_x": 16,
+                    "d_y": 573,
+                    "suggest_name": "CancelButton1797254904156"
+                },
+                {
+                    "temp_element_id": 0,
+                    "name": "CancelButton1797254904156",
+                    "radious": 0,
+                    "typeofelement": 3,
+                    "img": "",
+                    "d_h": "52",
+                    "d_w": "370",
+                    "d_x": "16",
+                    "d_y": "573",
+                    "element_area": 422,
+                    "locators_val": "//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[8]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton",
+                    "locators": "xpath"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.88.204/s/ele-imgs/896/90105.png"
         }
     ]
 }
