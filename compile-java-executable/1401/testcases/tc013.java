@@ -25,7 +25,16 @@ public class tc013 {
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
 	public void tc013() {
 		tg.openBrowser();
-		tg.wait(1);
+		// [DISABLED] 		tg.wait(1);
+				tg.pressKey("F1", 1);
+		START_CUSTOM_SCRIPT;
+		tg.pressKey("ALT_SHIFT_TAB", 1);
+		END_CUSTOM_SCRIPT;
+				tg.pressKey("CONTROL_SHIFT_b", 1);
+				tg.wait("ele_keysclicks606", ComparisonType.IS_VISIBLE);
+				tg.click("ele_keysclicks606", 1);
+				tg.wait("ele_keysclicks606", ComparisonType.IS_VISIBLE);
+				tg.type("ele_keysclicks606", "[left]hfghfghfgh");
 		tg.close();
 	}
 }

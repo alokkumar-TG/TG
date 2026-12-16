@@ -57,4 +57,11 @@
     <element type="css">svg.x1lliihq.x2lah0s.xa7nqf0.x2h7rmj.x1h5im7z.xcza8v6.xxk0z11.xvy4d1p</element>
     <element type="xpath">//body/div[@id='mount_0_0_Yn']/div/div/div/div/div/div/div/div/div/div/div/div/div[@role='main']/div/div/div[@aria-hidden='false']/div/div/div/div/div/div[@aria-label='Back']/*[1]</element>
   </locator>
+  <locator name="ele_keysclicks606">
+    <element type="xpath">//input[@id='history-box']</element>
+    <element type="id">history-boxTGWEBCOMMA1</element>
+    <element type="css">#history-box</element>
+    <element type="xpath">//input</element>
+    <element type="image">http://192.168.88.204/s/ele-imgs/1401/90574.png</element>
+  </locator>
 </locators>

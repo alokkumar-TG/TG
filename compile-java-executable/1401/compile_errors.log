@@ -1,6 +1,0 @@
-/Applications/XAMPP/xamppfiles/htdocs/process/compile-java-executable/temp_projects/6b1822b2bfdf7_8604/appium-web/src/test/java/hjhjhcopy.java:30: error: cannot find symbol
-        tg.pressKey(CONTROL_ALT_c, 50);
-                    ^
-  symbol:   variable CONTROL_ALT_c
-  location: class hjhjhcopy
-1 error

@@ -23,5 +23,6 @@ class mn {
 
 	public static void mn() {
 		tg.wait(1);
+		tg.pressKey("CONTROL_ALT_F13", 1);
 	}
 }

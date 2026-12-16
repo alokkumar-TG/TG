@@ -1,0 +1,80 @@
+import io.testgrid.listeners.TestListener;
+import io.testgrid.listeners.RetryFailedTestCases;
+import io.testgrid.tg;
+import org.testng.annotations.*;
+import app.getxray.xray.testng.annotations.XrayTest;
+import io.testgrid.enums.ComparisonType;
+import org.json.JSONObject;
+import io.testgrid.enums.Direction;
+import io.testgrid.enums.Size;
+import io.testgrid.enums.Buttons;
+import static io.testgrid.baseClass.driver;
+import org.openqa.selenium.*;
+import static io.testgrid.enums.KeyboardKeys.*;
+import org.openqa.selenium.support.ui.Select;
+import java.net.*;
+import java.util.*;
+import java.io.*;
+import java.util.concurrent.TimeUnit;
+import org.openqa.selenium.remote.RemoteWebDriver;
+import org.testng.annotations.Test;
+
+@Listeners(TestListener.class);
+public class dfgdgdfgdfg {
+
+	@Test(retryAnalyzer = RetryFailedTestCases.class)
+	public void dfgdgdfgdfg() {
+		tg.openBrowser();
+		tg.pressKey("CONTROL_ALT_c", 1);
+		tg.pressKey("CONTROL_SHIFT_a", 1);
+		tg.pressKey("ALT_SHIFT_F17", 1);
+		tg.pressKey("CONTROL_ALT_F5", 1);
+		tg.pressKey("SHIFT_F12", 1);
+		tg.pressKey("ALT_F8", 1);
+		tg.pressKey("CONTROL_F20", 1);
+		tg.pressKey("CONTROL_ALT_DELETE", 1);
+		tg.pressKey("ALT_SHIFT_F3", 1);
+		tg.pressKey("CONTROL_SHIFT_F10", 1);
+		tg.pressKey("CONTROL_ALT_b", 1);
+		tg.pressKey("ALT_f", 1);
+		tg.pressKey("CONTROL_SHIFT_F24", 1);
+		tg.pressKey("SHIFT_F6", 1);
+		tg.pressKey("CONTROL_ALT_F13", 1);
+		tg.pressKey("ALT_SHIFT_F9", 1);
+		tg.pressKey("CONTROL_F15", 1);
+		tg.pressKey("CONTROL_ALT_a", 1);
+		tg.pressKey("SHIFT_F18", 1);
+		tg.pressKey("ALT_F22", 1);
+		tg.pressKey("CONTROL_SHIFT_x", 1);
+		tg.pressKey("CONTROL_ALT_F2", 1);
+		tg.pressKey("ALT_SHIFT_F14", 1);
+		tg.pressKey("CONTROL_F7", 1);
+		tg.pressKey("SHIFT_F21", 1);
+		tg.pressKey("CONTROL_ALT_F19", 1);
+		tg.pressKey("ALT_SHIFT_F5", 1);
+		tg.pressKey("CONTROL_SHIFT_F16", 1);
+		tg.pressKey("ALT_F11", 1);
+		tg.pressKey("CONTROL_F3", 1);
+		tg.pressKey("CONTROL_ALT_F24", 1);
+		tg.pressKey("SHIFT_F2", 1);
+		tg.pressKey("CONTROL_SHIFT_F8", 1);
+		tg.pressKey("ALT_SHIFT_F20", 1);
+		tg.pressKey("CONTROL_F12", 1);
+		tg.pressKey("ALT_F4", 1);
+		tg.pressKey("CONTROL_ALT_F10", 1);
+		tg.pressKey("SHIFT_F15", 1);
+		tg.pressKey("CONTROL_SHIFT_F4", 1);
+		tg.pressKey("ALT_SHIFT_F23", 1);
+		tg.pressKey("CONTROL_ALT_d", 1);
+		tg.pressKey("CONTROL_SHIFT_z", 1);
+		tg.pressKey("ALT_SHIFT_F1", 1);
+		tg.pressKey("CONTROL_ALT_F16", 1);
+		tg.pressKey("SHIFT_F24", 1);
+		tg.pressKey("CONTROL_F18", 1);
+		tg.pressKey("ALT_F13", 1);
+		tg.pressKey("CONTROL_SHIFT_F22", 1);
+		tg.pressKey("CONTROL_ALT_a", 1);
+		tg.pressKey("CONTROL_ALT_PAGEUP", 1);
+		tg.close();
+	}
+}
