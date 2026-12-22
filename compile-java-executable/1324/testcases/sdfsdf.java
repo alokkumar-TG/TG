@@ -27,7 +27,7 @@ public class sdfsdf {
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
 	public void sdfsdf() {
 		tg.openBrowser();
-		tg.wait(1);
+		tg.wait(2);
 		tg.close();
 	}
 }
