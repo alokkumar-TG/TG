@@ -1,3 +1,4 @@
+import java.util.scanner;
 import io.testgrid.listeners.TestListener;
 import io.testgrid.listeners.RetryFailedTestCases;
 import io.testgrid.tg;
@@ -20,12 +21,15 @@ import org.openqa.selenium.remote.RemoteWebDriver;
 import org.testng.annotations.Test;
 
 @Listeners(TestListener.class);
-public class sdfsdfsdf_copy_copy {
+public class cvbcvb {
 
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
-	public void sdfsdfsdf_copy_copy() {
+	public void cvbcvb() {
 		tg.openBrowser();
-		tg.wait(2);
+				tg.wait("ele_dfdf", ComparisonType.IS_VISIBLE);
+				tg.wait("ele_emailaddre104", ComparisonType.IS_VISIBLE);
+				tg.check.isVisible("ele_emailaddre104");
+				tg.click("ele_emailaddre104", 1);
 		tg.close();
 	}
 }
