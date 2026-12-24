@@ -61,7 +61,7 @@
             "cm_test_case_ai": "",
             "cm_network": null,
             "cm_renderer": null,
-            "view_updated_date_time": "2026-12-24 14:19:49",
+            "view_updated_date_time": "2026-12-24 14:20:59",
             "is_updated": "1",
             "is_complie": "1",
             "server_ids": null,
@@ -419,17 +419,7 @@
         }
     ],
     "abo_version_capabilities": [],
-    "abo_import_statement": [
-        {
-            "import_statement_id": "469",
-            "user_id": "81",
-            "app_id": "287",
-            "version_id": "611",
-            "import_statement": "import java.util.scanner; ",
-            "created": "2026-12-24 08:50:30",
-            "updated": "2026-12-24 08:50:30"
-        }
-    ],
+    "abo_import_statement": [],
     "abo_maven_dependency": [],
     "abo_external_jar": [],
     "abo_global_variable": [],
