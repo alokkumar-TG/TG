@@ -1,3 +1,4 @@
+import java.util.scanner;
 import io.testgrid.listeners.TestListener;
 import io.testgrid.listeners.RetryFailedTestCases;
 import io.testgrid.tg;
@@ -24,5 +25,27 @@ public class tc01 {
 
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
 	public void tc01() {
+		tg.openBrowser();
+		tg.wait("ele_r32ekqtmap341", ComparisonType.IS_VISIBLE);
+		tg.click("ele_r32ekqtmap341", 1, true);
+		tg.wait("ele_r32ekqtmap341", ComparisonType.IS_VISIBLE);
+		tg.type("ele_r32ekqtmap341", "ljkjklkjl", true);
+		tg.wait("ele_r32ekqtmap341", ComparisonType.IS_VISIBLE);
+		tg.click("ele_r32ekqtmap341", 1, true);
+		tg.wait("ele_r32ekqtmap341", ComparisonType.IS_VISIBLE);
+		tg.type("ele_r32ekqtmap341", "lhjkljkljkl", true);
+		tg.wait("ele_login291", ComparisonType.IS_VISIBLE);
+		tg.click("ele_login291", 1, true);
+		tg.wait("ele_forgottenp166", ComparisonType.IS_VISIBLE);
+		tg.click("ele_forgottenp166", 1, true);
+		tg.wait("ele_r741", ComparisonType.IS_VISIBLE);
+		tg.click("ele_r741", 1, true);
+		tg.wait("ele_r741", ComparisonType.IS_VISIBLE);
+		tg.type("ele_r741", "jklkjljkljk", true);
+		tg.wait("ele_continue877", ComparisonType.IS_VISIBLE);
+		tg.click("ele_continue877", 1, true);
+		tg.wait("ele_visible007", ComparisonType.IS_VISIBLE);
+		tg.click("ele_visible007", 1, true);
+		tg.close();
 	}
 }

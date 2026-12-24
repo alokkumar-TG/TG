@@ -1,0 +1,329 @@
+{
+    "elements": [
+        {
+            "testcase_element": "ele_r32ekqtmap341",
+            "tg_text": "",
+            "sibling_selector": "",
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='_R_32ekqtmappb6amH1_']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 516,
+                    "d_x": 762,
+                    "d_y": 290,
+                    "suggest_name": "r32ekqtmap341"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//form[@id='login_form']/div/div/div/div/div/div/div/input",
+                    "d_h": 38,
+                    "d_w": 516,
+                    "d_x": 762,
+                    "d_y": 290.484375,
+                    "suggest_name": "r32ekqtmap341"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "_R_32ekqtmappb6amH1_TGWEBCOMMA1",
+                    "d_h": 38,
+                    "d_w": 516,
+                    "d_x": 762,
+                    "d_y": 290.484375,
+                    "suggest_name": "r32ekqtmap341"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#_R_32ekqtmappb6amH1_",
+                    "d_h": 38,
+                    "d_w": 516,
+                    "d_x": 762,
+                    "d_y": 290.484375,
+                    "suggest_name": "r32ekqtmap341"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//input",
+                    "d_h": 38,
+                    "d_w": 516,
+                    "d_x": 762,
+                    "d_y": 290.484375,
+                    "suggest_name": "r32ekqtmap341"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "x1i10hfl xggy1nq xtpw4lu x1tutvks x1s3xk63 x1s07b3s x1a2a7pz xjbqb8w x1v8p93f x1o3jo1z x16stqrj xv5lvn5 x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 xzsf02u x1sfh74k x1lliihq x15h3p50 x10emqs4 x3fqe8q x1vr9vpq x1iyjqo2 x10d0gm4 x1p97g3g x1fhayk4 xmtqnhx x16wdlz0 x3cjxhe x11ig0mb xe9ewy2 x11lt19s xeuugli xgmu6d7 xlyipyv x1quw8ve xx0ingd x1hcrkkg xfvqz1d x12vv892 x1hu168l xttzon8 xdj266r xyiysdx x14vy60q x109j2v6 x1x1zemo x1y44fgy xdzva22 xs8nzd4 x1fzehxr xha3pabTGWEBCOMMA1",
+                    "d_h": 38,
+                    "d_w": 516,
+                    "d_x": 762,
+                    "d_y": 290.484375,
+                    "suggest_name": "r32ekqtmap341"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.0.163/s/ele-imgs/1411/90582.png"
+        },
+        {
+            "testcase_element": "ele_login291",
+            "tg_text": "",
+            "sibling_selector": "",
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//div[@role='none']//span//span[contains(text(),'Log in')]",
+                    "locator_id": "3",
+                    "d_h": 19,
+                    "d_w": 44,
+                    "d_x": 998,
+                    "d_y": 447,
+                    "suggest_name": "login291"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//form[@id='login_form']/div/div/div/div[3]/div/div/div/div/div/span/span",
+                    "d_h": 19,
+                    "d_w": 44,
+                    "d_x": 998.03125,
+                    "d_y": 447.984375,
+                    "suggest_name": "login291"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "span.x1lliihq.x193iq5w.x6ikm8r.x10wlt62.xlyipyv.xuxw1ft",
+                    "d_h": 19,
+                    "d_w": 44,
+                    "d_x": 998.03125,
+                    "d_y": 447.984375,
+                    "suggest_name": "login291"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//span/span",
+                    "d_h": 19,
+                    "d_w": 44,
+                    "d_x": 998.03125,
+                    "d_y": 447.984375,
+                    "suggest_name": "login291"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "x1lliihq x193iq5w x6ikm8r x10wlt62 xlyipyv xuxw1ftTGWEBCOMMA9",
+                    "d_h": 19,
+                    "d_w": 44,
+                    "d_x": 998.03125,
+                    "d_y": 447.984375,
+                    "suggest_name": "login291"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.0.163/s/ele-imgs/1411/90583.png"
+        },
+        {
+            "testcase_element": "ele_forgottenp166",
+            "tg_text": "",
+            "sibling_selector": "",
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//span[contains(text(),'Forgotten password?')]",
+                    "locator_id": "3",
+                    "d_h": 19,
+                    "d_w": 154,
+                    "d_x": 943,
+                    "d_y": 522,
+                    "suggest_name": "forgottenp166"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//form[@id='login_form']/div/div/div/div[4]/div/a/div/div/div/span/span",
+                    "d_h": 19,
+                    "d_w": 154,
+                    "d_x": 943.1875,
+                    "d_y": 522.484375,
+                    "suggest_name": "forgottenp166"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "span.x1lliihq.x1plvlek.xryxfnj.x1n2onr6.xyejjpt.x15dsfln.x193iq5w.xeuugli.x1fj9vlw.x13faqbe.x1vvkbs.x1s928wv.xhkezso.x1gmr53x.x1cpjm7i.x1fgarty.x1943h6x.xlh3980.xvmahel.x1sfkdl8.xurcqga.x1hnmjcu.x3vd66c.xcd4a2j.xzsf02u.x1yc453h.xudqn12.x41vudc > span.x1lliihq.x193iq5w.x6ikm8r.x10wlt62.xlyipyv.xuxw1ft",
+                    "d_h": 19,
+                    "d_w": 154,
+                    "d_x": 943.1875,
+                    "d_y": 522.484375,
+                    "suggest_name": "forgottenp166"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//a/div/div/div/span/span",
+                    "d_h": 19,
+                    "d_w": 154,
+                    "d_x": 943.1875,
+                    "d_y": 522.484375,
+                    "suggest_name": "forgottenp166"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "x1lliihq x193iq5w x6ikm8r x10wlt62 xlyipyv xuxw1ftTGWEBCOMMA13",
+                    "d_h": 19,
+                    "d_w": 154,
+                    "d_x": 943.1875,
+                    "d_y": 522.484375,
+                    "suggest_name": "forgottenp166"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.0.163/s/ele-imgs/1411/90584.png"
+        },
+        {
+            "testcase_element": "ele_r741",
+            "tg_text": "",
+            "sibling_selector": "",
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//input[@id='_r_2_']",
+                    "locator_id": "3",
+                    "d_h": 38,
+                    "d_w": 570,
+                    "d_x": 387,
+                    "d_y": 151,
+                    "suggest_name": "r741"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='mount_0_0_bR']/div/div/div/div[2]/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div[2]/form/div/div/div[3]/div/div/div/input",
+                    "d_h": 38,
+                    "d_w": 570,
+                    "d_x": 387.5,
+                    "d_y": 151,
+                    "suggest_name": "r741"
+                },
+                {
+                    "locators": "id",
+                    "locators_val": "_r_2_TGWEBCOMMA1",
+                    "d_h": 38,
+                    "d_w": 570,
+                    "d_x": 387.5,
+                    "d_y": 151,
+                    "suggest_name": "r741"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "#_r_2_",
+                    "d_h": 38,
+                    "d_w": 570,
+                    "d_x": 387.5,
+                    "d_y": 151,
+                    "suggest_name": "r741"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//input",
+                    "d_h": 38,
+                    "d_w": 570,
+                    "d_x": 387.5,
+                    "d_y": 151,
+                    "suggest_name": "r741"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "x1i10hfl xggy1nq xtpw4lu x1tutvks x1s3xk63 x1s07b3s x1a2a7pz xjbqb8w x1v8p93f x1o3jo1z x16stqrj xv5lvn5 x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 xzsf02u x1sfh74k x1lliihq x15h3p50 x10emqs4 x3fqe8q x1vr9vpq x1iyjqo2 x10d0gm4 x1p97g3g x1fhayk4 xmtqnhx x16wdlz0 x3cjxhe x11ig0mb xe9ewy2 x11lt19s xeuugli xgmu6d7 xlyipyv x1quw8ve xx0ingd x1hcrkkg xfvqz1d x12vv892 x1hu168l xttzon8 xdj266r xyiysdx x14vy60q x109j2v6 x1x1zemo x1y44fgy xdzva22 xs8nzd4 x1fzehxr xha3pabTGWEBCOMMA2",
+                    "d_h": 38,
+                    "d_w": 570,
+                    "d_x": 387.5,
+                    "d_y": 151,
+                    "suggest_name": "r741"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.0.163/s/ele-imgs/1411/90585.png"
+        },
+        {
+            "testcase_element": "ele_continue877",
+            "tg_text": "",
+            "sibling_selector": "",
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//span[contains(text(),'Continue')]",
+                    "locator_id": "3",
+                    "d_h": 19,
+                    "d_w": 66,
+                    "d_x": 639,
+                    "d_y": 240,
+                    "suggest_name": "continue877"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//div[@id='mount_0_0_bR']/div/div/div/div[2]/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div/div[3]/div/div/div/div/div/div/div/div/div/div/span/span",
+                    "d_h": 19,
+                    "d_w": 66,
+                    "d_x": 639.515625,
+                    "d_y": 240.5,
+                    "suggest_name": "continue877"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "span.x1lliihq.x193iq5w.x6ikm8r.x10wlt62.xlyipyv.xuxw1ft",
+                    "d_h": 19,
+                    "d_w": 66,
+                    "d_x": 639.515625,
+                    "d_y": 240.5,
+                    "suggest_name": "continue877"
+                },
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//span/span",
+                    "d_h": 19,
+                    "d_w": 66,
+                    "d_x": 639.515625,
+                    "d_y": 240.5,
+                    "suggest_name": "continue877"
+                },
+                {
+                    "locators": "class",
+                    "locators_val": "x1lliihq x193iq5w x6ikm8r x10wlt62 xlyipyv xuxw1ftTGWEBCOMMA6",
+                    "d_h": 19,
+                    "d_w": 66,
+                    "d_x": 639.515625,
+                    "d_y": 240.5,
+                    "suggest_name": "continue877"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.0.163/s/ele-imgs/1411/90586.png"
+        },
+        {
+            "testcase_element": "ele_visible007",
+            "tg_text": "",
+            "sibling_selector": "",
+            "locator": [
+                {
+                    "locators": "XPath",
+                    "locators_val": "//div[@aria-label='Back']//*[@overflow='visible']",
+                    "locator_id": "3",
+                    "d_h": 0,
+                    "d_w": 0,
+                    "d_x": 365,
+                    "d_y": 20,
+                    "suggest_name": "visible007"
+                },
+                {
+                    "locators": "CSS selector",
+                    "locators_val": "svg.x1lliihq.x2lah0s.xa7nqf0.x2h7rmj.x1h5im7z.xcza8v6.xxk0z11.xvy4d1p",
+                    "d_x": 365.5,
+                    "d_y": 20,
+                    "suggest_name": "visible007"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": ""
+        }
+    ]
+}
