@@ -1,11 +1,11 @@
-import com.mongodb.client.MongoDatabase;
-import com.mongodb.client.MongoClients;
-import com.mongodb.client.MongoClient;
-import org.bson.conversions.Bson;
-import org.bson.Document;
-import org.bson.BsonInt64;
-import org.bson.BsonDocument;
 import com.mongodb.*;
+import org.bson.BsonDocument;
+import org.bson.BsonInt64;
+import org.bson.Document;
+import org.bson.conversions.Bson;
+import com.mongodb.client.MongoClient;
+import com.mongodb.client.MongoClients;
+import com.mongodb.client.MongoDatabase;
 import io.testgrid.listeners.TestListener;
 import io.testgrid.listeners.RetryFailedTestCases;
 import io.testgrid.tg;
@@ -32,5 +32,33 @@ public class azassas {
 
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
 	public void azassas() {
+		tg.openBrowser();
+				tg.wait("ele_emailaddre807", ComparisonType.IS_VISIBLE);
+				tg.click("ele_emailaddre807", 1, true);
+				tg.wait("ele_r32ekqtmap698", ComparisonType.IS_VISIBLE);
+				tg.click("ele_r32ekqtmap698", 1, true);
+				tg.wait("ele_r32ekqtmap698", ComparisonType.IS_VISIBLE);
+				tg.type("ele_r32ekqtmap698", "dsfdsfsdfdsf", true);
+				tg.wait("ele_r32ekqtmap698", ComparisonType.IS_VISIBLE);
+				tg.click("ele_r32ekqtmap698", 1, true);
+				tg.wait("ele_r32ekqtmap698", ComparisonType.IS_VISIBLE);
+				tg.type("ele_r32ekqtmap698", "sdfsdfdsfsdff", true);
+				tg.wait("ele_r33ekqtmap638", ComparisonType.IS_VISIBLE);
+				tg.click("ele_r33ekqtmap638", 1, true);
+				tg.wait("ele_login835", ComparisonType.IS_VISIBLE);
+				tg.click("ele_login835", 1, true);
+				tg.wait("ele_login835", ComparisonType.IS_VISIBLE);
+				tg.click("ele_login835", 1, true);
+				tg.wait("ele_forgottenp629", ComparisonType.IS_VISIBLE);
+				tg.click("ele_forgottenp629", 1, true);
+				tg.wait("ele_r508", ComparisonType.IS_VISIBLE);
+				tg.click("ele_r508", 1, true);
+				tg.wait("ele_r508", ComparisonType.IS_VISIBLE);
+				tg.type("ele_r508", "fgfgfg", true);
+				tg.wait("ele_continue034", ComparisonType.IS_VISIBLE);
+				tg.click("ele_continue034", 1, true);
+				tg.wait("ele_visible303", ComparisonType.IS_VISIBLE);
+				tg.click("ele_visible303", 1, true);
+		tg.close();
 	}
 }
